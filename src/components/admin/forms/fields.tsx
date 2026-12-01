@@ -294,7 +294,8 @@ export function ImageField({ label, preview, name, alt, onAltChange, onRemove, e
       {errors[name] && <FieldError>{errors[name]}</FieldError>}
       <div className={s.image}>
         <div className={s.imageFrame}>
-          {preview ? <img src={preview.src} alt="" /> : <ImageOff aria-hidden="true" strokeWidth={1.5} />}
+          {/* Built-in template images (placeholders) are not served by this app: show the icon. */}
+          {hasMedia ? <img src={preview!.src} alt="" /> : <ImageOff aria-hidden="true" strokeWidth={1.5} />}
         </div>
         <div className={s.imageBody}>
           <p className={s.imageName}>{preview ? preview.caption : 'No image selected.'}</p>

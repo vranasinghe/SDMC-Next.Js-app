@@ -1,3 +1,4 @@
+import { isUploadedPhoto, Photograph } from '@/components/media/Photograph';
 import { SiteLink } from '@/components/navigation/SiteLink';
 import { FaqList } from '@/components/sections/FaqList';
 import type { RelatedService, SdmcConfig, Service, ServiceCategory } from '@/config';
@@ -30,7 +31,9 @@ export function ServiceDetail({ service, category, categories, services, related
               <article>
                 <div className="consen-service-details-box">
                   <div className="consen-service-thumb sdmc-service-thumb">
-                    <span className="sdmc-service-thumb__icon"><i className={`bi ${category.icon}`} aria-hidden="true"></i></span>
+                    {isUploadedPhoto(service.photo)
+                      ? <Photograph photo={service.photo} />
+                      : <span className="sdmc-service-thumb__icon"><i className={`bi ${category.icon}`} aria-hidden="true"></i></span>}
                   </div>
                   <div className="service-details-content">
                     <p className="sdmc-service-eyebrow"><SiteLink href={category.href}>{category.title}</SiteLink></p>

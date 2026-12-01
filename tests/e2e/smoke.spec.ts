@@ -22,10 +22,10 @@ test('home renders statically with staging protections and no third-party traffi
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex,nofollow'); // M8: the static site's exact string
   expect(failed).toEqual([]);
-  // M1 gap K-1 (favicon 404) is closed in M2: the brand icons are linked, as on the static site.
   expect(console).toEqual([]);
-  await expect(page.locator('link[rel="icon"][type="image/svg+xml"]')).toHaveAttribute('href', '/assets/images/brand/sdmc-icon.svg');
-  expect((await request.get('/assets/images/brand/favicon.png')).status()).toBe(200);
+  // The client's logo (public/brand/sdmc-logo.png) is the site icon.
+  await expect(page.locator('link[rel="icon"][type="image/png"]')).toHaveAttribute('href', '/brand/sdmc-logo.png');
+  expect((await request.get('/brand/sdmc-logo.png')).status()).toBe(200);
   expect(thirdParty).toEqual([]);
   expect(nonGet).toEqual([]);
 });

@@ -97,9 +97,10 @@ test('negative: an injected inline script and an unlisted style attribute are bl
   expect(v.some((x) => x.startsWith('style-src'))).toBe(true);
 });
 
-test('photographs keep their focal positions under the CSP (allowed style-attribute hashes)', async ({ page }) => {
+test('no photographs are rendered or requested (photography is not shipped with this app)', async ({ page }) => {
+  const imageRequests: string[] = [];
+  page.on('request', (r) => { if (new URL(r.url()).pathname.startsWith('/assets/images/')) imageRequests.push(r.url()); });
   await page.goto('/');
-  const positions = await page.$$eval('img[style*="object-position"]', (els) => els.map((e) => [e.getAttribute('style'), getComputedStyle(e).objectPosition]));
-  expect(positions.length).toBeGreaterThan(0);
-  for (const [style, computed] of positions) expect(computed, style ?? '').toBe(style?.replace('object-position:', '').trim());
+  await expect(page.locator('picture.sdmc-photo, .sdmc-hero-photo img')).toHaveCount(0);
+  expect(imageRequests).toEqual([]);
 });

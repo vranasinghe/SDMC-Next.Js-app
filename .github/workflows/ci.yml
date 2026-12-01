@@ -1,0 +1,122 @@
+# Continuous integration for the SDMC website and admin panel.
+#
+# Runs on every push and pull request (and on demand). It builds and tests only: no deployment, no
+# secrets, read-only repository access. The PostgreSQL service is a throwaway container that exists
+# only for the job; its password is not a secret.
+#
+#   verify  what `npm run check` verifies locally, for BOTH environments (staging and production)
+#   e2e     Playwright against the production server build on a seeded test database:
+#           Edge (+ the admin acceptance journeys), Firefox and WebKit
+#
+# Not covered here: the comparison against the original static site (`test:visual`,
+# `test:regression`), which needs the old site and Python tooling.
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  TEST_DATABASE_URL: postgresql://sdmc:ci-only-throwaway@127.0.0.1:5432/sdmc_ci_test
+
+jobs:
+  verify:
+    name: verify (${{ matrix.sdmc_env }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        sdmc_env: [staging, production]
+    env:
+      SDMC_ENV: ${{ matrix.sdmc_env }}
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: sdmc
+          POSTGRES_PASSWORD: ci-only-throwaway
+          POSTGRES_DB: sdmc_ci_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U sdmc -d sdmc_ci_test" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      # Lifecycle scripts stay disabled; the one this project needs (prisma generate) runs explicitly.
+      - run: npm ci --ignore-scripts
+      - run: npm run db:generate
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run validate:content
+      - run: npm run sync:assets
+      - run: npm run validate:assets
+      - run: npm test
+      - run: npm run test:db
+      - run: npm run build
+      # Reported, not blocking: Prisma 7 depends on `effect`, which has a known advisory with no fix
+      # short of downgrading Prisma (docs/admin/06_SECURITY_REPORT.md §8). Make it blocking again
+      # (remove continue-on-error) once Prisma ships a fixed release.
+      - name: npm audit (runtime dependencies)
+        continue-on-error: true
+        run: npm audit --omit=dev --audit-level=high
+
+  e2e:
+    name: e2e (${{ matrix.browser }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - browser: edge
+            install: msedge
+            projects: --project=edge --project=journeys
+          - browser: firefox
+            install: firefox
+            projects: --project=firefox
+          - browser: webkit
+            install: webkit
+            projects: --project=webkit
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: sdmc
+          POSTGRES_PASSWORD: ci-only-throwaway
+          POSTGRES_DB: sdmc_ci_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U sdmc -d sdmc_ci_test" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run db:generate
+      - name: Install the test browser
+        run: npx playwright install --with-deps ${{ matrix.install }}
+      - run: npm run build
+      - run: npx playwright test ${{ matrix.projects }}
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-${{ matrix.browser }}
+          path: |
+            test-results/
+            playwright-report/
+          retention-days: 7

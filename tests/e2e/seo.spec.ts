@@ -64,7 +64,6 @@ for (const page of pages) {
     const html = await res.text();
     const head = html.slice(0, html.indexOf('</head>'));
     const url = page.key === '404.html' ? undefined : absoluteUrl(site.domain, page.route);
-    const image = `${site.domain}/${page.ogImage ?? seo.ogImage}`;
 
     const robots = [...head.matchAll(/<meta name="robots" content="([^"]*)"/g)].map((m) => m[1]);
     // The page's own value, exactly as on the static site. On 404 responses Next.js adds its own
@@ -77,10 +76,11 @@ for (const page of pages) {
     expect(attr(head, /<meta property="og:type" content="([^"]*)"/)).toBe('website');
     expect(attr(head, /<meta property="og:site_name" content="([^"]*)"/)).toBe(site.name);
     expect(attr(head, /<meta property="og:locale" content="([^"]*)"/)).toBe(site.locale);
-    expect(attr(head, /<meta property="og:image" content="([^"]*)"/)).toBe(image);
+    // No Open Graph / Twitter image: the app ships no images.
+    expect(attr(head, /<meta property="og:image" content="([^"]*)"/)).toBeUndefined();
     expect(attr(head, /<meta name="twitter:card" content="([^"]*)"/)).toBe(seo.twitterCard);
     expect(attr(head, /<meta name="twitter:title" content="([^"]*)"/)).toBe(page.title);
-    expect(attr(head, /<meta name="twitter:image" content="([^"]*)"/)).toBe(image);
+    expect(attr(head, /<meta name="twitter:image" content="([^"]*)"/)).toBeUndefined();
 
     const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1] ?? '');
     const expected = structuredData(content, page);
