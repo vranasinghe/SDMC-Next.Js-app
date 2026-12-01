@@ -14,7 +14,8 @@ export default defineConfig({
   fullyParallel: true,
   // Password hashing runs on the server's main thread; too many simultaneous sign-ins (16 workers on
   // a 32-core machine) queue past the timeouts. 8 workers keep the full run under a minute.
-  workers: 8,
+  // GitHub's runners have 4 vCPUs: WebKit timed out there with 8 workers, so CI uses 2.
+  workers: process.env.CI ? 2 : 8,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
