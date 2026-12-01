@@ -479,6 +479,55 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
 .sdmc-back-to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
 .sdmc-back-to-top:hover { background: var(--sdmc-blue); }
 
+/* Page-change loader (src/components/layout/NavigationLoader.tsx): logo inside a spinning ring
+   while a client-side navigation is pending. Above the sticky header (999), below the skip link
+   (10000). Under reduced motion (section 13) the ring rests as a static arc. */
+.sdmc-page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  background: var(--sdmc-grey);
+  animation: sdmc-page-loader-in 0.18s ease-out both;
+}
+.sdmc-page-loader-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(232px, 62vw);
+  aspect-ratio: 1;
+  margin-bottom: 32px;
+}
+.sdmc-page-loader-spinner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  animation: sdmc-page-loader-spin 1.1s linear infinite;
+}
+.sdmc-page-loader-track { fill: var(--sdmc-white); stroke: var(--sdmc-border); stroke-width: 3; }
+/* r = 56 → circumference ≈ 352; the arc covers about a third of it. */
+.sdmc-page-loader-arc { fill: none; stroke: var(--sdmc-red); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 118 234; }
+.sdmc-page-loader-logo { position: relative; width: 60%; height: auto; }
+.sdmc-page-loader-title {
+  margin: 0 0 10px;
+  font-family: var(--sdmc-font-heading);
+  font-size: clamp(22px, 1.1rem + 1.2vw, 32px);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--sdmc-heading);
+}
+.sdmc-page-loader-text { margin: 0; font-size: 16px; color: var(--sdmc-text-muted-on-grey); }
+@keyframes sdmc-page-loader-spin { to { transform: rotate(360deg); } }
+@keyframes sdmc-page-loader-in { from { opacity: 0; } }
+@media print { .sdmc-page-loader { display: none; } }
+
 /* ------------------------------------------------------------------ 12. Empty state */
 .sdmc-empty-state {
   text-align: center;

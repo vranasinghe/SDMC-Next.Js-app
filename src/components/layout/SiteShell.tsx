@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { BackToTop } from '@/components/layout/BackToTop';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
+import { NavigationLoader } from '@/components/layout/NavigationLoader';
 import { PageBanner } from '@/components/layout/PageBanner';
 import { RevealController } from '@/components/layout/RevealController';
 import { SkipToContent } from '@/components/layout/SkipToContent';
@@ -61,6 +62,7 @@ export function SiteShell({ page, content: c, children }: { page: PageMeta; cont
       />
       <BackToTop />
       <RevealController />
+      <NavigationLoader siteName={site.name} logo={logo} />
       {jsonLd && <JsonLd data={jsonLd} />}
     </Fragment>
   );
