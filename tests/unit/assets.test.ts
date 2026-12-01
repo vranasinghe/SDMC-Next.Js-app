@@ -1,5 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import sharp from 'sharp';
+import photography from '../../site/src/config/photography.json';
 import { describe, expect, it } from 'vitest';
 import { EXCLUDED_FILES, expectedPublicAssets, FONT_PRELOADS, FONT_STYLESHEET, GENERATED_TOKENS, STYLESHEETS } from '../../src/config/assets.ts';
 import { SDMC_ROOT } from '../../src/config/load.ts';
@@ -9,6 +11,17 @@ const headHtml = fs.readFileSync(path.join(SDMC_ROOT, 'src', 'partials', 'head.h
 const linked = (rel: string) => [...headHtml.matchAll(new RegExp(`<link rel="${rel}" href="\\{\\{ root \\}\\}([^"]+)"`, 'g'))].map((m) => `/${m[1]}`);
 
 describe('asset delivery matches the static site', () => {
+  it('every configured responsive image has exact real dimensions and byte size', async () => {
+    const served = expectedPublicAssets();
+    for (const photo of Object.values(photography.assets)) {
+      for (const variant of [...photo.sources, ...(photo.mobile ? [photo.mobile] : [])]) {
+        const source = path.join(SDMC_ROOT, 'src', variant.path);
+        const metadata = await sharp(source).metadata();
+        expect([metadata.width, metadata.height, fs.statSync(source).size]).toEqual([variant.width, variant.height, variant.bytes]);
+        expect(served.has(variant.path.replace(/^assets\//, ''))).toBe(true);
+      }
+    }
+  });
   it('stylesheets: same files in the same cascade order as head.html', () => {
     expect([FONT_STYLESHEET, ...STYLESHEETS]).toEqual(linked('stylesheet'));
   });
@@ -17,12 +30,13 @@ describe('asset delivery matches the static site', () => {
     expect([...FONT_PRELOADS]).toEqual(linked('preload').filter((h) => h.endsWith('.woff2')));
   });
 
-  it('serves css and fonts, plus the Bootstrap stylesheet and generated tokens, and no images', () => {
+  it('serves css, fonts, the brand logo and only configured photography', () => {
     const files = [...expectedPublicAssets().keys()];
     expect(files).toContain('vendor/bootstrap/bootstrap.min.css');
     expect(files).toContain(GENERATED_TOKENS);
     expect(files.some((f) => f.startsWith('fonts/') && f.endsWith('.woff2'))).toBe(true);
-    expect(files.some((f) => f.startsWith('images/'))).toBe(false);
+    expect(files.some((f) => f.startsWith('images/sdmc/'))).toBe(true);
+    expect(files.filter(f => f.startsWith('images/')).every(f => f.startsWith('images/sdmc/') || f === 'images/brand/sdmc-logo.png')).toBe(true);
   });
 
   it('never serves the orphan letterhead stylesheet or the legacy sdmc.js', () => {

@@ -1,11 +1,12 @@
 // npm run validate:assets
 //  1. every asset path named in the content exists in the source (sdmc/src), and every photograph
-//     variant still has the byte size recorded in photography.json (images unchanged);
+//     variant has the dimensions and byte size recorded in photography.json;
 //  2. public/assets is an exact mirror of the source: same files, byte-identical, nothing extra
 //     (so the orphan sdmc-letterhead.css and the legacy sdmc.js are never served);
 //  3. the generated design tokens match brand.json;
 //  4. every url() inside the served stylesheets resolves to a served file.
 import crypto from 'node:crypto';
+import sharp from 'sharp';
 import fs from 'node:fs';
 import path from 'node:path';
 import { expectedPublicAssets, GENERATED_TOKENS, PUBLIC_ASSETS, readTemplateManifest, toPosix, walk, withoutImageUrls } from '../src/config/assets.ts';
@@ -18,7 +19,7 @@ const sourceRoot = path.join(SDMC_ROOT, 'src');
 const sha = (f: string) => crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 
 function exists(where: string, assetPath: string, bytes?: number): void {
-  if (/\.(png|jpe?g|webp|gif|svg|ico)$/i.test(assetPath)) return;
+  if (/\.(png|jpe?g|webp|gif|svg|ico)$/i.test(assetPath) && !assetPath.startsWith('assets/images/sdmc/')) return;
   referenced += 1;
   const file = path.join(sourceRoot, assetPath);
   if (!fs.existsSync(file)) { errors.push(`${where}: missing file ${assetPath}`); return; }
@@ -42,6 +43,13 @@ try {
   }
   for (const [id, p] of Object.entries(config.photography?.assets ?? {})) {
     exists(`photography.json ${id}.src`, p.src);
+    for (const s of [...p.sources, ...(p.mobile ? [p.mobile] : [])]) {
+      const file = path.join(sourceRoot, s.path);
+      if (fs.existsSync(file)) {
+        const m = await sharp(file).metadata();
+        if (m.width !== s.width || m.height !== s.height || m.format !== 'webp') errors.push(`${id}: image metadata differs for ${s.path}`);
+      }
+    }
     for (const s of p.sources) exists(`photography.json ${id}.sources`, s.path, s.bytes);
     if (p.mobile) exists(`photography.json ${id}.mobile`, p.mobile.path, p.mobile.bytes);
   }
@@ -91,4 +99,4 @@ if (errors.length) {
   console.error(`✖ Asset validation failed with ${errors.length} error(s):\n${errors.map((e) => `  • ${e}`).join('\n')}`);
   process.exit(1);
 }
-console.log(`✔ Assets valid: ${referenced} content references present (photograph sizes unchanged); ${mirrored} served files byte-identical to source; tokens match brand.json; ${cssUrls} CSS url() references resolve`);
+console.log(`✔ Assets valid: ${referenced} content references present (photograph metadata verified); ${mirrored} served files byte-identical to source; tokens match brand.json; ${cssUrls} CSS url() references resolve`);

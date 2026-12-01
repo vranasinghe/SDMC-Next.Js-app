@@ -56,7 +56,7 @@ export function SiteShell({ page, content: c, children }: { page: PageMeta; cont
         legalLinks={nav.legalLinks}
         categories={getServiceCategories(c)}
         showLegalLinks={getLegalPublication(c).footerLinksVisible}
-        showPhotoDisclosure={false}
+        showPhotoDisclosure={Object.keys(c.config.photography?.assets ?? {}).length > 0}
         year={new Date().getFullYear()}
       />
       <BackToTop />

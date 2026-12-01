@@ -1,0 +1,410 @@
+[
+  {
+    "id": "hero-business-consultation",
+    "dimensions": [
+      1664,
+      936
+    ],
+    "src": "assets/images/sdmc/hero/hero-business-consultation-768.webp",
+    "variants": 4,
+    "mobile": {
+      "path": "assets/images/sdmc/hero/hero-business-consultation-mobile.webp",
+      "width": 768,
+      "height": 576,
+      "bytes": 29806
+    },
+    "exists": false,
+    "alt": "Sri Lankan professionals reviewing financial records at a meeting table.",
+    "focal": "75% 50%"
+  },
+  {
+    "id": "industries-businesses",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/home/industries-businesses-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Consultant and small business owner reviewing inventory records.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "faq-consultant",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/home/faq-consultant-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Advisor listening to a question during a business discussion.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "consultation-process",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/home/consultation-process-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Consultant explaining a financial plan to a business owner.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "consultation-cta-background",
+    "dimensions": [
+      1599,
+      533
+    ],
+    "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "why-choose-sdmc",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/home/why-choose-sdmc-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Financial professional checking statements against supporting records.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "category-corporate-payroll",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/categories/category-corporate-payroll-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "about-consulting",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/home/about-consulting-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Two professionals reviewing business records together.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "category-tax-compliance",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/categories/category-tax-compliance-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "Female advisor organising tax records with a male small business owner.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "category-business-financial",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/categories/category-business-financial-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "category-accounting-auditing",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/categories/category-accounting-auditing-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "category-erp-project",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/categories/category-erp-project-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-auditing",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-auditing-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Female auditor age 40 carefully cross checking paper evidence against a ledger with a calculator, a colleague observing, side view.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-bookkeeping-accounting",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-bookkeeping-accounting-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Woman bookkeeper age 30 recording transactions in a ledger beside a realistic laptop and neatly sorted plain invoices, overhead three quarter view.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "category-training-development",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/categories/category-training-development-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-company-secretarial",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-company-secretarial-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Male company secretary age 50 and female director reviewing a plain company records binder and meeting notes, no seals or official documents.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-tax-advisory",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-tax-advisory-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Male tax advisor age 45 assisting a woman entrepreneur with orderly expense receipts at a small desk, morning window light.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-business-consulting",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-business-consulting-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan woman management consultant age 45 facilitating a business planning conversation with two male SME founders, grounded working expressions.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-payroll-epf-etf",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-payroll-epf-etf-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Female payroll administrator age 35 verifying an anonymised payroll worksheet alongside a laptop and plain employee folders, no readable data.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-financial-restructuring",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-financial-restructuring-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Two senior Sri Lankan financial advisors, a woman and man, reviewing operating expenses and laying out plain cost planning papers at a table, serious constructive mood.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-investment-analysis",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-investment-analysis-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan female financial analyst studying printed comparative project budgets beside a calculator and laptop, no stock tickers, trading claims or returns.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "banner-about",
+    "dimensions": [
+      1671,
+      557
+    ],
+    "src": "assets/images/sdmc/banners/banner-about-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-erp-consulting",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-erp-consulting-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan male ERP consultant and female finance manager mapping an office workflow with simple sticky notes beside a laptop, no legible words or futuristic displays.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "banner-contact",
+    "dimensions": [
+      1671,
+      557
+    ],
+    "src": "assets/images/sdmc/banners/banner-contact-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "banner-services",
+    "dimensions": [
+      1671,
+      557
+    ],
+    "src": "assets/images/sdmc/banners/banner-services-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-project-management",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-project-management-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan woman project manager coordinating tasks with two colleagues around a project planning table with a simple paper schedule, no readable text.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "banner-knowledge-centre",
+    "dimensions": [
+      1671,
+      557
+    ],
+    "src": "assets/images/sdmc/banners/banner-knowledge-centre-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "service-employee-training",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "src": "assets/images/sdmc/services/service-employee-training-768.webp",
+    "variants": 4,
+    "mobile": null,
+    "exists": false,
+    "alt": "Sri Lankan male facilitator age 45 explaining spreadsheet skills on a laptop to three adult employees, practical small group training in a modest office.",
+    "focal": "50% 50%"
+  },
+  {
+    "id": "expertise-tax-compliance",
+    "dimensions": [
+      1120,
+      1400
+    ],
+    "src": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 30%"
+  },
+  {
+    "id": "expertise-accounting-finance",
+    "dimensions": [
+      1120,
+      1400
+    ],
+    "src": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 30%"
+  },
+  {
+    "id": "expertise-business-corporate",
+    "dimensions": [
+      1120,
+      1400
+    ],
+    "src": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+    "variants": 3,
+    "mobile": null,
+    "exists": false,
+    "alt": "",
+    "focal": "50% 30%"
+  }
+]

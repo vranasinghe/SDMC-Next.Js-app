@@ -1,0 +1,1385 @@
+[
+  {
+    "assetId": "hero-business-consultation",
+    "intendedSection": "hero-business-consultation",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Generate a wide cinematic editorial photograph of a contemporary business consultancy meeting inside a refined glass-walled boardroom. Three professional business advisors and a client are discussing a financial strategy using a laptop and neatly arranged documents. The people should be positioned primarily in the rightmost 45 percent of the composition. The left side must have a quiet, dark-neutral architectural background with generous negative space for website headings and call-to-action buttons.\n\nUse sophisticated navy business clothing, natural window lighting, subtle architectural depth, realistic facial expressions and understated office furniture. The atmosphere must communicate competence, trust and strategic business expertise.\n\nCamera: 35mm architectural editorial photography.\n\nAspect ratio: 16:9.\n\nTarget master size: approximately 1920 × 1080.\n\nGenerate a separately composed mobile version that preserves the subject while maintaining a suitable background for mobile text.\n\nDo not embed text, headings, logos, buttons or gradients into the photograph. Apply required text-protection overlays in CSS.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.7777777777777777,
+    "masterFilename": "assets/images/sdmc/hero/hero-business-consultation.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/hero/hero-business-consultation-768.webp",
+        "width": 768,
+        "height": 432,
+        "bytes": 29986
+      },
+      {
+        "path": "assets/images/sdmc/hero/hero-business-consultation-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 53656
+      },
+      {
+        "path": "assets/images/sdmc/hero/hero-business-consultation-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 78050
+      },
+      {
+        "path": "assets/images/sdmc/hero/hero-business-consultation.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 83434
+      }
+    ],
+    "mobile": {
+      "path": "assets/images/sdmc/hero/hero-business-consultation-mobile.webp",
+      "width": 768,
+      "height": 576,
+      "bytes": 29776
+    },
+    "actualDimensions": [
+      1672,
+      941
+    ],
+    "alt": "",
+    "focal": "75% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval",
+    "mobileGenerationPrompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Separately composed mobile homepage photograph, 4:3 landscape. A senior advisor and a client at a modern consultancy meeting table in a glass office. Subjects visible in center and right with natural expressions, laptop and orderly papers. Quiet upper left architectural space. Medium camera distance. No text or overlays."
+  },
+  {
+    "assetId": "about-consulting",
+    "intendedSection": "about-consulting",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Generate a professional editorial photograph of two experienced business advisors reviewing financial records together at a contemporary office desk. One advisor is explaining a point in a document while the other listens attentively. Include realistic papers, a laptop and subtle modern architectural details. Use soft daylight, neutral clothing and a calm, credible atmosphere.\n\nThe composition should feel like an authentic working moment rather than a posed team photograph.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/home/about-consulting.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/home/about-consulting-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 19028
+      },
+      {
+        "path": "assets/images/sdmc/home/about-consulting-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 35434
+      },
+      {
+        "path": "assets/images/sdmc/home/about-consulting-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 66828
+      },
+      {
+        "path": "assets/images/sdmc/home/about-consulting.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 85292
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Two advisors reviewing documents together beside a laptop.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "why-choose-sdmc",
+    "intendedSection": "why-choose-sdmc",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Generate a premium corporate editorial photograph of a meticulous financial professional reviewing business reports and comparing financial records at an organized modern workstation. Include realistic financial documents, a calculator and a laptop with no readable confidential content.\n\nUse a three-quarter camera angle, refined neutral color grading and soft directional daylight. Communicate accuracy, expertise, accountability and attention to detail.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/home/why-choose-sdmc.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/home/why-choose-sdmc-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 19252
+      },
+      {
+        "path": "assets/images/sdmc/home/why-choose-sdmc-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 35532
+      },
+      {
+        "path": "assets/images/sdmc/home/why-choose-sdmc-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 62390
+      },
+      {
+        "path": "assets/images/sdmc/home/why-choose-sdmc.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 78630
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "A financial professional reviewing documents at an organized workstation.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "industries-businesses",
+    "intendedSection": "industries-businesses",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Generate a modern documentary-style photograph of a business consultant meeting a small enterprise owner in an organized commercial workspace. The background may contain neatly arranged products or business inventory, with the primary subjects discussing operations and business records.\n\nThe scene should communicate practical business support across different industries, not a generic boardroom meeting.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/home/industries-businesses.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/home/industries-businesses-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 27912
+      },
+      {
+        "path": "assets/images/sdmc/home/industries-businesses-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 51596
+      },
+      {
+        "path": "assets/images/sdmc/home/industries-businesses-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 92020
+      },
+      {
+        "path": "assets/images/sdmc/home/industries-businesses.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 116056
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "An advisor and business owner discussing records in a commercial workspace.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "consultation-process",
+    "intendedSection": "consultation-process",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Generate a sophisticated editorial photograph of a consultant explaining a structured business plan to a client seated across a clean meeting table. Include a tablet or laptop, a few organized documents and natural hand gestures.\n\nThe atmosphere should be reassuring, collaborative and solution-oriented. Use a medium camera shot with natural expressions and realistic body language.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/home/consultation-process.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/home/consultation-process-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 17618
+      },
+      {
+        "path": "assets/images/sdmc/home/consultation-process-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 30632
+      },
+      {
+        "path": "assets/images/sdmc/home/consultation-process-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 53204
+      },
+      {
+        "path": "assets/images/sdmc/home/consultation-process.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 64914
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "A consultant explaining documents to a client across a meeting table.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "faq-consultant",
+    "intendedSection": "faq-consultant",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Generate a premium candid photograph of a friendly, experienced professional advisor attentively listening to a client's question. Use a calm contemporary office setting, soft daylight, subtle background blur and a genuine approachable expression.\n\nAvoid looking directly at the camera. The image should communicate clear communication, patience and professional guidance.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/home/faq-consultant.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/home/faq-consultant-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 14832
+      },
+      {
+        "path": "assets/images/sdmc/home/faq-consultant-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 27830
+      },
+      {
+        "path": "assets/images/sdmc/home/faq-consultant-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 51962
+      },
+      {
+        "path": "assets/images/sdmc/home/faq-consultant.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 68478
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "An advisor listening attentively to a client.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "consultation-cta-background",
+    "intendedSection": "consultation-cta-background",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Generate a minimalist panoramic photograph of a sophisticated contemporary office interior with glass partitions, subtle architectural lines, restrained navy and grey accents and soft natural lighting.\n\nUse an uncluttered composition with no prominent foreground subjects. Design the image to work beneath a dark navy CSS overlay and centered white call-to-action text.\n\nAspect ratio: 3:1.\n\nTarget size: approximately 1920 × 640.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 3,
+    "masterFilename": "assets/images/sdmc/home/consultation-cta-background.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+        "width": 768,
+        "height": 256,
+        "bytes": 21824
+      },
+      {
+        "path": "assets/images/sdmc/home/consultation-cta-background-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 43926
+      },
+      {
+        "path": "assets/images/sdmc/home/consultation-cta-background-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 66610
+      },
+      {
+        "path": "assets/images/sdmc/home/consultation-cta-background.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 86536
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1920,
+      640
+    ],
+    "alt": "",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "expertise-tax-compliance",
+    "intendedSection": "expertise-tax-compliance",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. An experienced tax professional carefully reviewing organized tax-related financial documents at a modern workstation. Include a realistic calculator, laptop and understated business clothing. Use a refined medium portrait composition with confident, focused body language.\n\nAspect ratio: 4:5.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 0.8,
+    "masterFilename": "assets/images/sdmc/expertise/expertise-tax-compliance.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/expertise/expertise-tax-compliance-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 26110
+      },
+      {
+        "path": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 47512
+      },
+      {
+        "path": "assets/images/sdmc/expertise/expertise-tax-compliance.webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 76898
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1120,
+      1400
+    ],
+    "alt": "",
+    "focal": "50% 30%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "expertise-accounting-finance",
+    "intendedSection": "expertise-accounting-finance",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A financial analyst reviewing numerical reports and accounting records in a contemporary office environment. Capture an authentic working moment with a clean desk, subtle architectural background and natural lighting.\n\nAspect ratio: 4:5.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 0.8,
+    "masterFilename": "assets/images/sdmc/expertise/expertise-accounting-finance.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/expertise/expertise-accounting-finance-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 25650
+      },
+      {
+        "path": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 47786
+      },
+      {
+        "path": "assets/images/sdmc/expertise/expertise-accounting-finance.webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 77506
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1120,
+      1400
+    ],
+    "alt": "",
+    "focal": "50% 30%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "expertise-business-corporate",
+    "intendedSection": "expertise-business-corporate",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A confident senior business consultant engaged in a strategic planning discussion inside a refined meeting room. Use a medium portrait composition, understated navy clothing and realistic professional expressions.\n\nAspect ratio: 4:5.\n\nAll expertise images must preserve card-text contrast, including hover, keyboard focus and touch-device states.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 0.8,
+    "masterFilename": "assets/images/sdmc/expertise/expertise-business-corporate.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/expertise/expertise-business-corporate-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 22176
+      },
+      {
+        "path": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+        "width": 768,
+        "height": 960,
+        "bytes": 39782
+      },
+      {
+        "path": "assets/images/sdmc/expertise/expertise-business-corporate.webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 66488
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1120,
+      1400
+    ],
+    "alt": "",
+    "focal": "50% 30%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "category-tax-compliance",
+    "intendedSection": "category-tax-compliance",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A modern tax advisor and business owner reviewing organized financial records together at a minimalist office table. Include understated financial paperwork and a realistic laptop. Communicate clarity, regulatory responsibility and professional guidance.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/categories/category-tax-compliance.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/categories/category-tax-compliance-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 20406
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-tax-compliance-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 37002
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-tax-compliance-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 66500
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-tax-compliance.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 84216
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "An advisor and client reviewing financial documents.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "category-accounting-auditing",
+    "intendedSection": "category-accounting-auditing",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Two accounting professionals carefully cross-checking financial statements and supporting documents. Include an organized workspace, calculator and natural office lighting. Communicate precision, transparency and reliability.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/categories/category-accounting-auditing.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/categories/category-accounting-auditing-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21528
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-accounting-auditing-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 39204
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-accounting-auditing-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 69706
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-accounting-auditing.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 86930
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Two accounting professionals checking documents beside a calculator.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "category-corporate-payroll",
+    "intendedSection": "category-corporate-payroll",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A corporate administration professional reviewing anonymized employee records and organized payroll documents beside a laptop. Use a refined contemporary office environment and neatly arranged neutral folders.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/categories/category-corporate-payroll.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/categories/category-corporate-payroll-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 19540
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-corporate-payroll-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 37406
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-corporate-payroll-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 67118
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-corporate-payroll.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 84372
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "An administrator reviewing records beside a laptop.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "category-business-financial",
+    "intendedSection": "category-business-financial",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A small group of professional advisors and business leaders collaborating around a modern meeting table, reviewing a structured business strategy. Use an authentic candid composition with realistic documents and subtle architectural depth.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/categories/category-business-financial.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/categories/category-business-financial-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 25422
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-business-financial-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 46766
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-business-financial-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 80996
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-business-financial.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 99906
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "A team discussing a plan around a meeting table.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "category-erp-project",
+    "intendedSection": "category-erp-project",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A technology consultant and business operations manager reviewing an enterprise workflow on a laptop in a contemporary office. Include subtle workflow diagrams without readable text, realistic equipment and collaborative body language.\n\nAvoid futuristic technology, holograms and glowing graphics.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/categories/category-erp-project.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/categories/category-erp-project-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21972
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-erp-project-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 40422
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-erp-project-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 72854
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-erp-project.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 92346
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Two professionals discussing a laptop and workflow diagram.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "category-training-development",
+    "intendedSection": "category-training-development",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A professional facilitator leading a small employee development workshop inside a modern training room. Show participants engaged in practical discussion, using notebooks or laptops. Use documentary-style photography and natural daylight.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/categories/category-training-development.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/categories/category-training-development-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 25316
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-training-development-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 46490
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-training-development-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 80866
+      },
+      {
+        "path": "assets/images/sdmc/categories/category-training-development.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 100736
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "A facilitator leading a small group workshop.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-tax-advisory",
+    "intendedSection": "service-tax-advisory",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. An experienced tax consultant providing personalized tax guidance to a business owner during a private consultation. Show carefully arranged financial records and a modern workstation. Communicate responsible planning and expert support without displaying readable tax information.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-tax-advisory.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-tax-advisory-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21076
+      },
+      {
+        "path": "assets/images/sdmc/services/service-tax-advisory-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 38466
+      },
+      {
+        "path": "assets/images/sdmc/services/service-tax-advisory-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 68564
+      },
+      {
+        "path": "assets/images/sdmc/services/service-tax-advisory.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 85904
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a tax advisory session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-auditing",
+    "intendedSection": "service-auditing",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A professional auditor examining supporting financial records and comparing documents with a laptop. Use a close three-quarter angle with natural lighting, visible attention to detail and an organized office environment.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-auditing.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-auditing-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 18210
+      },
+      {
+        "path": "assets/images/sdmc/services/service-auditing-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 31930
+      },
+      {
+        "path": "assets/images/sdmc/services/service-auditing-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 56826
+      },
+      {
+        "path": "assets/images/sdmc/services/service-auditing.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 70366
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a auditing session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-bookkeeping-accounting",
+    "intendedSection": "service-bookkeeping-accounting",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. An overhead three-quarter editorial photograph of a bookkeeper organizing invoices, recording financial transactions and reviewing an accounting worksheet beside a laptop and calculator. Use clean contemporary office styling and anonymized documents.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-bookkeeping-accounting.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-bookkeeping-accounting-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21460
+      },
+      {
+        "path": "assets/images/sdmc/services/service-bookkeeping-accounting-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 40650
+      },
+      {
+        "path": "assets/images/sdmc/services/service-bookkeeping-accounting-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 74690
+      },
+      {
+        "path": "assets/images/sdmc/services/service-bookkeeping-accounting.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 93930
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a bookkeeping accounting session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-company-secretarial",
+    "intendedSection": "service-company-secretarial",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A senior corporate administration advisor reviewing company governance records with a business director inside a modern meeting room. Include neutral record folders and neatly organized documentation.\n\nDo not include fake seals, government documents or company certifications.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-company-secretarial.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-company-secretarial-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21406
+      },
+      {
+        "path": "assets/images/sdmc/services/service-company-secretarial-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 39532
+      },
+      {
+        "path": "assets/images/sdmc/services/service-company-secretarial-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 71418
+      },
+      {
+        "path": "assets/images/sdmc/services/service-company-secretarial.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 90968
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a company secretarial session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-payroll-epf-etf",
+    "intendedSection": "service-payroll-epf-etf",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A professional payroll specialist checking anonymized employee payment records at a modern workstation. Include a laptop, organized administrative folders and realistic office accessories.\n\nCommunicate confidentiality, accuracy and efficient administration.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-payroll-epf-etf.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-payroll-epf-etf-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 19994
+      },
+      {
+        "path": "assets/images/sdmc/services/service-payroll-epf-etf-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 35128
+      },
+      {
+        "path": "assets/images/sdmc/services/service-payroll-epf-etf-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 60288
+      },
+      {
+        "path": "assets/images/sdmc/services/service-payroll-epf-etf.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 74942
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a payroll epf etf session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-business-consulting",
+    "intendedSection": "service-business-consulting",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A professional business strategist facilitating a focused planning session with two company founders. Capture natural collaborative discussion, realistic planning documents and a contemporary meeting room.\n\nCommunicate business growth, strategic thinking and practical decision-making.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-business-consulting.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-business-consulting-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 27028
+      },
+      {
+        "path": "assets/images/sdmc/services/service-business-consulting-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 50902
+      },
+      {
+        "path": "assets/images/sdmc/services/service-business-consulting-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 91554
+      },
+      {
+        "path": "assets/images/sdmc/services/service-business-consulting.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 114794
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a business consulting session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-investment-analysis",
+    "intendedSection": "service-investment-analysis",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A sophisticated financial analyst comparing investment alternatives and business project budgets at a refined office desk. Include a laptop, neutral printed charts and financial worksheets without readable figures.\n\nAvoid stock market tickers, cryptocurrency, cash piles or guaranteed return imagery.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-investment-analysis.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-investment-analysis-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 16944
+      },
+      {
+        "path": "assets/images/sdmc/services/service-investment-analysis-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 30262
+      },
+      {
+        "path": "assets/images/sdmc/services/service-investment-analysis-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 53694
+      },
+      {
+        "path": "assets/images/sdmc/services/service-investment-analysis.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 68158
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a investment analysis session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-financial-restructuring",
+    "intendedSection": "service-financial-restructuring",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. Two senior financial and operations consultants reviewing expenditure records and discussing a revised business operating plan. Use serious but constructive expressions, a modern workspace and organized financial documents.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-financial-restructuring.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-financial-restructuring-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 24346
+      },
+      {
+        "path": "assets/images/sdmc/services/service-financial-restructuring-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 46532
+      },
+      {
+        "path": "assets/images/sdmc/services/service-financial-restructuring-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 91848
+      },
+      {
+        "path": "assets/images/sdmc/services/service-financial-restructuring.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 117294
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a financial restructuring session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-erp-consulting",
+    "intendedSection": "service-erp-consulting",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. An enterprise systems consultant collaborating with a finance manager to map an operational workflow using a laptop and simple planning materials. Use a sophisticated but realistic technology-enabled office environment.\n\nAvoid invented software branding and futuristic dashboards.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-erp-consulting.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-erp-consulting-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21936
+      },
+      {
+        "path": "assets/images/sdmc/services/service-erp-consulting-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 41394
+      },
+      {
+        "path": "assets/images/sdmc/services/service-erp-consulting-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 74598
+      },
+      {
+        "path": "assets/images/sdmc/services/service-erp-consulting.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 94606
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a erp consulting session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-project-management",
+    "intendedSection": "service-project-management",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. 4:3 landscape editorial photograph. A female project manager and two colleagues coordinate a project at a clean contemporary meeting table with closed plain notebooks, laptops seen ONLY from the back, and blank neutral stationery. All monitors and screens face away from camera. No charts on walls, no whiteboards, no printed writing, no text anywhere. Natural engaged conversation with realistic anatomy and restrained clothing.",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-project-management.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-project-management-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21456
+      },
+      {
+        "path": "assets/images/sdmc/services/service-project-management-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 38634
+      },
+      {
+        "path": "assets/images/sdmc/services/service-project-management-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 69038
+      },
+      {
+        "path": "assets/images/sdmc/services/service-project-management.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 84832
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a project management session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "service-employee-training",
+    "intendedSection": "service-employee-training",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. An experienced corporate trainer demonstrating practical business skills to a small group of adult employees in a bright modern training room. Show authentic engagement, realistic laptops and notebooks.\n\nAspect ratio: 4:3.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 1.3333333333333333,
+    "masterFilename": "assets/images/sdmc/services/service-employee-training.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/services/service-employee-training-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 18004
+      },
+      {
+        "path": "assets/images/sdmc/services/service-employee-training-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 31746
+      },
+      {
+        "path": "assets/images/sdmc/services/service-employee-training-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 55660
+      },
+      {
+        "path": "assets/images/sdmc/services/service-employee-training.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 68510
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1440,
+      1080
+    ],
+    "alt": "Professionals working with documents and laptops during a employee training session.",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "banner-about",
+    "intendedSection": "banner-about",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A wide architectural photograph of a sophisticated modern consultancy office with glass partitions, understated interior design and soft natural daylight. Include a visually quiet central region for text.\n\nAspect ratio: 3:1.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 3,
+    "masterFilename": "assets/images/sdmc/banners/banner-about.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/banners/banner-about-768.webp",
+        "width": 768,
+        "height": 256,
+        "bytes": 22260
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-about-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 40952
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-about-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 61050
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-about.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 77072
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1920,
+      640
+    ],
+    "alt": "",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "banner-services",
+    "intendedSection": "banner-services",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A panoramic corporate editorial photograph of a refined business meeting environment with subtle financial planning materials and modern architecture. Keep the center uncluttered for the services page heading.\n\nAspect ratio: 3:1.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 3,
+    "masterFilename": "assets/images/sdmc/banners/banner-services.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/banners/banner-services-768.webp",
+        "width": 768,
+        "height": 256,
+        "bytes": 22938
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-services-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 42634
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-services-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 62880
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-services.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 77462
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1920,
+      640
+    ],
+    "alt": "",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "banner-knowledge-centre",
+    "intendedSection": "banner-knowledge-centre",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A premium panoramic photograph of a contemporary professional research workspace, with neatly organized reports, subtle bookshelves and a laptop. Use elegant neutral tones and soft lighting.\n\nCommunicate reliable knowledge, professional insight and continuing education.\n\nAspect ratio: 3:1.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 3,
+    "masterFilename": "assets/images/sdmc/banners/banner-knowledge-centre.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/banners/banner-knowledge-centre-768.webp",
+        "width": 768,
+        "height": 256,
+        "bytes": 31208
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-knowledge-centre-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 53534
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-knowledge-centre-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 76424
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-knowledge-centre.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 93688
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1920,
+      640
+    ],
+    "alt": "",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  },
+  {
+    "assetId": "banner-contact",
+    "intendedSection": "banner-contact",
+    "prompt": "Ultra-realistic premium corporate editorial photography for a contemporary international tax accounting consultancy in Sri Lanka. Modern restrained office, soft natural daylight, realistic anatomy, realistic skin and expressions, neutral-cool grade, subtle warm highlights, navy and neutral clothing. Generic illustrative people and locations, never actual SDMC staff or premises. No embedded text, logos, watermarks, fake certificates, readable confidential information, neon, holograms, distortions, extra fingers, plastic skin or exaggerated luxury. A sophisticated panoramic photograph of a welcoming contemporary office reception or meeting environment with subtle architectural lines, natural lighting and restrained corporate colors.\n\nDo not invent visible SDMC signage or imply that the generated office is the actual SDMC premises.\n\nAspect ratio: 3:1.\n",
+    "negativePrompt": "No text, logos, watermarks, invented credentials, confidential information, distorted anatomy or exaggerated luxury.",
+    "aspectRatio": 3,
+    "masterFilename": "assets/images/sdmc/banners/banner-contact.webp",
+    "responsiveVariants": [
+      {
+        "path": "assets/images/sdmc/banners/banner-contact-768.webp",
+        "width": 768,
+        "height": 256,
+        "bytes": 30936
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-contact-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 54960
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-contact-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 77022
+      },
+      {
+        "path": "assets/images/sdmc/banners/banner-contact.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 95156
+      }
+    ],
+    "mobile": null,
+    "actualDimensions": [
+      1920,
+      640
+    ],
+    "alt": "",
+    "focal": "50% 50%",
+    "provenance": "AI-generated with built-in image_gen; illustrative people and locations.",
+    "usageRightsStatus": "Generated for this project; client publication review pending.",
+    "integrationStatus": "Configured static fallback; CMS overrides preserved.",
+    "visualApprovalStatus": "Pending client approval"
+  }
+]

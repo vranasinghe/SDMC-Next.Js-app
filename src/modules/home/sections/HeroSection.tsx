@@ -1,3 +1,4 @@
+import { Photograph } from '@/components/media/Photograph';
 import { DecorImage } from '@/components/media/DecorImage';
 import { SiteLink } from '@/components/navigation/SiteLink';
 import type { PhotoRef, SdmcConfig } from '@/config';
@@ -6,9 +7,10 @@ import { toRoute } from '@/lib/routing/legacy';
 type Hero = SdmcConfig['home']['hero'];
 
 /** 01 · Hero (template: slider-area slider2). The hero image is eager with fetchpriority=high and a mobile <source>. */
-export function HeroSection({ hero, photo: _photo }: { hero: Hero; photo: PhotoRef | null }) {
+export function HeroSection({ hero, photo }: { hero: Hero; photo: PhotoRef | null }) {
   return (
     <section className="slider-area slider2 sdmc-hero d-flex align-items-center" aria-labelledby="hero-title">
+      <div className="sdmc-hero-photo">{photo && <Photograph photo={photo} priority />}</div>
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-7">

@@ -97,10 +97,11 @@ test('negative: an injected inline script and an unlisted style attribute are bl
   expect(v.some((x) => x.startsWith('style-src'))).toBe(true);
 });
 
-test('no photographs are rendered or requested (photography is not shipped with this app)', async ({ page }) => {
-  const imageRequests: string[] = [];
-  page.on('request', (r) => { if (new URL(r.url()).pathname.startsWith('/assets/images/')) imageRequests.push(r.url()); });
+test('approved static photographs load without broken image responses', async ({ page }) => {
+  const failures: string[] = [];
+  page.on('response', r => { if (r.url().includes('/assets/images/sdmc/') && r.status() >= 400) failures.push(r.url()); });
   await page.goto('/');
-  await expect(page.locator('picture.sdmc-photo, .sdmc-hero-photo img')).toHaveCount(0);
-  expect(imageRequests).toEqual([]);
+  await expect(page.locator('.sdmc-hero-photo img')).toHaveAttribute('fetchpriority', 'high');
+  await expect(page.locator('.sdmc-hero-photo source')).toHaveAttribute('media', '(max-width: 767px)');
+  expect(failures).toEqual([]);
 });

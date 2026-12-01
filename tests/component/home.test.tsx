@@ -40,10 +40,11 @@ describe('HomePage (M4)', () => {
     expect(root.textContent).not.toMatch(/★|rating|testimonial from/i);
   });
 
-  it('renders no photographs: photography is not shipped with this app', () => {
+  it('renders responsive photography and prioritizes only the hero', () => {
     const root = renderHome();
-    expect(root.querySelector('.sdmc-hero-photo img')).toBeNull();
-    expect(root.querySelectorAll('picture.sdmc-photo')).toHaveLength(0);
+    expect(root.querySelector('.sdmc-hero-photo img')?.getAttribute('fetchpriority')).toBe('high');
+    expect(root.querySelectorAll('picture.sdmc-photo').length).toBeGreaterThan(10);
+    expect(root.querySelectorAll('img[loading="eager"]')).toHaveLength(1);
   });
 
   it('shows all 6 categories, 6 industries and every FAQ answer', () => {

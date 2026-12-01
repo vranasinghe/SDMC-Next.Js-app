@@ -28,11 +28,22 @@ describe('Breadcrumb', () => {
 });
 
 describe('Photograph', () => {
-  it('renders nothing: photographs are not shipped', () => {
+  it('renders CMS-selected media and rejects unconfigured static paths', () => {
+    const base = getSlotPhoto(getStaticContent(), 'about')!;
+    const src = 'media/example/owner-photo.webp';
+    const uploaded = { ...base, id: 'media-example', src, sources: [{ path: src, width: 800, height: 600, bytes: 1000 }], mobile: null };
+    const { container, rerender } = render(<Photograph photo={uploaded} />);
+    expect(container.querySelector('img')?.getAttribute('src')).toBe('/' + src);
+    rerender(<Photograph photo={{ ...base, src: 'assets/images/legacy/unapproved.webp' }} />);
+    expect(container.querySelector('img')).toBeNull();
+  });
+  it('renders approved static sources with reserved dimensions and lazy loading', () => {
     const photo = getSlotPhoto(getStaticContent(), 'about');
     expect(photo).not.toBeNull();
     const { container } = render(<Photograph photo={photo!} />);
-    expect(container.querySelector('img')).toBeNull();
+    expect(container.querySelector('img')?.getAttribute('src')).toBe('/' + photo!.src);
+    expect(container.querySelector('img')?.getAttribute('loading')).toBe('lazy');
+    expect(container.querySelector('img')?.getAttribute('width')).toBe(String(photo!.width));
   });
 });
 
