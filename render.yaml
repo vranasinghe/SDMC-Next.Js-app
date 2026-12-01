@@ -1,0 +1,64 @@
+# Render Blueprint for the SDMC website (docs/admin/12_RENDER_DEPLOYMENT.md).
+# Spec: https://render.com/docs/blueprint-spec — validate with `render blueprints validate render.yaml`.
+#
+# One Node.js web service running the Next.js standalone server. External resources:
+#   - Database: Supabase PostgreSQL (DATABASE_URL, TLS verified against certs/supabase-prod-ca-2021.crt)
+#   - Media:    Supabase Storage through its S3-compatible API (Render's disk is ephemeral)
+# Never put secret values in this file: secrets use `sync: false` (entered in the Dashboard when the
+# Blueprint is created) or `generateValue: true`.
+services:
+  - type: web
+    name: sdmc-website
+    runtime: node # Node.js version from .nvmrc (24)
+    # Free: sleeps after 15 idle minutes, and pre-deploy commands are not available, so run
+    # `npm run db:migrate` yourself before deploying a release that adds a migration. On a paid plan
+    # (e.g. 0.5c-512mb) add:  preDeployCommand: npm run db:migrate
+    plan: free
+    region: singapore # nearest Render region to the Supabase project (Tokyo); cannot be changed later
+    # npm ci runs `prisma generate` (postinstall); the build syncs assets and prepares
+    # .next/standalone (static files and certs/ copied in, any .env removed).
+    buildCommand: npm ci && npm run build
+    startCommand: node .next/standalone/server.js
+    healthCheckPath: /robots.txt # served without a database query
+    autoDeployTrigger: checksPass # deploy main only after the GitHub Actions CI passes
+    envVars:
+      # Security headers and redirects are fixed at build time; the server refuses to start if the
+      # runtime value differs from the build's. Start as staging (noindex, robots Disallow) and
+      # change to production when the real domain is connected.
+      - key: SDMC_ENV
+        value: staging
+      # Render routes traffic to 0.0.0.0:$PORT; the standalone server binds to HOSTNAME.
+      - key: HOSTNAME
+        value: 0.0.0.0
+
+      # Supabase Session pooler (5432) with sslmode=verify-full&sslrootcert=certs/supabase-prod-ca-2021.crt
+      - key: DATABASE_URL
+        sync: false
+      # Supabase's session pool is small on the free tier; leave room for local development and migrations.
+      - key: DATABASE_POOL_MAX
+        value: "5"
+
+      - key: BETTER_AUTH_SECRET
+        generateValue: true
+      # The service's public URL (https://<name>.onrender.com). Replace with the custom domain
+      # (e.g. https://www.sdmc.lk) when it is connected.
+      - key: BETTER_AUTH_URL
+        fromService:
+          name: sdmc-website
+          type: web
+          envVarKey: RENDER_EXTERNAL_URL
+
+      # Uploaded images: Supabase Storage (private bucket) via S3. Credentials come from the
+      # standard AWS variables; the S3 keys bypass Supabase RLS, so they stay server-side only.
+      - key: MEDIA_STORAGE
+        value: s3
+      - key: MEDIA_S3_BUCKET
+        value: sdmc-media
+      - key: MEDIA_S3_REGION
+        value: ap-northeast-1
+      - key: MEDIA_S3_ENDPOINT # https://<project-ref>.storage.supabase.co/storage/v1/s3
+        sync: false
+      - key: AWS_ACCESS_KEY_ID
+        sync: false
+      - key: AWS_SECRET_ACCESS_KEY
+        sync: false

@@ -63,6 +63,8 @@ variables, never in a file inside the image.
 Security headers and redirects are fixed at build time, so **one build serves one environment**.
 The server refuses to start if `SDMC_ENV` differs from the build's.
 
+**Render:** `render.yaml` defines the service; follow [12_RENDER_DEPLOYMENT.md](12_RENDER_DEPLOYMENT.md).
+
 **Option A — Node.js host**
 
 ```powershell
