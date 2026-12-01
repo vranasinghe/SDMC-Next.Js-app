@@ -18,7 +18,8 @@ export function testDatabaseUrl(): string {
 /** Applies the committed migrations (prisma migrate deploy) to the test database. */
 export function migrateTestDatabase(url = testDatabaseUrl()): void {
   const cli = path.join('node_modules', 'prisma', 'build', 'index.js');
-  execFileSync(process.execPath, [cli, 'migrate', 'deploy'], { env: { ...process.env, DATABASE_URL: url }, stdio: ['ignore', 'ignore', 'inherit'] });
+  // Override both URLs so a Supabase DIRECT_URL can never redirect test migrations to the app DB.
+  execFileSync(process.execPath, [cli, 'migrate', 'deploy'], { env: { ...process.env, DATABASE_URL: url, DIRECT_URL: url }, stdio: ['ignore', 'ignore', 'inherit'] });
 }
 
 interface RawDb {

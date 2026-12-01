@@ -48,7 +48,8 @@ variables, never in a file inside the image.
 | Variable | Required | Notes |
 |---|---|---|
 | `SDMC_ENV` | yes | `production` for the live site, `staging` otherwise. **Must match the build** (§4) |
-| `DATABASE_URL` | yes | PostgreSQL connection string, with TLS where the provider supports it (`?sslmode=require`) |
+| `DATABASE_URL` | yes | PostgreSQL connection string, with verified TLS where the provider supports it (`?sslmode=verify-full`, plus `sslrootcert=certs/….crt` for a private CA such as Supabase's; see `11_SUPABASE_SETUP.md`) |
+| `DIRECT_URL` | with a transaction pooler | Connection used by `npm run db:migrate`; Prisma CLI TLS syntax (`sslmode=require&sslaccept=strict&sslcert=…`) |
 | `BETTER_AUTH_SECRET` | yes | 32+ random characters, unique per environment. Changing it signs everyone out |
 | `BETTER_AUTH_URL` | yes | The public origin, e.g. `https://www.sdmc.lk` |
 | `MEDIA_STORAGE` | yes in production | `s3` (recommended) or `fs` with a persistent volume |

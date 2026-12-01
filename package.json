@@ -32,6 +32,7 @@
     "sync:assets": "node scripts/sync-assets.ts",
     "db:local": "node scripts/db-local.ts",
     "db:generate": "prisma generate",
+    "db:check": "node scripts/check-database.ts",
     "db:migrate": "prisma migrate deploy",
     "db:migrate:dev": "prisma migrate dev",
     "db:seed": "node prisma/seed.ts",

@@ -31,6 +31,8 @@ site/build/css-optimise-report.json
 *.pem
 *.key
 *.crt
+# Exception: public CA certificates for verifying database TLS (no private keys belong here).
+!certs/*.crt
 *.p12
 *.pfx
 *.dump

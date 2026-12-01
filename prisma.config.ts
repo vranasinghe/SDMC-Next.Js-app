@@ -12,5 +12,6 @@ export default defineConfig({
     path: 'prisma/migrations',
     seed: 'node prisma/seed.ts',
   },
-  datasource: { url: env('DATABASE_URL') },
+  // Supabase runtime traffic may use transaction pooling; migrations need a direct/session URL.
+  datasource: { url: process.env.DIRECT_URL?.trim() || env('DATABASE_URL') },
 });

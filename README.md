@@ -78,6 +78,10 @@ npm run dev                          # http://localhost:3000, admin at http://lo
 
 Set `BETTER_AUTH_SECRET` in `.env` to a long random value before signing in (see below). After a restart of the computer, start the local database again with `npm run db:local -- start`. On Windows PowerShell, use `npm.cmd` if the execution policy blocks `npm`.
 
+### Supabase Database
+
+Supabase can host this application's PostgreSQL database while Prisma, Better Auth and the CMS keep their existing roles. Set the server-only `DATABASE_URL` for runtime queries and optional `DIRECT_URL` for migrations. Follow [the Supabase setup guide](docs/admin/11_SUPABASE_SETUP.md) for connection modes, database access restrictions, existing-content migration and local test isolation. Connections verify TLS against Supabase's root CA in `certs/supabase-prod-ca-2021.crt`, and the two URLs use different TLS parameters (the guide explains why). Run `npm run db:check` to verify connectivity and the installed schema. Changing connection strings alone does not transfer existing content or uploaded files.
+
 ## Environment variables
 
 `.env.example` documents every variable with placeholder values. `.env` is git-ignored; never commit real values. In production, set them as environment variables on the host.
@@ -87,6 +91,7 @@ Set `BETTER_AUTH_SECRET` in `.env` to a long random value before signing in (see
 | `SDMC_ENV` | no (default `staging`) | `staging`: `noindex`, crawling disallowed, draft legal pages visible. `production`: indexable, sitemap, drafts removed |
 | `SDMC_FIXTURES` | no | `1` adds test fixture articles (refused in production) |
 | `DATABASE_URL` | yes | PostgreSQL connection for the site and the admin |
+| `DIRECT_URL` | with a transaction pooler | Direct/session connection for Prisma CLI migrations; defaults to `DATABASE_URL` |
 | `TEST_DATABASE_URL` | for `test:db` and e2e | a separate database whose name ends in `_test`; tests empty and re-seed it |
 | `DATABASE_POOL_MAX` | no | connections per server process (default 10) |
 | `POSTGRES_PASSWORD` | Docker only | password of the compose PostgreSQL container |
@@ -117,6 +122,7 @@ node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
 | `check` | the full gate: typecheck, lint, content, assets, unit, component and database tests, build |
 | `db:local -- init\|start\|stop\|status` | private local PostgreSQL cluster in `.data/postgres` |
 | `db:migrate` / `db:migrate:dev` / `db:seed` | apply migrations / create a migration / import content |
+| `db:check` | read-only database connectivity and SDMC schema check |
 | `admin:create-owner` | creates the Owner account |
 | `verify:staging -- <url>` | acceptance checks against a deployed staging site |
 
