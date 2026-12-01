@@ -1,0 +1,470 @@
+// SDMC content database (docs/admin/02_DATABASE_DESIGN.md).
+//
+// Publication model: every publishable entity row is the owner's WORKING COPY (draft). Publishing
+// validates it, writes an immutable ContentRevision snapshot and points `publishedRevisionId` at
+// it, in one transaction. The public website reads ONLY published revision snapshots, so saving a
+// draft can never change the public site. Display order is a live (unversioned) field.
+//
+// All timestamps are stored in UTC (timestamptz) and displayed in Asia/Colombo by the admin UI.
+
+generator client {
+  provider            = "prisma-client"
+  output              = "../src/generated/prisma"
+  moduleFormat        = "esm"
+  importFileExtension = "ts"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum ContentStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum ContentType {
+  SERVICE
+  SERVICE_CATEGORY
+  INDUSTRY
+  CONSULTANT
+  ARTICLE
+  ARTICLE_CATEGORY
+  FAQ
+  MEDIA
+  ACCOUNT
+}
+
+enum ActivityAction {
+  LOGIN
+  LOGIN_FAILED
+  LOGOUT
+  CREATE
+  UPDATE
+  PUBLISH
+  UNPUBLISH
+  ARCHIVE
+  UNARCHIVE
+  RESTORE_REVISION
+  REORDER
+  DELETE
+  UPLOAD
+  REASSIGN
+  IMPORT
+  PROFILE_UPDATE
+  PASSWORD_CHANGE
+}
+
+// ------------------------------------------------------------------ authentication (Better Auth)
+
+model AdminUser {
+  id            String   @id
+  name          String
+  email         String   @unique
+  emailVerified Boolean  @default(false)
+  image         String?
+  active        Boolean  @default(true)
+  createdAt     DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @db.Timestamptz(3)
+
+  sessions   AdminSession[]
+  accounts   AdminAccount[]
+  activities ActivityLog[]
+  revisions  ContentRevision[]
+  uploads    MediaAsset[]
+
+  @@map("admin_user")
+}
+
+model AdminSession {
+  id        String    @id
+  token     String    @unique
+  expiresAt DateTime  @db.Timestamptz(3)
+  ipAddress String?
+  userAgent String?
+  createdAt DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime  @updatedAt @db.Timestamptz(3)
+  userId    String
+  user      AdminUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("admin_session")
+}
+
+/// Credential store. For email + password sign-in `providerId` is "credential" and `password`
+/// holds the scrypt hash written by Better Auth. Never selected by content queries.
+model AdminAccount {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  AdminUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime? @db.Timestamptz(3)
+  refreshTokenExpiresAt DateTime? @db.Timestamptz(3)
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime  @updatedAt @db.Timestamptz(3)
+
+  @@index([userId])
+  @@map("admin_account")
+}
+
+model AdminVerification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime @db.Timestamptz(3)
+  createdAt  DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt  DateTime @updatedAt @db.Timestamptz(3)
+
+  @@index([identifier])
+  @@map("admin_verification")
+}
+
+/// Sign-in attempts for rate limiting. `key` is a SHA-256 of "email:<address>" or "ip:<address>";
+/// no address is stored in clear. Old rows are pruned on every attempt.
+model LoginAttempt {
+  id        String   @id @default(cuid())
+  key       String
+  success   Boolean
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+
+  @@index([key, createdAt])
+  @@map("login_attempt")
+}
+
+/// One row per record the configuration import has ever created ("service:tax-advisory"). The seed
+/// only creates records whose key is absent, so re-running it never overwrites or resurrects
+/// anything the owner edited, archived or deleted.
+model ImportRecord {
+  key        String   @id
+  entityId   String
+  importedAt DateTime @default(now()) @db.Timestamptz(3)
+
+  @@map("import_record")
+}
+
+// ------------------------------------------------------------------ media
+
+model MediaAsset {
+  id               String    @id @default(cuid())
+  storageKey       String    @unique
+  originalFilename String
+  mimeType         String
+  byteSize         Int
+  width            Int
+  height           Int
+  altText          String    @default("")
+  sha256           String
+  createdAt        DateTime  @default(now()) @db.Timestamptz(3)
+  createdById      String?
+  createdBy        AdminUser? @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  // Draft references (onDelete: Restrict, so a referenced image can never be deleted).
+  serviceCategories ServiceCategory[]
+  services          Service[]
+  industries        Industry[]
+  consultants       Consultant[]
+  articles          Article[]
+
+  @@index([originalFilename])
+  @@map("media_asset")
+}
+
+// ------------------------------------------------------------------ revisions and activity
+
+/// Immutable, validated snapshot of one publication. Never updated; restored by publishing a new
+/// revision with the same content. `mediaIds` lists every image the snapshot references, so an
+/// image used by any retained revision cannot be deleted.
+model ContentRevision {
+  id             String      @id @default(cuid())
+  entityType     ContentType
+  entityId       String
+  revisionNumber Int
+  snapshot       Json
+  mediaIds       String[]
+  note           String      @default("")
+  createdAt      DateTime    @default(now()) @db.Timestamptz(3)
+  createdById    String?
+  createdBy      AdminUser?  @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  publishedService    Service?    @relation("ServicePublished")
+  publishedIndustry   Industry?   @relation("IndustryPublished")
+  publishedConsultant Consultant? @relation("ConsultantPublished")
+  publishedArticle    Article?    @relation("ArticlePublished")
+  publishedFaq        Faq?        @relation("FaqPublished")
+
+  @@unique([entityType, entityId, revisionNumber])
+  @@index([entityType, entityId])
+  @@map("content_revision")
+}
+
+/// Append-only audit trail (a database trigger rejects UPDATE and DELETE). Holds no passwords,
+/// tokens or request bodies, only a short human-readable summary.
+model ActivityLog {
+  id          String          @id @default(cuid())
+  action      ActivityAction
+  entityType  ContentType?
+  entityId    String?
+  entityLabel String?
+  summary     String
+  actorId     String?
+  actor       AdminUser?      @relation(fields: [actorId], references: [id], onDelete: SetNull)
+  actorName   String
+  createdAt   DateTime        @default(now()) @db.Timestamptz(3)
+
+  @@index([createdAt])
+  @@index([action, createdAt])
+  @@index([entityType, createdAt])
+  @@map("activity_log")
+}
+
+// ------------------------------------------------------------------ services
+
+/// Live records (no draft/publish cycle). Only categories with at least one published service
+/// appear on the public website.
+model ServiceCategory {
+  id                 String      @id @default(cuid())
+  slug               String      @unique
+  title              String
+  shortTitle         String
+  description        String
+  icon               String
+  /// Original static placeholder (assets/…), shown when no media image is selected.
+  imagePath          String?
+  imageIsPlaceholder Boolean     @default(false)
+  imageMediaId       String?
+  imageMedia         MediaAsset? @relation(fields: [imageMediaId], references: [id], onDelete: Restrict)
+  imageAlt           String      @default("")
+  displayOrder       Int
+  createdAt          DateTime    @default(now()) @db.Timestamptz(3)
+  updatedAt          DateTime    @updatedAt @db.Timestamptz(3)
+
+  services Service[]
+
+  @@index([displayOrder])
+  @@map("service_category")
+}
+
+model Service {
+  id               String          @id @default(cuid())
+  slug             String          @unique
+  categoryId       String
+  category         ServiceCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  number           String
+  title            String
+  summary          String
+  /// string[]
+  introduction     Json            @default("[]")
+  /// { icon, title, text }[] (exactly four on the public 2×2 grid)
+  scope            Json            @default("[]")
+  scopeNote        String?
+  /// string[]
+  audience         Json            @default("[]")
+  /// string[]
+  benefits         Json            @default("[]")
+  icon             String?
+  imageMediaId     String?
+  imageMedia       MediaAsset?     @relation(fields: [imageMediaId], references: [id], onDelete: Restrict)
+  imageAlt         String          @default("")
+  seoTitle         String
+  seoDescription   String
+  displayOrder     Int
+  /// Formal professional approval, separate from technical publication ("draft" | "approved").
+  approvalStatus   String          @default("draft")
+  approvalNote     String?
+
+  status              ContentStatus    @default(DRAFT)
+  publishedRevisionId String?          @unique
+  publishedRevision   ContentRevision? @relation("ServicePublished", fields: [publishedRevisionId], references: [id], onDelete: SetNull)
+  publishedAt         DateTime?        @db.Timestamptz(3)
+  hasUnpublishedChanges Boolean        @default(true)
+  version             Int              @default(1)
+  createdAt           DateTime         @default(now()) @db.Timestamptz(3)
+  updatedAt           DateTime         @updatedAt @db.Timestamptz(3)
+
+  relatedTo   ServiceRelation[] @relation("RelationFrom")
+  relatedFrom ServiceRelation[] @relation("RelationTo")
+  industries  IndustryService[]
+  faqs        Faq[]
+
+  @@index([status, displayOrder])
+  @@index([categoryId])
+  @@map("service")
+}
+
+/// Owner-chosen related services (draft). When a service has none, the original automatic rule
+/// (same category first, then other categories) is used.
+model ServiceRelation {
+  serviceId String
+  relatedId String
+  position  Int
+  service   Service @relation("RelationFrom", fields: [serviceId], references: [id], onDelete: Cascade)
+  related   Service @relation("RelationTo", fields: [relatedId], references: [id], onDelete: Cascade)
+
+  @@id([serviceId, relatedId])
+  @@map("service_relation")
+}
+
+// ------------------------------------------------------------------ industries
+
+model Industry {
+  id                 String      @id @default(cuid())
+  slug               String      @unique
+  title              String
+  summary            String
+  description        String
+  icon               String
+  imagePath          String?
+  imageIsPlaceholder Boolean     @default(false)
+  imageMediaId       String?
+  imageMedia         MediaAsset? @relation(fields: [imageMediaId], references: [id], onDelete: Restrict)
+  imageAlt           String      @default("")
+  displayOrder       Int
+  approvalStatus     String      @default("draft")
+
+  status                ContentStatus    @default(DRAFT)
+  publishedRevisionId   String?          @unique
+  publishedRevision     ContentRevision? @relation("IndustryPublished", fields: [publishedRevisionId], references: [id], onDelete: SetNull)
+  publishedAt           DateTime?        @db.Timestamptz(3)
+  hasUnpublishedChanges Boolean          @default(true)
+  version               Int              @default(1)
+  createdAt             DateTime         @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime         @updatedAt @db.Timestamptz(3)
+
+  services IndustryService[]
+
+  @@index([status, displayOrder])
+  @@map("industry")
+}
+
+model IndustryService {
+  industryId String
+  serviceId  String
+  position   Int
+  industry   Industry @relation(fields: [industryId], references: [id], onDelete: Cascade)
+  service    Service  @relation(fields: [serviceId], references: [id], onDelete: Restrict)
+
+  @@id([industryId, serviceId])
+  @@index([serviceId])
+  @@map("industry_service")
+}
+
+// ------------------------------------------------------------------ consultants
+
+model Consultant {
+  id              String      @id @default(cuid())
+  slug            String      @unique
+  name            String
+  designation     String
+  biography       String?
+  /// string[]: verified qualifications only
+  qualifications  Json        @default("[]")
+  /// string[]: verified professional memberships only
+  memberships     Json        @default("[]")
+  initials        String
+  portraitMediaId String?
+  portraitMedia   MediaAsset? @relation(fields: [portraitMediaId], references: [id], onDelete: Restrict)
+  portraitAlt     String      @default("")
+  /// Neutral static placeholder shown when there is no approved portrait.
+  placeholderPath String?
+  /// Internal note (never public).
+  internalNote    String      @default("")
+  displayOrder    Int
+
+  status                ContentStatus    @default(DRAFT)
+  publishedRevisionId   String?          @unique
+  publishedRevision     ContentRevision? @relation("ConsultantPublished", fields: [publishedRevisionId], references: [id], onDelete: SetNull)
+  publishedAt           DateTime?        @db.Timestamptz(3)
+  hasUnpublishedChanges Boolean          @default(true)
+  version               Int              @default(1)
+  createdAt             DateTime         @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime         @updatedAt @db.Timestamptz(3)
+
+  @@index([status, displayOrder])
+  @@map("consultant")
+}
+
+// ------------------------------------------------------------------ knowledge centre
+
+model ArticleCategory {
+  id           String    @id @default(cuid())
+  slug         String    @unique
+  title        String    @unique
+  displayOrder Int
+  createdAt    DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt    DateTime  @updatedAt @db.Timestamptz(3)
+  articles     Article[]
+
+  @@map("article_category")
+}
+
+model Article {
+  id                    String          @id @default(cuid())
+  slug                  String          @unique
+  title                 String
+  excerpt               String
+  /// Structured blocks (src/lib/content/article-body.ts); never HTML.
+  body                  Json            @default("[]")
+  categoryId            String
+  category              ArticleCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  featuredImageMediaId  String?
+  featuredImageMedia    MediaAsset?     @relation(fields: [featuredImageMediaId], references: [id], onDelete: Restrict)
+  featuredImageAlt      String          @default("")
+  author                String?
+  reviewer              String?
+  /// { label, url }[] (https only)
+  references            Json            @default("[]")
+  publishedDate         String?
+  reviewedDate          String?
+  taxYear               String?
+  seoTitle              String?
+  seoDescription        String?
+  /// Explicit professional approval; required before publication.
+  approved              Boolean         @default(false)
+  approvedAt            DateTime?       @db.Timestamptz(3)
+
+  status                ContentStatus    @default(DRAFT)
+  publishedRevisionId   String?          @unique
+  publishedRevision     ContentRevision? @relation("ArticlePublished", fields: [publishedRevisionId], references: [id], onDelete: SetNull)
+  publishedAt           DateTime?        @db.Timestamptz(3)
+  hasUnpublishedChanges Boolean          @default(true)
+  version               Int              @default(1)
+  createdAt             DateTime         @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime         @updatedAt @db.Timestamptz(3)
+
+  @@index([status, publishedDate])
+  @@index([categoryId])
+  @@map("article")
+}
+
+// ------------------------------------------------------------------ FAQs
+
+model Faq {
+  id           String   @id @default(cuid())
+  /// Stable key used for accessible DOM ids (faq-btn-<key>).
+  key          String   @unique
+  question     String
+  answer       String
+  /// null: general FAQ (homepage); set: shown on that service page.
+  serviceId    String?
+  service      Service? @relation(fields: [serviceId], references: [id], onDelete: Restrict)
+  displayOrder Int
+
+  status                ContentStatus    @default(DRAFT)
+  publishedRevisionId   String?          @unique
+  publishedRevision     ContentRevision? @relation("FaqPublished", fields: [publishedRevisionId], references: [id], onDelete: SetNull)
+  publishedAt           DateTime?        @db.Timestamptz(3)
+  hasUnpublishedChanges Boolean          @default(true)
+  version               Int              @default(1)
+  createdAt             DateTime         @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime         @updatedAt @db.Timestamptz(3)
+
+  @@index([status, serviceId, displayOrder])
+  @@map("faq")
+}

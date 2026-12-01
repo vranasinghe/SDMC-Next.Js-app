@@ -1,0 +1,63 @@
+<!--@page {
+  "title": "Our Services",
+  "description": "Tax advisory, auditing, bookkeeping, company secretarial, payroll, business consulting, ERP, project and training services from S&D Management Consultants, Colombo.",
+  "heading": "Our Services",
+  "nav": "services",
+  "breadcrumb": [["Home", "index.html"], ["Our Services", null]],
+  "bodyClass": "sdmc-services-page"
+} -->
+	<!-- Intro + filter -->
+	<section class="sdmc-services-intro" aria-labelledby="services-intro-title">
+		<div class="container">
+			<div class="row align-items-end g-4">
+				<div class="col-lg-7">
+					<div class="consen-section-title">
+						<p class="sdmc-kicker">{{ home.services.eyebrow }}</p>
+						<h2 id="services-intro-title">{{ home.services.headingLead }} <span>{{ home.services.headingHighlight }}</span></h2>
+						<p>{{ home.services.text }} We offer {{ allServices.length }} services across {{ serviceCategories.length }} areas of expertise.</p>
+					</div>
+				</div>
+				<div class="col-lg-5">
+					<p class="sdmc-section-lead mb-0">Not sure which service fits? <a href="{{ root }}{{ navigation.cta.href }}">Request a consultation</a> and we will guide you.</p>
+				</div>
+			</div>
+			<div class="sdmc-filter" role="group" aria-label="Filter services by category" data-sdmc-filter hidden>
+				<button type="button" class="sdmc-filter__btn" aria-pressed="true" data-filter="all">All services</button>
+				{{#each serviceCategories}}
+				<button type="button" class="sdmc-filter__btn" aria-pressed="false" data-filter="{{ id }}">{{ short }}</button>
+				{{/each}}
+			</div>
+			<p class="sdmc-visually-hidden" role="status" aria-live="polite" data-sdmc-filter-status></p>
+		</div>
+	</section>
+
+	<!-- Categories -->
+	{{#each serviceCategories}}
+	<section class="sdmc-service-category{{#if @first}} is-first{{/if}}" id="{{ id }}" data-category="{{ id }}" aria-labelledby="cat-{{ id }}-title">
+		<div class="container">
+			<div class="sdmc-service-category__head">
+				{{#each photo}}{{> photograph }}{{/each}}
+				<span class="sdmc-service-category__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+				<div>
+					<p class="sdmc-service-category__count">{{ countLabel }}</p>
+					<h2 id="cat-{{ id }}-title">{{ title }}</h2>
+					<p>{{ summary }}</p>
+				</div>
+			</div>
+			<div class="row g-4">
+				{{#each services}}
+				<div class="col-lg-4 col-md-6">
+					<article class="sdmc-card sdmc-service-tile">
+						<span class="sdmc-service-tile__number" aria-hidden="true">{{ number }}</span>
+						<h3>{{ title }}</h3>
+						<p>{{ summary }}</p>
+						<a class="sdmc-link-arrow" href="{{ root }}{{ href }}">View service <span class="sdmc-visually-hidden">— {{ title }}</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+		</div>
+	</section>
+	{{/each}}
+
+	{{> cta }}

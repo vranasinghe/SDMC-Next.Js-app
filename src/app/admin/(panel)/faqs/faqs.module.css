@@ -1,0 +1,30 @@
+.group {
+  display: grid;
+  gap: var(--a-space-3);
+}
+
+.group + .group {
+  margin-top: var(--a-space-5);
+}
+
+.groupTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--a-space-2);
+  font-size: var(--a-text-md);
+}
+
+.count {
+  color: var(--a-muted);
+  font-size: var(--a-text-sm);
+  font-weight: 500;
+}
+
+.answer {
+  display: -webkit-box;
+  max-width: 70ch;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}

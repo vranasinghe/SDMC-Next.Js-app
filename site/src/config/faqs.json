@@ -1,0 +1,40 @@
+{
+  "approval": "draft",
+  "faqs": [
+    {
+      "id": "services",
+      "question": "What services does S&D Management Consultants provide?",
+      "answer": "We provide tax advisory, auditing, bookkeeping and accounting, company secretarial services, EPF, ETF and payroll accounting, business consulting, investment analysis, financial and operational restructuring, ERP consulting, project management and project reports, and employee training."
+    },
+    {
+      "id": "request",
+      "question": "How can I request a consultation?",
+      "answer": "Call {{ contact.telephone.display }} or {{ contact.mobile.display }}, or e-mail {{ contact.email.display }}. Our team will discuss your requirements and arrange a suitable consultation."
+    },
+    {
+      "id": "who",
+      "question": "Do you provide services for individuals and businesses?",
+      "answer": "Yes. Our services support both individuals and organisations in Sri Lanka. Tell us about your requirements and we will advise which services are relevant."
+    },
+    {
+      "id": "accounting",
+      "question": "Can I enquire about accounting and auditing services?",
+      "answer": "Yes. You can enquire about bookkeeping, accounting and auditing services. We will discuss the scope of work you need when you contact us."
+    },
+    {
+      "id": "corporate",
+      "question": "Do you provide company secretarial and payroll services?",
+      "answer": "Yes. We provide company secretarial services, payroll accounting and assistance with EPF and ETF filing."
+    },
+    {
+      "id": "location",
+      "question": "Where is your office located?",
+      "answer": "Our office is at {{ contact.address.singleLine }}. Please contact us before visiting so we can arrange a suitable time."
+    },
+    {
+      "id": "prepare",
+      "question": "What information should I prepare before contacting your office?",
+      "answer": "A short description of what you need help with, the service you are interested in, and your preferred contact details are enough to start. Please do not send confidential documents until we have discussed your requirements."
+    }
+  ]
+}

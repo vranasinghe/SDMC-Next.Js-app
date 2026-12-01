@@ -1,0 +1,11 @@
+{
+  "consultation": {
+    "endpoint": null,
+    "previewNotice": "Online consultation requests are not connected yet, so your details have not been sent. Please call or e-mail us instead.",
+    "privacyLabel": "I agree that S&D Management Consultants may use these details to respond to my enquiry.",
+    "notAppointmentNote": "Submitting a request does not confirm an appointment. Our team will contact you to arrange a suitable time.",
+    "modes": ["In person", "Telephone", "Online meeting"],
+    "modesApproval": "draft",
+    "deniedFieldNames": ["tin", "nic", "nationalid", "passport", "bank", "account", "password", "taxreturn", "statement", "card"]
+  }
+}

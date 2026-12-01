@@ -1,0 +1,228 @@
+{
+  "_comment": "Expanded service page content, keyed by service slug. ALL TEXT IS DRAFT for client approval (docs/CONTENT_APPROVAL.md §3). Rules followed: no fees, no deadlines or legal requirements, no qualifications or guarantees; scope wording is deliberately conservative.",
+  "approval": "draft",
+  "details": {
+    "tax-advisory": {
+      "seoTitle": "Tax Advisory Services in Colombo",
+      "seoDescription": "Professional tax advisory and guidance for individuals and businesses in Sri Lanka from S&D Management Consultants, Colombo 05.",
+      "intro": [
+        "Tax responsibilities can be difficult to keep track of, whether you are an individual, a professional or a growing business. Our tax advisory service provides professional guidance so you can understand your position and plan your next steps with confidence.",
+        "We start by understanding your circumstances, then explain the matters that apply to you in plain language and help you organise the information needed to meet your tax-related responsibilities."
+      ],
+      "audience": ["Individuals and salaried professionals", "Self-employed people and sole proprietors", "Small and medium enterprises", "Companies and other organisations"],
+      "scope": [
+        { "icon": "bi-chat-square-text", "title": "Tax guidance", "text": "Explanations of the tax matters relevant to your situation." },
+        { "icon": "bi-folder-check", "title": "Record organisation", "text": "Help preparing and organising the information your tax matters require." },
+        { "icon": "bi-clipboard-check", "title": "Compliance support", "text": "Support in understanding and meeting your tax-related responsibilities." },
+        { "icon": "bi-signpost-split", "title": "Planning discussions", "text": "Discussion of options and next steps for future periods." }
+      ],
+      "benefits": ["Clearer understanding of your tax position", "Better organised supporting records", "Fewer last-minute surprises", "Professional guidance when you need to make decisions"],
+      "faqs": [
+        { "q": "Do you provide tax advice for individuals as well as businesses?", "a": "Yes. We provide tax guidance for individuals, professionals and organisations. Contact us with a short description of your situation." },
+        { "q": "What should I bring to a tax consultation?", "a": "Bring a summary of your question and any documents you think are relevant. We will tell you what else is needed after the first discussion. Please do not e-mail confidential documents before we have spoken." }
+      ]
+    },
+    "auditing": {
+      "seoTitle": "Auditing Services",
+      "seoDescription": "Auditing services from S&D Management Consultants in Colombo, Sri Lanka, provided within the firm's confirmed scope and applicable qualifications.",
+      "intro": [
+        "Independent review of financial information supports accountability and gives owners, management and other stakeholders greater confidence in the figures they rely on.",
+        "We provide auditing services within the firm's confirmed scope and applicable professional qualifications. Contact us to discuss your organisation's requirements and whether they fall within that scope."
+      ],
+      "scopeNote": "Audit services are provided within the firm's confirmed scope and applicable qualifications. Please discuss your specific requirements with us.",
+      "audience": ["Small and medium enterprises", "Companies seeking a review of their financial information", "Organisations preparing for stakeholder reporting", "Businesses wanting stronger internal controls"],
+      "scope": [
+        { "icon": "bi-search", "title": "Review of records", "text": "Examination of financial records and supporting documentation." },
+        { "icon": "bi-diagram-3", "title": "Process review", "text": "Review of relevant processes and controls." },
+        { "icon": "bi-file-earmark-text", "title": "Reporting", "text": "Reporting of findings in line with the agreed scope of work." },
+        { "icon": "bi-lightbulb", "title": "Improvement points", "text": "Observations that may help strengthen record-keeping and controls." }
+      ],
+      "benefits": ["Greater confidence in financial information", "Improved accountability to stakeholders", "Insight into record-keeping and control practices", "A clear, agreed scope of work from the start"],
+      "faqs": [
+        { "q": "How do I know whether my audit requirement is within your scope?", "a": "Contact us with a description of your organisation and what is required. We will confirm whether we can assist and agree the scope before any work begins." },
+        { "q": "What information is needed to start?", "a": "The starting point is a discussion of your requirements. We will then explain which records and documents are needed for the agreed scope." }
+      ]
+    },
+    "bookkeeping-accounting": {
+      "seoTitle": "Bookkeeping & Accounting Services",
+      "seoDescription": "Bookkeeping and accounting services in Colombo that keep business records organised and support reliable financial reporting.",
+      "intro": [
+        "Accurate, up-to-date records are the foundation of good financial decisions. Our bookkeeping and accounting service helps you keep your financial information organised so that it is ready when you need it.",
+        "We work with you to understand how your business operates and agree a practical way of maintaining your records and preparing the reports you need."
+      ],
+      "audience": ["Start-ups setting up their first records", "Small and medium enterprises", "Service and trading businesses", "Owners who want to spend less time on paperwork"],
+      "scope": [
+        { "icon": "bi-journal-text", "title": "Bookkeeping", "text": "Recording of business transactions in an organised way." },
+        { "icon": "bi-calculator", "title": "Accounting", "text": "Preparation of accounts based on your maintained records." },
+        { "icon": "bi-bar-chart-line", "title": "Financial reports", "text": "Reports that help you understand business performance." },
+        { "icon": "bi-gear", "title": "Record systems", "text": "Advice on practical ways to keep records consistent." }
+      ],
+      "benefits": ["Organised, accessible financial records", "Better visibility of business performance", "Information ready for tax and other requirements", "More time to focus on running the business"],
+      "faqs": [
+        { "q": "Can you help a new business set up its records?", "a": "Yes. We can discuss practical ways to organise records from the start, based on how your business operates." },
+        { "q": "Do you work with small businesses?", "a": "Yes. Our bookkeeping and accounting support is suitable for small and medium enterprises as well as larger organisations." }
+      ]
+    },
+    "company-secretarial": {
+      "seoTitle": "Company Secretarial Services",
+      "seoDescription": "Company secretarial and corporate administration support for companies in Sri Lanka from S&D Management Consultants, Colombo.",
+      "intro": [
+        "Companies have ongoing administrative responsibilities that need careful attention. Our company secretarial service supports you with corporate administrative requirements so that records and filings are kept in order.",
+        "We take time to understand your company's structure and needs, and agree how we can support your board and management with the administrative side of running the company."
+      ],
+      "audience": ["Newly incorporated companies", "Private companies of all sizes", "Directors who need administrative support", "Growing companies with increasing corporate requirements"],
+      "scope": [
+        { "icon": "bi-building", "title": "Corporate administration", "text": "Support with routine company administrative matters." },
+        { "icon": "bi-journal-bookmark", "title": "Statutory records", "text": "Help maintaining company records and registers." },
+        { "icon": "bi-file-earmark-check", "title": "Filings support", "text": "Assistance preparing documents for required filings." },
+        { "icon": "bi-people", "title": "Meeting support", "text": "Support with documentation for board and shareholder meetings." }
+      ],
+      "benefits": ["Company records kept organised", "Administrative matters handled with care", "More time for directors to focus on the business", "A single point of contact for corporate administration"],
+      "faqs": [
+        { "q": "Can you support a company that has just been incorporated?", "a": "Yes. Contact us to discuss your company's requirements and how we can support its administration." },
+        { "q": "Who provides the company secretarial service?", "a": "The service is led by Sachith Sandamanna, Tax Consultant & Company Secretary." }
+      ]
+    },
+    "payroll-epf-etf": {
+      "seoTitle": "Payroll Accounting, EPF & ETF Filing",
+      "seoDescription": "Payroll accounting and assistance with EPF and ETF filing for employers in Sri Lanka from S&D Management Consultants.",
+      "intro": [
+        "Paying employees correctly and keeping contribution records in order is essential for every employer. Our payroll service provides payroll accounting and assistance with EPF and ETF filing.",
+        "We work with your payroll information to help keep records consistent and filings organised, so you can focus on managing your team."
+      ],
+      "audience": ["Employers with a growing workforce", "Small and medium enterprises", "Businesses without an in-house payroll function", "Organisations reviewing their payroll processes"],
+      "scope": [
+        { "icon": "bi-cash-stack", "title": "Payroll accounting", "text": "Preparation and recording of payroll information." },
+        { "icon": "bi-file-earmark-spreadsheet", "title": "EPF & ETF filing assistance", "text": "Help preparing EPF and ETF filing information." },
+        { "icon": "bi-folder2-open", "title": "Payroll records", "text": "Organised payroll and contribution records." },
+        { "icon": "bi-arrow-repeat", "title": "Regular processing", "text": "A consistent routine agreed with you." }
+      ],
+      "benefits": ["Consistent, organised payroll records", "Support with EPF and ETF filing", "Less administrative work for managers", "Clear information when questions arise"],
+      "faqs": [
+        { "q": "Do you help with EPF and ETF filing?", "a": "Yes. We provide assistance with EPF and ETF filing as part of our payroll service." },
+        { "q": "Can you work with our existing payroll information?", "a": "Yes. We will review how your payroll is currently handled and agree a practical way to work together." }
+      ]
+    },
+    "business-consulting": {
+      "seoTitle": "Business Consulting Services",
+      "seoDescription": "Business consulting from S&D Management Consultants in Colombo: practical support for business planning and operational requirements.",
+      "intro": [
+        "Every business faces decisions about direction, structure and day-to-day operations. Our business consulting service provides professional support for business planning and operational requirements.",
+        "We listen to understand your goals and challenges first, then help you look at options and agree practical next steps that suit your business."
+      ],
+      "audience": ["Entrepreneurs planning a new venture", "Owner-managed businesses", "Growing companies reviewing operations", "Organisations facing a specific business challenge"],
+      "scope": [
+        { "icon": "bi-map", "title": "Business planning", "text": "Support in setting out goals, plans and priorities." },
+        { "icon": "bi-gear-wide-connected", "title": "Operational review", "text": "A practical look at how the business currently operates." },
+        { "icon": "bi-bar-chart", "title": "Financial perspective", "text": "Linking plans to financial information." },
+        { "icon": "bi-signpost-2", "title": "Next steps", "text": "Agreeing realistic actions and priorities." }
+      ],
+      "benefits": ["A clearer view of goals and priorities", "Practical, actionable recommendations", "Plans connected to financial reality", "An independent professional perspective"],
+      "faqs": [
+        { "q": "What kind of businesses do you consult for?", "a": "We support individuals starting ventures as well as small, medium and established organisations. Contact us to discuss your situation." },
+        { "q": "How does a consulting engagement start?", "a": "It starts with a conversation about your goals and challenges, after which we agree a scope that fits your needs." }
+      ]
+    },
+    "investment-analysis": {
+      "seoTitle": "Investment Analysis Support",
+      "seoDescription": "Financial and investment analysis support from S&D Management Consultants in Colombo, provided within the firm's approved service scope.",
+      "intro": [
+        "Before committing funds, it helps to understand the financial picture clearly. Our investment analysis service provides financial analysis support within the firm's approved service scope to help you consider proposals and options.",
+        "Our role is analytical and advisory: we help you understand figures, assumptions and potential risks. We do not guarantee investment outcomes or returns."
+      ],
+      "scopeNote": "Investment analysis is provided within the firm's approved service scope. It does not guarantee returns and is not a substitute for advice from a licensed investment adviser where one is required.",
+      "audience": ["Business owners evaluating a project or expansion", "Entrepreneurs reviewing a business proposal", "Organisations comparing financial options", "Individuals who want an analytical second view"],
+      "scope": [
+        { "icon": "bi-graph-up", "title": "Financial analysis", "text": "Review of the figures behind a proposal or option." },
+        { "icon": "bi-list-check", "title": "Assumption review", "text": "A careful look at the assumptions used." },
+        { "icon": "bi-exclamation-diamond", "title": "Risk considerations", "text": "Identification of factors that may affect results." },
+        { "icon": "bi-file-earmark-bar-graph", "title": "Summary reporting", "text": "Clear presentation of the analysis to support decisions." }
+      ],
+      "benefits": ["Better understanding of financial proposals", "Assumptions and risks made visible", "Information presented clearly for decision-making", "An independent analytical perspective"],
+      "faqs": [
+        { "q": "Do you guarantee investment returns?", "a": "No. Our role is to provide financial analysis support so that you can make informed decisions. We do not guarantee outcomes or returns." },
+        { "q": "What do you need to start an analysis?", "a": "A description of the proposal or options you are considering, and the financial information available. We will confirm the scope after an initial discussion." }
+      ]
+    },
+    "financial-restructuring": {
+      "seoTitle": "Financial Restructuring Support",
+      "seoDescription": "Advisory support for financial and operational improvement and restructuring from S&D Management Consultants, Colombo.",
+      "intro": [
+        "When a business needs to change how it is financed, organised or operated, careful planning makes the difference. Our restructuring service provides advisory support for financial and operational improvement.",
+        "We help you understand the current situation, consider options, and plan changes in a structured way that reflects your priorities."
+      ],
+      "audience": ["Businesses under financial pressure", "Companies reorganising operations", "Owners preparing for growth or change", "Organisations seeking efficiency improvements"],
+      "scope": [
+        { "icon": "bi-clipboard-data", "title": "Situation assessment", "text": "Understanding the current financial and operational position." },
+        { "icon": "bi-shuffle", "title": "Option review", "text": "Considering possible approaches to improvement." },
+        { "icon": "bi-calendar-check", "title": "Implementation planning", "text": "Planning changes in practical stages." },
+        { "icon": "bi-speedometer2", "title": "Progress review", "text": "Reviewing progress against the agreed plan." }
+      ],
+      "benefits": ["A structured approach to change", "Clearer understanding of the current position", "Options weighed before decisions are made", "Plans broken into manageable steps"],
+      "faqs": [
+        { "q": "Is restructuring only for businesses in difficulty?", "a": "No. Restructuring support can also help businesses preparing for growth, reorganising or looking to improve efficiency." },
+        { "q": "How is the information we share handled?", "a": "Client information is treated as confidential and used only to provide the services you request." }
+      ]
+    },
+    "erp-consulting": {
+      "seoTitle": "ERP Systems Consulting",
+      "seoDescription": "Professional guidance on enterprise resource planning (ERP) systems and business process requirements from S&D Management Consultants.",
+      "intro": [
+        "An ERP system can connect finance, operations and reporting, but only when it fits the way your business works. Our ERP consulting service provides professional guidance on enterprise resource planning systems and business process requirements.",
+        "We focus on understanding your processes and information needs so that system decisions are grounded in how your organisation actually operates."
+      ],
+      "audience": ["Businesses considering an ERP system", "Organisations reviewing an existing system", "Companies with growing reporting needs", "Teams aligning processes and systems"],
+      "scope": [
+        { "icon": "bi-diagram-3", "title": "Process mapping", "text": "Understanding current business processes." },
+        { "icon": "bi-list-task", "title": "Requirements", "text": "Clarifying what your organisation needs from a system." },
+        { "icon": "bi-pc-display", "title": "System guidance", "text": "Professional guidance during system selection or review." },
+        { "icon": "bi-arrow-left-right", "title": "Process alignment", "text": "Aligning processes and reporting with the system." }
+      ],
+      "benefits": ["System decisions based on real business needs", "Clearer process and reporting requirements", "Better alignment between finance and operations", "An independent perspective on system choices"],
+      "faqs": [
+        { "q": "Do you sell ERP software?", "a": "Our service is consulting and guidance on ERP systems and business process requirements. Contact us to discuss what you need." },
+        { "q": "Can you help if we already have a system?", "a": "Yes. We can help review how an existing system supports your processes and reporting." }
+      ]
+    },
+    "project-management": {
+      "seoTitle": "Project Management & Project Reports",
+      "seoDescription": "Support for project planning, project management and project reports and documentation from S&D Management Consultants, Colombo.",
+      "intro": [
+        "Well-run projects depend on clear planning, sensible tracking and good documentation. Our project management service supports project planning, management and project reporting.",
+        "We can help prepare project reports and documentation, set up practical ways to follow progress, and keep stakeholders informed."
+      ],
+      "audience": ["Businesses planning a new project", "Organisations preparing project reports", "Teams that need structured project tracking", "Owners presenting projects to stakeholders"],
+      "scope": [
+        { "icon": "bi-kanban", "title": "Project planning", "text": "Setting out objectives, activities and timelines." },
+        { "icon": "bi-file-earmark-richtext", "title": "Project reports", "text": "Preparation of project reports and documentation." },
+        { "icon": "bi-graph-up-arrow", "title": "Progress tracking", "text": "Practical approaches to following project progress." },
+        { "icon": "bi-megaphone", "title": "Stakeholder updates", "text": "Clear communication of project status." }
+      ],
+      "benefits": ["Clearer project plans", "Well-prepared project documentation", "Better visibility of progress", "Information ready for stakeholders"],
+      "faqs": [
+        { "q": "Can you prepare a project report for us?", "a": "Yes. Project reports and documentation are part of this service. Contact us with the purpose of the report and the information available." },
+        { "q": "Do you support ongoing project management?", "a": "We can discuss supporting project planning and management throughout a project, depending on your needs." }
+      ]
+    },
+    "employee-training": {
+      "seoTitle": "Employee Training Services",
+      "seoDescription": "Professional employee training services that support staff development and operational capabilities, from S&D Management Consultants.",
+      "intro": [
+        "Skilled, confident employees make organisations stronger. Our employee training service supports professional and operational development for your team.",
+        "We discuss your organisation's needs first, then agree training that is relevant to your people and the way you work."
+      ],
+      "audience": ["Organisations developing their teams", "Finance and administration staff", "Businesses introducing new processes or systems", "Managers who want to strengthen team capability"],
+      "scope": [
+        { "icon": "bi-person-check", "title": "Needs discussion", "text": "Understanding your team's development needs." },
+        { "icon": "bi-easel", "title": "Training sessions", "text": "Practical sessions on agreed topics." },
+        { "icon": "bi-journal-richtext", "title": "Learning materials", "text": "Supporting materials for participants." },
+        { "icon": "bi-chat-left-dots", "title": "Follow-up", "text": "Review of how training is being applied." }
+      ],
+      "benefits": ["Training relevant to your organisation", "Stronger operational capabilities", "More confident, capable staff", "Support for introducing new processes"],
+      "faqs": [
+        { "q": "What topics can training cover?", "a": "Topics are agreed with you based on your organisation's needs. Contact us to discuss your team." },
+        { "q": "Can training be arranged for a small team?", "a": "Yes. Contact us with the size of your team and the areas you want to develop." }
+      ]
+    }
+  }
+}

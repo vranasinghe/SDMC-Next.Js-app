@@ -1,0 +1,479 @@
+/* Dashboard: status line, then the content table beside recent activity. */
+
+.page {
+  display: grid;
+  gap: var(--a-space-5);
+  max-width: 1360px;
+  padding: var(--a-space-6) var(--a-space-6) var(--a-space-7);
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--a-space-4);
+}
+
+.headText {
+  display: grid;
+  gap: var(--a-space-1);
+}
+
+.title {
+  font-size: var(--a-text-xl);
+  letter-spacing: -0.01em;
+}
+
+.sub {
+  color: var(--a-muted);
+}
+
+.quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--a-space-2);
+}
+
+/* ---------------------------------------------------------------- status line */
+
+.status {
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-lg);
+  background: var(--a-card);
+}
+
+.allClear {
+  display: flex;
+  align-items: center;
+  gap: var(--a-space-3);
+  padding: var(--a-space-4) var(--a-space-5);
+  color: var(--a-muted);
+}
+
+.allClear svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  color: var(--a-success);
+}
+
+.attention {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.attention li {
+  display: flex;
+  align-items: center;
+  gap: var(--a-space-3);
+  padding: var(--a-space-3) var(--a-space-5);
+}
+
+.attention li + li {
+  border-top: 1px solid var(--a-border);
+}
+
+.attention strong {
+  font-weight: 600;
+  color: var(--a-text);
+}
+
+.attention li > span:nth-child(2) {
+  color: var(--a-muted);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--a-warning);
+}
+
+.dot[data-tone='info'] {
+  background: var(--a-info);
+}
+
+.attentionLink {
+  margin-left: auto;
+  flex: none;
+  font-size: var(--a-text-sm);
+  font-weight: 500;
+}
+
+/* ---------------------------------------------------------------- panels */
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(300px, 1fr);
+  align-items: start;
+  gap: var(--a-space-5);
+}
+
+.panel {
+  display: grid;
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius-lg);
+  background: var(--a-card);
+  scroll-margin-top: calc(var(--a-header-h) + var(--a-space-4));
+}
+
+.panelHead {
+  display: grid;
+  gap: var(--a-space-1);
+  padding: var(--a-space-4) var(--a-space-5);
+  border-bottom: 1px solid var(--a-border);
+}
+
+.panelTitle {
+  font-size: var(--a-text-md);
+}
+
+.panelNote {
+  color: var(--a-faint);
+  font-size: var(--a-text-sm);
+}
+
+.panelFoot {
+  padding: var(--a-space-3) var(--a-space-5);
+  border-top: 1px solid var(--a-border);
+}
+
+/* ---------------------------------------------------------------- content table */
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.tableWrap:focus-visible {
+  outline-offset: -2px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: var(--a-space-3);
+  border-bottom: 1px solid var(--a-border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table thead th {
+  padding-block: var(--a-space-2);
+  background: var(--a-sidebar);
+  color: var(--a-faint);
+  font-size: var(--a-text-xs);
+  font-weight: 500;
+  line-height: 1.3;
+  vertical-align: bottom;
+}
+
+.table th:first-child,
+.table td:first-child {
+  padding-left: var(--a-space-5);
+}
+
+.table tbody th {
+  font-weight: 500;
+}
+
+.table tbody tr {
+  transition: background-color var(--a-fast) var(--a-ease-out);
+}
+
+.table tbody tr:hover {
+  background: rgb(255 255 255 / 0.025);
+}
+
+.table .num {
+  text-align: right;
+  width: 1%;
+  white-space: nowrap;
+}
+
+.rowName {
+  display: flex;
+  align-items: center;
+  gap: var(--a-space-3);
+  min-width: 10rem;
+}
+
+.rowIcon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  color: var(--a-faint);
+}
+
+.rowExtra {
+  display: block;
+  color: var(--a-faint);
+  font-size: var(--a-text-xs);
+  font-weight: 400;
+}
+
+.count {
+  font-size: var(--a-text-base);
+  font-weight: 500;
+}
+
+.zero {
+  color: var(--a-faint);
+  font-weight: 400;
+}
+
+.live {
+  color: var(--a-success);
+}
+
+.pending {
+  color: var(--a-warning);
+}
+
+.open {
+  width: 1%;
+  padding-right: var(--a-space-5) !important;
+  text-align: right;
+}
+
+.openLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--a-space-1);
+  color: var(--a-link);
+  font-size: var(--a-text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: var(--a-radius-sm);
+}
+
+.openLink svg {
+  width: 15px;
+  height: 15px;
+  transition: transform var(--a-fast) var(--a-ease-out);
+}
+
+.openLink:hover {
+  text-decoration: underline;
+}
+
+.openLink:hover svg {
+  transform: translateX(2px);
+}
+
+.mediaRow {
+  display: flex;
+  align-items: center;
+  gap: var(--a-space-3);
+  padding: var(--a-space-3) var(--a-space-5);
+  color: var(--a-muted);
+}
+
+.mediaRow strong {
+  color: var(--a-text);
+  font-weight: 500;
+}
+
+.mediaRow .rowExtra {
+  display: inline;
+  margin-left: var(--a-space-2);
+}
+
+.mediaRow .openLink {
+  margin-left: auto;
+}
+
+/* ---------------------------------------------------------------- activity */
+
+.empty {
+  padding: var(--a-space-5);
+  color: var(--a-muted);
+}
+
+.activity {
+  margin: 0;
+  padding: var(--a-space-2) 0;
+  list-style: none;
+}
+
+.event {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--a-space-3);
+  padding: var(--a-space-3) var(--a-space-5);
+}
+
+.eventIcon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--a-radius);
+  background: var(--a-elevated);
+  color: var(--a-muted);
+}
+
+.eventIcon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.eventIcon[data-tone='success'] {
+  background: var(--a-success-bg);
+  color: var(--a-success);
+}
+
+.eventIcon[data-tone='warning'] {
+  background: var(--a-warning-bg);
+  color: var(--a-warning);
+}
+
+.eventIcon[data-tone='danger'] {
+  background: var(--a-danger-bg);
+  color: var(--a-danger);
+}
+
+.eventBody {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.eventTitle {
+  font-size: var(--a-text-sm);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.eventEntity {
+  color: var(--a-text);
+  font-weight: 400;
+}
+
+.eventMeta {
+  color: var(--a-faint);
+  font-size: var(--a-text-xs);
+  overflow-wrap: anywhere;
+}
+
+.eventTime {
+  color: var(--a-faint);
+  font-size: var(--a-text-xs);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------------------------------------------------------------- responsive */
+
+@media (max-width: 1199.98px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 719.98px) {
+  .page {
+    padding: var(--a-space-5) var(--a-space-4) var(--a-space-6);
+  }
+
+  .head {
+    align-items: stretch;
+  }
+
+  .quick {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+
+  .attention li {
+    flex-wrap: wrap;
+    padding-inline: var(--a-space-4);
+  }
+
+  .attentionLink {
+    margin-left: calc(8px + var(--a-space-3));
+  }
+
+  .panelHead,
+  .panelFoot,
+  .event,
+  .mediaRow {
+    padding-inline: var(--a-space-4);
+  }
+
+  /* The content table becomes stacked rows: name and link, then the four labelled counts. */
+  .tableWrap {
+    overflow: visible;
+  }
+
+  .table,
+  .table tbody {
+    display: block;
+  }
+
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    gap: var(--a-space-2) var(--a-space-3);
+    padding: var(--a-space-3) var(--a-space-4) var(--a-space-4);
+    border-bottom: 1px solid var(--a-border);
+  }
+
+  .table tbody tr > th,
+  .table tbody tr > td,
+  .table tbody tr > th:first-child {
+    padding: 0;
+    border: 0;
+  }
+
+  .table tbody th {
+    grid-column: 1 / 4;
+    align-self: start;
+  }
+
+  .table tbody td.open {
+    grid-column: 4;
+    grid-row: 1;
+    align-self: start;
+    width: auto;
+    padding: 0 !important;
+  }
+
+  .table .num {
+    display: grid;
+    gap: 2px;
+    width: auto;
+    text-align: left;
+  }
+
+  .table .num::before {
+    content: attr(data-label);
+    color: var(--a-faint);
+    font-size: var(--a-text-xs);
+    white-space: normal;
+  }
+
+  .rowName {
+    min-width: 0;
+  }
+}

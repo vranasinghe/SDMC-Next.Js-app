@@ -1,0 +1,43 @@
+{
+  "_comment": "TEST FIXTURES ONLY. Loaded by `node build/build.mjs --fixtures` (staging) to exercise the Knowledge Centre search/filter and the article template. The build refuses --fixtures in production; fixture pages are noindex and excluded from the sitemap. Content is deliberately generic and makes no regulatory claims.",
+  "articles": [
+    {
+      "slug": "fixture-organising-business-records",
+      "title": "Test Fixture: Organising Business Records",
+      "category": "Accounting",
+      "excerpt": "A placeholder article used only to test the article layout and search.",
+      "date": "2026-10-01",
+      "reviewedDate": "2026-11-01",
+      "approved": true,
+      "body": [
+        { "heading": "Section heading", "text": "Placeholder paragraph used to check typography and spacing." },
+        { "text": "Second placeholder paragraph." }
+      ],
+      "references": [{ "label": "Example reference link", "url": "https://www.ird.gov.lk/" }]
+    },
+    {
+      "slug": "fixture-preparing-for-a-consultation",
+      "title": "Test Fixture: Preparing for a Consultation",
+      "category": "Tax Advisory",
+      "excerpt": "Second placeholder article for testing category filters.",
+      "date": "2026-09-15",
+      "reviewedDate": "2026-11-01",
+      "taxYear": "Example 2026/27",
+      "reviewer": "Example reviewer",
+      "approved": true,
+      "body": [{ "heading": "Section heading", "text": "Placeholder paragraph." }],
+      "references": []
+    },
+    {
+      "slug": "fixture-payroll-records",
+      "title": "Test Fixture: Payroll Records",
+      "category": "Employee Development",
+      "excerpt": "Third placeholder article for testing keyword search.",
+      "date": "2026-08-20",
+      "reviewedDate": "2026-10-20",
+      "approved": true,
+      "body": [{ "text": "Placeholder paragraph." }],
+      "references": []
+    }
+  ]
+}

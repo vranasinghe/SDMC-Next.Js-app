@@ -1,0 +1,16 @@
+# Build context = repository root (the application folder). Exclude local state and secrets.
+node_modules
+.next
+out
+.data
+.generated
+src/generated
+public/assets
+test-results
+playwright-report
+rollback-package
+.impeccable
+.env
+.env.*
+!.env.example
+**/__pycache__

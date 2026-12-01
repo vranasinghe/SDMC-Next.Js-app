@@ -1,0 +1,37 @@
+.banner {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+  padding: 0.6rem 1rem;
+  background: #7a4d00;
+  color: #fff;
+  font: 600 0.875rem/1.4 system-ui, sans-serif;
+  text-align: center;
+}
+
+.banner a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.problems {
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.problems h1 {
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+}
+
+.problems ul {
+  margin: 1rem 0;
+  padding-left: 1.25rem;
+}

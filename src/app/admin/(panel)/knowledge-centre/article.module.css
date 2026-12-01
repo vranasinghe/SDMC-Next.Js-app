@@ -1,0 +1,35 @@
+.blockHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--a-space-2);
+}
+
+.kind {
+  color: var(--a-muted);
+  font-size: var(--a-text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.small {
+  width: auto;
+  min-width: 10rem;
+}
+
+.addRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--a-space-2);
+}
+
+.approval {
+  display: grid;
+  gap: var(--a-space-2);
+  padding: var(--a-space-4);
+  border: 1px solid var(--a-border);
+  border-radius: var(--a-radius);
+  background: var(--a-bg);
+}

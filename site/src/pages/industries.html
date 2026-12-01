@@ -1,0 +1,44 @@
+<!--@page {
+  "title": "Industries & Client Segments",
+  "description": "S&D Management Consultants supports individuals, SMEs, startups, established companies, service businesses and trading businesses across Sri Lanka.",
+  "heading": "Industries We Serve",
+  "nav": "industries",
+  "breadcrumb": [["Home", "index.html"], ["Industries", null]],
+  "bodyClass": "sdmc-industries-page"
+} -->
+	<section class="sdmc-page-intro" aria-labelledby="ind-intro-title">
+		<div class="container">
+			<div class="consen-section-title upper text-center">
+				<p class="sdmc-kicker">{{ home.industries.eyebrow }}</p>
+				<h2 id="ind-intro-title">{{ home.industries.headingLead }} <span>{{ home.industries.headingHighlight }}</span></h2>
+				<p>{{ home.industries.text }}</p>
+			</div>
+		</div>
+	</section>
+
+	<div class="container"><div class="sdmc-section-photo">{{#each photoSlots.industries}}{{> photograph }}{{/each}}</div></div>
+	<section class="sdmc-industry-list" aria-label="Client segments">
+		<div class="container">
+			{{#each industryList}}
+			<article class="sdmc-industry-row" id="{{ id }}">
+				<div class="sdmc-industry-row__media">
+					<img src="{{ root }}{{ image }}" alt="" width="371" height="330" loading="lazy">
+					<span class="sdmc-industry-card__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+				</div>
+				<div class="sdmc-industry-row__body">
+					<h2>{{ title }}</h2>
+					<p class="sdmc-industry-row__lead">{{ summary }}</p>
+					<p>{{ text }}</p>
+					<h3 class="sdmc-industry-row__label">Relevant services</h3>
+					<ul class="sdmc-industry-row__services">
+						{{#each relatedServices}}
+						<li><a href="{{ root }}{{ href }}">{{ title }} <i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+						{{/each}}
+					</ul>
+				</div>
+			</article>
+			{{/each}}
+		</div>
+	</section>
+
+	{{> cta }}

@@ -1,0 +1,32 @@
+<!--@page {
+  "title": "Privacy Policy (Draft)",
+  "description": "Draft privacy policy outline for S&D Management Consultants — under review, not yet published.",
+  "heading": "Privacy Policy",
+  "breadcrumb": [["Home", "index.html"], ["Privacy Policy", null]],
+  "robots": "noindex,nofollow",
+  "sitemap": false,
+  "draftOnly": true,
+  "bodyClass": "sdmc-legal-page"
+} -->
+	<section class="sdmc-legal" aria-labelledby="legal-title">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-9">
+					<div class="sdmc-notice sdmc-notice--warning mb-5" role="note">
+						<i class="bi bi-exclamation-triangle" aria-hidden="true"></i>
+						<p><strong>Draft.</strong> {{ legal.notice }}</p>
+					</div>
+					<h2 id="legal-title" class="sdmc-visually-hidden">Outline</h2>
+					<ol class="sdmc-legal__outline">
+						{{#each legal.privacy.sections}}
+						<li>
+							<h3>{{ heading }}</h3>
+							<p class="sdmc-legal__guide"><span class="sdmc-legal__tag">To be completed after review</span> {{ guide }}</p>
+						</li>
+						{{/each}}
+					</ol>
+					<p class="sdmc-legal__contact">Questions: <a href="{{ contact.email.href }}">{{ contact.email.display }}</a> · <a href="{{ contact.telephone.href }}">{{ contact.telephone.display }}</a></p>
+				</div>
+			</div>
+		</div>
+	</section>

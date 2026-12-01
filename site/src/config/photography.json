@@ -1,0 +1,1096 @@
+{
+  "assets": {
+    "hero-business-consultation": {
+      "id": "hero-business-consultation",
+      "src": "assets/images/sdmc/hero/hero-business-consultation-768.webp",
+      "width": 1664,
+      "height": 936,
+      "alt": "Sri Lankan professionals reviewing financial records at a meeting table.",
+      "focal": "75% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation-768.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 20640
+        },
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 38622
+        },
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 55304
+        },
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation.webp",
+          "width": 1664,
+          "height": 936,
+          "bytes": 58182
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": {
+        "path": "assets/images/sdmc/hero/hero-business-consultation-mobile.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 29806
+      },
+      "decorative": false
+    },
+    "industries-businesses": {
+      "id": "industries-businesses",
+      "src": "assets/images/sdmc/home/industries-businesses-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Consultant and small business owner reviewing inventory records.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/home/industries-businesses-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 27306
+        },
+        {
+          "path": "assets/images/sdmc/home/industries-businesses-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 50030
+        },
+        {
+          "path": "assets/images/sdmc/home/industries-businesses-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 92848
+        },
+        {
+          "path": "assets/images/sdmc/home/industries-businesses.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 119700
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "faq-consultant": {
+      "id": "faq-consultant",
+      "src": "assets/images/sdmc/home/faq-consultant-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Advisor listening to a question during a business discussion.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/home/faq-consultant-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 18892
+        },
+        {
+          "path": "assets/images/sdmc/home/faq-consultant-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 34584
+        },
+        {
+          "path": "assets/images/sdmc/home/faq-consultant-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 62490
+        },
+        {
+          "path": "assets/images/sdmc/home/faq-consultant.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 79464
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "consultation-process": {
+      "id": "consultation-process",
+      "src": "assets/images/sdmc/home/consultation-process-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Consultant explaining a financial plan to a business owner.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/home/consultation-process-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22970
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-process-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 43746
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-process-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 82048
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-process.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 105086
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "consultation-cta-background": {
+      "id": "consultation-cta-background",
+      "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+      "width": 1599,
+      "height": 533,
+      "alt": "",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 29094
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-cta-background-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 58118
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-cta-background.webp",
+          "width": 1599,
+          "height": 533,
+          "bytes": 87580
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    },
+    "why-choose-sdmc": {
+      "id": "why-choose-sdmc",
+      "src": "assets/images/sdmc/home/why-choose-sdmc-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Financial professional checking statements against supporting records.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 21740
+        },
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 40190
+        },
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 73950
+        },
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 94992
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "category-corporate-payroll": {
+      "id": "category-corporate-payroll",
+      "src": "assets/images/sdmc/categories/category-corporate-payroll-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/categories/category-corporate-payroll-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 19864
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-corporate-payroll-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 36296
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-corporate-payroll.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 82356
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "about-consulting": {
+      "id": "about-consulting",
+      "src": "assets/images/sdmc/home/about-consulting-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Two professionals reviewing business records together.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/home/about-consulting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 30292
+        },
+        {
+          "path": "assets/images/sdmc/home/about-consulting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 56442
+        },
+        {
+          "path": "assets/images/sdmc/home/about-consulting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 102594
+        },
+        {
+          "path": "assets/images/sdmc/home/about-consulting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 131336
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "category-tax-compliance": {
+      "id": "category-tax-compliance",
+      "src": "assets/images/sdmc/categories/category-tax-compliance-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Female advisor organising tax records with a male small business owner.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/categories/category-tax-compliance-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 31502
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-tax-compliance-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 63612
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-tax-compliance.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 158912
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "category-business-financial": {
+      "id": "category-business-financial",
+      "src": "assets/images/sdmc/categories/category-business-financial-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/categories/category-business-financial-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 26054
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-business-financial-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 48738
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-business-financial.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 115408
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "category-accounting-auditing": {
+      "id": "category-accounting-auditing",
+      "src": "assets/images/sdmc/categories/category-accounting-auditing-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/categories/category-accounting-auditing-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 23568
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-accounting-auditing-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 47120
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-accounting-auditing.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 118094
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "category-erp-project": {
+      "id": "category-erp-project",
+      "src": "assets/images/sdmc/categories/category-erp-project-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/categories/category-erp-project-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22338
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-erp-project-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 42754
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-erp-project.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 103520
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-auditing": {
+      "id": "service-auditing",
+      "src": "assets/images/sdmc/services/service-auditing-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Female auditor age 40 carefully cross checking paper evidence against a ledger with a calculator, a colleague observing, side view.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-auditing-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 26434
+        },
+        {
+          "path": "assets/images/sdmc/services/service-auditing-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 50400
+        },
+        {
+          "path": "assets/images/sdmc/services/service-auditing-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 99084
+        },
+        {
+          "path": "assets/images/sdmc/services/service-auditing.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 131306
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-bookkeeping-accounting": {
+      "id": "service-bookkeeping-accounting",
+      "src": "assets/images/sdmc/services/service-bookkeeping-accounting-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Woman bookkeeper age 30 recording transactions in a ledger beside a realistic laptop and neatly sorted plain invoices, overhead three quarter view.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 27524
+        },
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 52880
+        },
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 97884
+        },
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 122868
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "category-training-development": {
+      "id": "category-training-development",
+      "src": "assets/images/sdmc/categories/category-training-development-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/categories/category-training-development-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 32084
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-training-development-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 58106
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-training-development.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 132848
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-company-secretarial": {
+      "id": "service-company-secretarial",
+      "src": "assets/images/sdmc/services/service-company-secretarial-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Male company secretary age 50 and female director reviewing a plain company records binder and meeting notes, no seals or official documents.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 25776
+        },
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 50490
+        },
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 97042
+        },
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 125742
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-tax-advisory": {
+      "id": "service-tax-advisory",
+      "src": "assets/images/sdmc/services/service-tax-advisory-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Male tax advisor age 45 assisting a woman entrepreneur with orderly expense receipts at a small desk, morning window light.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 24426
+        },
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 44768
+        },
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 82594
+        },
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 102122
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-business-consulting": {
+      "id": "service-business-consulting",
+      "src": "assets/images/sdmc/services/service-business-consulting-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan woman management consultant age 45 facilitating a business planning conversation with two male SME founders, grounded working expressions.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22866
+        },
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41676
+        },
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 72058
+        },
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 91038
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-payroll-epf-etf": {
+      "id": "service-payroll-epf-etf",
+      "src": "assets/images/sdmc/services/service-payroll-epf-etf-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Female payroll administrator age 35 verifying an anonymised payroll worksheet alongside a laptop and plain employee folders, no readable data.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 21014
+        },
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41668
+        },
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 82986
+        },
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 108410
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-financial-restructuring": {
+      "id": "service-financial-restructuring",
+      "src": "assets/images/sdmc/services/service-financial-restructuring-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Two senior Sri Lankan financial advisors, a woman and man, reviewing operating expenses and laying out plain cost planning papers at a table, serious constructive mood.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22788
+        },
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 42920
+        },
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 81368
+        },
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 103860
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "service-investment-analysis": {
+      "id": "service-investment-analysis",
+      "src": "assets/images/sdmc/services/service-investment-analysis-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan female financial analyst studying printed comparative project budgets beside a calculator and laptop, no stock tickers, trading claims or returns.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 23594
+        },
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 43956
+        },
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 79250
+        },
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 101978
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "banner-about": {
+      "id": "banner-about",
+      "src": "assets/images/sdmc/banners/banner-about-768.webp",
+      "width": 1671,
+      "height": 557,
+      "alt": "",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/banners/banner-about-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 26954
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-about-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 47756
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-about-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 67792
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-about.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 71296
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    },
+    "service-erp-consulting": {
+      "id": "service-erp-consulting",
+      "src": "assets/images/sdmc/services/service-erp-consulting-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan male ERP consultant and female finance manager mapping an office workflow with simple sticky notes beside a laptop, no legible words or futuristic displays.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 23052
+        },
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41988
+        },
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 77894
+        },
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 100476
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "banner-contact": {
+      "id": "banner-contact",
+      "src": "assets/images/sdmc/banners/banner-contact-768.webp",
+      "width": 1671,
+      "height": 557,
+      "alt": "",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/banners/banner-contact-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 24052
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-contact-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 45122
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-contact-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 67482
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-contact.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 71546
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    },
+    "banner-services": {
+      "id": "banner-services",
+      "src": "assets/images/sdmc/banners/banner-services-768.webp",
+      "width": 1671,
+      "height": 557,
+      "alt": "",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/banners/banner-services-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 22826
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-services-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 46652
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-services-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 71388
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-services.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 75912
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    },
+    "service-project-management": {
+      "id": "service-project-management",
+      "src": "assets/images/sdmc/services/service-project-management-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan woman project manager coordinating tasks with two colleagues around a project planning table with a simple paper schedule, no readable text.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-project-management-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 25878
+        },
+        {
+          "path": "assets/images/sdmc/services/service-project-management-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 47468
+        },
+        {
+          "path": "assets/images/sdmc/services/service-project-management-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 86808
+        },
+        {
+          "path": "assets/images/sdmc/services/service-project-management.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 111688
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "banner-knowledge-centre": {
+      "id": "banner-knowledge-centre",
+      "src": "assets/images/sdmc/banners/banner-knowledge-centre-768.webp",
+      "width": 1671,
+      "height": 557,
+      "alt": "",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 21152
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 38406
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 55712
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 58788
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    },
+    "service-employee-training": {
+      "id": "service-employee-training",
+      "src": "assets/images/sdmc/services/service-employee-training-768.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Sri Lankan male facilitator age 45 explaining spreadsheet skills on a laptop to three adult employees, practical small group training in a modest office.",
+      "focal": "50% 50%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/services/service-employee-training-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22864
+        },
+        {
+          "path": "assets/images/sdmc/services/service-employee-training-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41550
+        },
+        {
+          "path": "assets/images/sdmc/services/service-employee-training-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 72018
+        },
+        {
+          "path": "assets/images/sdmc/services/service-employee-training.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 91880
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": false
+    },
+    "expertise-tax-compliance": {
+      "id": "expertise-tax-compliance",
+      "src": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+      "width": 1120,
+      "height": 1400,
+      "alt": "",
+      "focal": "50% 30%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/expertise/expertise-tax-compliance-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 34068
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+          "width": 768,
+          "height": 960,
+          "bytes": 70430
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-tax-compliance.webp",
+          "width": 1120,
+          "height": 1400,
+          "bytes": 121332
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    },
+    "expertise-accounting-finance": {
+      "id": "expertise-accounting-finance",
+      "src": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+      "width": 1120,
+      "height": 1400,
+      "alt": "",
+      "focal": "50% 30%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/expertise/expertise-accounting-finance-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 35448
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+          "width": 768,
+          "height": 960,
+          "bytes": 70994
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-accounting-finance.webp",
+          "width": 1120,
+          "height": 1400,
+          "bytes": 121048
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    },
+    "expertise-business-corporate": {
+      "id": "expertise-business-corporate",
+      "src": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+      "width": 1120,
+      "height": 1400,
+      "alt": "",
+      "focal": "50% 30%",
+      "sources": [
+        {
+          "path": "assets/images/sdmc/expertise/expertise-business-corporate-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 27590
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+          "width": 768,
+          "height": 960,
+          "bytes": 53250
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-business-corporate.webp",
+          "width": 1120,
+          "height": 1400,
+          "bytes": 87116
+        }
+      ],
+      "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+      "mobile": null,
+      "decorative": true
+    }
+  }
+}

@@ -1,0 +1,61 @@
+<!--@page {
+  "title": "Book a Consultation",
+  "description": "Request a consultation with S&D Management Consultants in Colombo for tax, accounting, corporate, consulting, ERP or training services.",
+  "heading": "Book a Consultation",
+  "nav": "consultation",
+  "breadcrumb": [["Home", "index.html"], ["Book a Consultation", null]],
+  "bodyClass": "sdmc-consultation-page"
+} -->
+	<section class="sdmc-consultation" aria-labelledby="form-title">
+		<div class="container">
+			<div class="row g-5">
+				<div class="col-lg-7">
+					<div class="sdmc-form-panel">
+						<div class="consen-section-title pb-3">
+							<p class="sdmc-kicker">Consultation request</p>
+							<h2 id="form-title">{{ home.form.title }}</h2>
+							<p>{{ home.form.text }}</p>
+						</div>
+						{{> consultation-form }}
+					</div>
+				</div>
+				<aside class="col-lg-5" aria-label="What happens next and other ways to contact us">
+					<div class="sdmc-section-photo">{{#each photoSlots.process}}{{> photograph }}{{/each}}</div>
+					<div class="sdmc-next-steps">
+						<h2>What happens next</h2>
+						<ol>
+							{{#each home.process.steps}}
+							<li><span class="sdmc-next-steps__num" aria-hidden="true">{{ @number }}</span><div><h3>{{ title }}</h3><p>{{ text }}</p></div></li>
+							{{/each}}
+						</ol>
+					</div>
+					<div class="widget-categories-thumb sdmc-on-dark sdmc-contact-card">
+						<div class="widget-categories-content">
+							<div class="widget-title2"><h2>Prefer to talk?</h2></div>
+							<p class="sdmc-sidebar-text">You can also reach us directly.</p>
+							<ul class="sdmc-sidebar-contact">
+								<li><a href="{{ contact.telephone.href }}"><i class="bi bi-telephone" aria-hidden="true"></i> {{ contact.telephone.display }}</a></li>
+								<li><a href="{{ contact.mobile.href }}"><i class="bi bi-phone" aria-hidden="true"></i> {{ contact.mobile.display }}</a></li>
+								<li><a href="{{ contact.email.href }}"><i class="bi bi-envelope" aria-hidden="true"></i> {{ contact.email.display }}</a></li>
+								<li><span><i class="bi bi-geo-alt" aria-hidden="true"></i> {{ contact.address.singleLine }}</span></li>
+							</ul>
+						</div>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</section>
+
+	<section class="faq-area sdmc-on-dark sdmc-faq-band" aria-labelledby="faq-title">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-9">
+					<div class="consen-section-title white text-center pb-4">
+						<p class="sdmc-kicker">{{ home.faq.eyebrow }}</p>
+						<h2 id="faq-title">{{ home.faq.headingLead }} <span>{{ home.faq.headingHighlight }}</span></h2>
+					</div>
+					{{> faq-list }}
+				</div>
+			</div>
+		</div>
+	</section>

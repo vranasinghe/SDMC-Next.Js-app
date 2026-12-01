@@ -1,0 +1,20 @@
+{
+  "name": "S&D Management Consultants",
+  "shortName": "SDMC",
+  "tagline": "Expert Guidance. Stronger Businesses.",
+  "taglineLines": ["Expert Guidance.", "Stronger Businesses."],
+  "domain": "https://sdmc.lk",
+  "country": "Sri Lanka",
+  "locale": "en_LK",
+  "language": "en",
+  "industry": "Tax, Accounting, Auditing, Financial Advisory and Management Consultancy",
+  "positioning": "S&D Management Consultants provides professional tax, accounting and business advisory solutions for individuals and organisations in Sri Lanka.",
+  "footerSummary": "Tax, Accounting and Business Advisory Services.",
+  "copyrightHolder": "S&D Management Consultants",
+  "templateCredit": {
+    "show": false,
+    "text": "Design By Dream-IT",
+    "note": "Pending licence confirmation (docs/CONTENT_APPROVAL.md §7). Set show=true if the licence requires attribution."
+  },
+  "legalPagesApproved": false
+}

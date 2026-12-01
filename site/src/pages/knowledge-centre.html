@@ -1,0 +1,75 @@
+<!--@page {
+  "title": "Knowledge Centre",
+  "description": "Tax and business articles from S&D Management Consultants, prepared and reviewed before publication, with references to official Sri Lankan sources.",
+  "heading": "Knowledge Centre",
+  "nav": "knowledge",
+  "breadcrumb": [["Home", "index.html"], ["Knowledge Centre", null]],
+  "bodyClass": "sdmc-knowledge-page"
+} -->
+	<!-- Knowledge Centre (template: blog-grid). Articles come from src/config/articles.json and are
+	     only published once marked approved:true (build-enforced). -->
+	<section class="sdmc-knowledge" aria-labelledby="kc-title">
+		<div class="container">
+			<div class="row align-items-end g-4 pb-4">
+				<div class="col-lg-7">
+					<div class="consen-section-title">
+						<p class="sdmc-kicker">{{ home.knowledge.eyebrow }}</p>
+						<h2 id="kc-title">{{ home.knowledge.headingLead }} <span>{{ home.knowledge.headingHighlight }}</span></h2>
+						<p>Practical articles on tax, accounting, compliance and business management. Every article is reviewed before publication and lists its official references.</p>
+					</div>
+				</div>
+			</div>
+
+			{{#if articleList}}
+			<div class="sdmc-kc-tools" data-sdmc-kc hidden>
+				<div class="sdmc-field sdmc-kc-search">
+					<label for="kc-search">Search articles</label>
+					<input class="sdmc-input" id="kc-search" type="search" placeholder="Search by keyword" autocomplete="off" aria-describedby="kc-status">
+				</div>
+				<div class="sdmc-filter" role="group" aria-label="Filter articles by category">
+					<button type="button" class="sdmc-filter__btn" aria-pressed="true" data-kc-cat="all">All</button>
+					{{#each articles.categories}}
+					<button type="button" class="sdmc-filter__btn" aria-pressed="false" data-kc-cat="{{ this }}">{{ this }}</button>
+					{{/each}}
+				</div>
+				<p class="sdmc-kc-status" id="kc-status" role="status" aria-live="polite"></p>
+			</div>
+			<div class="row g-4" data-kc-grid>
+				{{#each articleList}}
+				<div class="col-lg-4 col-md-6" data-kc-item data-category="{{ category }}" data-text="{{ title }} {{ excerpt }} {{ category }}">
+					<article class="single-blog-box sdmc-article-card">
+						<div class="em-blog-content">
+							<p class="sdmc-article-card__meta"><span class="sdmc-article-card__cat">{{ category }}</span> · <time datetime="{{ date }}">{{ dateDisplay }}</time></p>
+							<h3 class="sdmc-article-card__title"><a href="{{ root }}{{ href }}">{{ title }}</a></h3>
+							<p>{{ excerpt }}</p>
+							<a class="sdmc-link-arrow" href="{{ root }}{{ href }}">Read more <span class="sdmc-visually-hidden">— {{ title }}</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+						</div>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+			<div class="sdmc-empty-state" data-kc-empty hidden>
+				<i class="bi bi-search" aria-hidden="true"></i>
+				<h3>No matching articles</h3>
+				<p>Try a different keyword or category, or <a href="{{ root }}{{ navigation.cta.href }}">ask us your question directly</a>.</p>
+			</div>
+			{{else}}
+			<div class="sdmc-empty-state sdmc-knowledge-empty">
+				<i class="bi bi-journal-text" aria-hidden="true"></i>
+				<h3>{{ articles.emptyState.title }}</h3>
+				<p>{{ articles.emptyState.text }}</p>
+				<p class="sdmc-knowledge-empty__label">Planned topics</p>
+				<ul class="sdmc-chips" aria-label="Planned article categories">
+					{{#each articles.categories}}
+					<li>{{ this }}</li>
+					{{/each}}
+				</ul>
+				<div class="sdmc-section-actions justify-content-center">
+					<a class="sdmc-btn" href="{{ root }}{{ navigation.cta.href }}">Ask a question</a>
+				</div>
+			</div>
+			{{/if}}
+		</div>
+	</section>
+
+	{{> cta }}

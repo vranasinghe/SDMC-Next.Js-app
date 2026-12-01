@@ -1,0 +1,20 @@
+.warning {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--a-space-3);
+  padding: var(--a-space-3) var(--a-space-4);
+  border: 1px solid #4d3d1c;
+  border-radius: var(--a-radius);
+  background: var(--a-warning-bg);
+  color: var(--a-text);
+  font-size: var(--a-text-sm);
+  line-height: 1.5;
+}
+
+.warning svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin-top: 1px;
+  color: var(--a-warning);
+}

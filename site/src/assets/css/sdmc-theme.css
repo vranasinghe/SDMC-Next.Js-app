@@ -1,0 +1,540 @@
+/*!
+ * SDMC Theme — S&D Management Consultants design system.
+ * Loaded AFTER consen-base.css. Colour tokens come from sdmc-tokens.css
+ * (generated from src/config/brand.json). Keep overrides purposeful and few;
+ * avoid !important except where the template itself uses it.
+ */
+
+/* ------------------------------------------------------------------ 1. Scale */
+:root {
+  --sdmc-radius: 5px;            /* template card/header radius */
+  --sdmc-radius-pill: 30px;      /* template button radius */
+  --sdmc-shadow-sm: 0 2px 5px -2px rgb(0 0 0 / 10%);
+  --sdmc-shadow-md: 0 10px 30px rgb(18 49 107 / 8%);
+  --sdmc-transition: 0.3s ease;
+  --sdmc-header-offset: 120px;   /* sticky header height used for anchor offsets */
+
+  --sdmc-fs-display: clamp(2.25rem, 1.35rem + 3.6vw, 4.125rem);   /* 36 → 66px hero */
+  --sdmc-fs-h1: clamp(2rem, 1.5rem + 2vw, 3.125rem);              /* 32 → 50px */
+  --sdmc-fs-h2: clamp(1.625rem, 1.3rem + 1.3vw, 2.25rem);          /* 26 → 36px section titles */
+  --sdmc-fs-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);            /* 20 → 24px */
+  --sdmc-fs-body: 1rem;
+  --sdmc-fs-small: 0.875rem;
+}
+
+/* ------------------------------------------------------------------ 2. Base */
+html { scroll-padding-top: var(--sdmc-header-offset); }
+
+body {
+  font-family: var(--sdmc-font-body);
+  color: var(--sdmc-body);
+  font-size: var(--sdmc-fs-body);
+  line-height: 1.65;
+  background: var(--sdmc-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 { font-family: var(--sdmc-font-heading); color: var(--sdmc-heading); }
+h1 { font-size: var(--sdmc-fs-h1); }
+h2, .consen-section-title h2 { font-size: var(--sdmc-fs-h2); line-height: 1.25; }
+h3 { font-size: var(--sdmc-fs-h3); }
+strong, b { color: var(--sdmc-text); font-weight: 600; }
+
+a { color: var(--sdmc-link); text-decoration: none; }
+a:hover { color: var(--sdmc-link-hover); }
+main p a, .sdmc-prose a { text-decoration: underline; text-underline-offset: 2px; }
+
+img { max-width: 100%; height: auto; }
+
+/* Template lowers paragraph opacity (fails contrast) — restore full colour. */
+.consen-section-title p { opacity: 1; color: var(--sdmc-body); }
+/* On soft grey, secondary text must be darker to keep 4.5:1 (#64748B on #F5F7FA is only 4.43:1). */
+.sdmc-surface-grey { --sdmc-body: var(--sdmc-text-muted-on-grey); color: var(--sdmc-text-muted-on-grey); }
+
+/* Section titles on dark surfaces: white heading, gold eyebrow + highlight. */
+.consen-section-title.white h2,
+.sdmc-on-dark .consen-section-title h2 { color: var(--sdmc-white); }
+.consen-section-title.white h5,
+.consen-section-title.white .sdmc-kicker,
+.sdmc-on-dark .consen-section-title .sdmc-kicker,
+.sdmc-on-dark .consen-section-title h5,
+.consen-section-title.white span,
+.sdmc-on-dark .consen-section-title span { color: var(--sdmc-accent-on-dark); }
+.consen-section-title.white h5::before,
+.consen-section-title.white .sdmc-kicker::before,
+.consen-section-title.white h5::after,
+.consen-section-title.white .sdmc-kicker::after,
+.sdmc-on-dark .consen-section-title .sdmc-kicker::before,
+.sdmc-on-dark .consen-section-title h5::before,
+.sdmc-on-dark .consen-section-title .sdmc-kicker::after,
+.sdmc-on-dark .consen-section-title h5::after { background: var(--sdmc-accent-on-dark); }
+.consen-section-title.white p,
+.sdmc-on-dark .consen-section-title p { color: rgb(255 255 255 / 85%); }
+
+/* Eyebrow used outside section titles (e.g. hero). */
+.sdmc-eyebrow {
+  display: inline-block;
+  font-family: var(--sdmc-font-heading);
+  font-size: var(--sdmc-fs-small);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sdmc-accent);
+}
+.sdmc-on-dark .sdmc-eyebrow { color: var(--sdmc-accent-on-dark); }
+
+/* ------------------------------------------------------------------ 3. Accessibility */
+.sdmc-skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 10000;
+  padding: 12px 20px;
+  background: var(--sdmc-navy);
+  color: var(--sdmc-white);
+  border-radius: 0 0 var(--sdmc-radius) var(--sdmc-radius);
+  font-family: var(--sdmc-font-heading);
+  font-weight: 600;
+  transition: none;   /* template animates all links; the skip link must appear instantly */
+}
+.sdmc-skip-link:focus { top: 0; color: var(--sdmc-white); }
+
+.sdmc-visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
+}
+
+/* The template sets `a:focus, .btn:focus { outline: none }` (specificity 0,1,1), which hides
+   keyboard focus. These selectors match that specificity and load later, so they win. */
+:focus-visible,
+a:focus-visible,
+.btn:focus-visible,
+[tabindex]:focus-visible { outline: 3px solid var(--sdmc-focus); outline-offset: 2px; }
+.sdmc-on-dark :focus-visible,
+.footer-middle :focus-visible,
+.header_top_menu :focus-visible,
+.sdmc-mobile-panel :focus-visible,
+.sdmc-on-dark a:focus-visible,
+.footer-middle a:focus-visible,
+.header_top_menu a:focus-visible,
+.sdmc-mobile-panel a:focus-visible { outline-color: var(--sdmc-accent-on-dark); }
+/* template removes button/input outlines; restore a visible ring for keyboard users */
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible {
+  outline: 3px solid var(--sdmc-focus);
+  outline-offset: 2px;
+}
+
+#main:focus { outline: none; }
+
+/* ------------------------------------------------------------------ 4. Buttons
+   Reuses the template's pill buttons (.consen-button, .header-button). */
+.consen-button a,
+.header-button a,
+.sdmc-btn {
+  font-family: var(--sdmc-font-heading);
+  font-weight: 500;
+}
+.consen-button a:hover,
+.header-button a:hover { color: var(--sdmc-white); }
+.consen-button a::before { background: var(--sdmc-btn-hover); }
+
+/* Standalone pill button for SDMC components (same geometry as the template). */
+.sdmc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 32px;
+  border: 1px solid var(--sdmc-btn);
+  border-radius: var(--sdmc-radius-pill);
+  background: var(--sdmc-btn);
+  color: var(--sdmc-white);
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color var(--sdmc-transition), border-color var(--sdmc-transition), color var(--sdmc-transition);
+}
+.sdmc-btn:hover { background: var(--sdmc-btn-hover); border-color: var(--sdmc-btn-hover); color: var(--sdmc-white); }
+.sdmc-btn--outline { background: transparent; color: var(--sdmc-navy); border-color: var(--sdmc-navy); }
+.sdmc-btn--outline:hover { background: var(--sdmc-navy); border-color: var(--sdmc-navy); color: var(--sdmc-white); }
+.sdmc-on-dark .sdmc-btn--outline { color: var(--sdmc-white); border-color: rgb(255 255 255 / 70%); }
+.sdmc-on-dark .sdmc-btn--outline:hover { background: var(--sdmc-white); color: var(--sdmc-navy); border-color: var(--sdmc-white); }
+.sdmc-btn[disabled], .sdmc-btn[aria-disabled="true"] { opacity: 0.6; cursor: not-allowed; }
+
+/* Text link with arrow ("Explore Services") */
+.sdmc-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sdmc-font-heading);
+  font-weight: 500;
+  color: var(--sdmc-accent);
+}
+.sdmc-link-arrow i { transition: transform var(--sdmc-transition); }
+.sdmc-link-arrow:hover i { transform: translateX(4px); }
+.sdmc-on-dark .sdmc-link-arrow { color: var(--sdmc-accent-on-dark); }
+
+/* ------------------------------------------------------------------ 5. Surfaces & cards */
+.sdmc-surface-grey { background: var(--sdmc-grey); }
+.sdmc-surface-navy { background: var(--sdmc-navy); }
+.sdmc-surface-deep { background: var(--sdmc-surface-dark); }
+.sdmc-on-dark, .sdmc-on-dark p { color: rgb(255 255 255 / 85%); }
+.sdmc-on-dark h1, .sdmc-on-dark h2, .sdmc-on-dark h3, .sdmc-on-dark h4 { color: var(--sdmc-white); }
+
+.sdmc-card {
+  background: var(--sdmc-white);
+  border: 1px solid var(--sdmc-border);
+  border-radius: var(--sdmc-radius);
+  box-shadow: var(--sdmc-shadow-sm);
+  padding: 32px 28px;
+  height: 100%;
+  position: relative;
+  transition: box-shadow var(--sdmc-transition), transform var(--sdmc-transition);
+}
+.sdmc-card::before {             /* template's top accent bar, in brand blue */
+  content: "";
+  position: absolute;
+  inset: -1px -1px auto -1px;
+  height: 4px;
+  background: var(--sdmc-accent);
+  border-radius: var(--sdmc-radius) var(--sdmc-radius) 0 0;
+}
+.sdmc-card:hover, .sdmc-card:focus-within { box-shadow: var(--sdmc-shadow-md); transform: translateY(-4px); }
+.sdmc-card__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: var(--sdmc-grey);
+  color: var(--sdmc-accent);
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.sdmc-card h3 { font-size: 1.375rem; margin: 0 0 12px; }
+.sdmc-card p { margin-bottom: 16px; }
+
+/* Gold accent rule — the only decorative gold element besides thin lines. */
+.sdmc-gold-rule { display: block; width: 56px; height: 3px; background: var(--sdmc-decor); border: 0; margin: 16px 0; opacity: 1; }
+
+/* Notice (e.g. form preview mode, draft content) */
+.sdmc-notice {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px 20px;
+  border-left: 4px solid var(--sdmc-accent);
+  background: var(--sdmc-grey);
+  color: var(--sdmc-text);
+  border-radius: 0 var(--sdmc-radius) var(--sdmc-radius) 0;
+}
+.sdmc-notice i { color: var(--sdmc-accent); font-size: 1.25rem; line-height: 1.3; }
+.sdmc-notice--warning { border-left-color: var(--sdmc-red); }
+.sdmc-notice--warning i { color: var(--sdmc-red); }
+.sdmc-notice p { margin: 0; color: var(--sdmc-text); }
+
+/* ------------------------------------------------------------------ 6. Forms */
+.sdmc-form { display: grid; gap: 20px; }
+.sdmc-form__row { display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .sdmc-form__row--2 { grid-template-columns: 1fr 1fr; } }
+
+.sdmc-field { display: grid; gap: 6px; align-content: start; }
+.sdmc-field label, .sdmc-label {
+  font-family: var(--sdmc-font-heading);
+  font-weight: 500;
+  color: var(--sdmc-text);
+  font-size: 0.9375rem;
+}
+.sdmc-field .sdmc-optional { font-weight: 400; color: var(--sdmc-text-muted); font-size: var(--sdmc-fs-small); }
+.sdmc-input, .sdmc-select, .sdmc-textarea {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 16px;
+  font: inherit;
+  color: var(--sdmc-text);
+  background: var(--sdmc-white);
+  border: 1px solid #94A3B8;           /* 3:1 non-text contrast against white */
+  border-radius: var(--sdmc-radius);
+  transition: border-color var(--sdmc-transition), box-shadow var(--sdmc-transition);
+}
+.sdmc-textarea { min-height: 140px; resize: vertical; }
+.sdmc-input::placeholder, .sdmc-textarea::placeholder { color: var(--sdmc-text-muted); opacity: 1; }
+.sdmc-input:focus, .sdmc-select:focus, .sdmc-textarea:focus {
+  border-color: var(--sdmc-focus);
+  box-shadow: 0 0 0 3px rgb(23 105 194 / 20%);
+  outline: none;
+}
+.sdmc-input:focus-visible, .sdmc-select:focus-visible, .sdmc-textarea:focus-visible { outline: 3px solid var(--sdmc-focus); outline-offset: 1px; }
+.sdmc-field--invalid .sdmc-input,
+.sdmc-field--invalid .sdmc-select,
+.sdmc-field--invalid .sdmc-textarea,
+[aria-invalid="true"] { border-color: var(--sdmc-red); }
+.sdmc-field__hint { font-size: var(--sdmc-fs-small); color: var(--sdmc-text-muted); }
+.sdmc-field__error { font-size: var(--sdmc-fs-small); color: var(--sdmc-red); font-weight: 500; display: flex; gap: 6px; align-items: center; }
+.sdmc-field__error:empty { display: none; }
+
+.sdmc-check { display: flex; gap: 12px; align-items: flex-start; }
+.sdmc-check input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--sdmc-navy); flex: none; }
+.sdmc-check label { font-family: var(--sdmc-font-body); font-weight: 400; color: var(--sdmc-text); }
+
+/* ------------------------------------------------------------------ 7. Header: top bar */
+.header_top_menu { height: auto; min-height: 48px; padding: 10px 0; }
+.sdmc-topbar { display: flex; flex-wrap: wrap; gap: 6px 28px; align-items: center; margin: 0; padding: 0; list-style: none; }
+.sdmc-topbar li { display: inline-flex; align-items: center; gap: 8px; color: rgb(255 255 255 / 85%); font-size: 0.9375rem; }
+.sdmc-topbar i { color: var(--sdmc-accent-on-dark); }
+.sdmc-topbar a { color: rgb(255 255 255 / 90%); }
+.sdmc-topbar a:hover { color: var(--sdmc-accent-on-dark); }
+.sdmc-topbar-tagline { margin: 0; text-align: right; white-space: nowrap; color: var(--sdmc-accent-on-dark); font-family: var(--sdmc-font-heading); font-weight: 500; font-size: 0.9375rem; }
+
+/* ------------------------------------------------------------------ 8. Header: logo + nav */
+.sdmc-logo { display: inline-flex; align-items: center; }
+.sdmc-logo img { width: auto; height: 72px; object-fit: contain; object-position: left center; }
+
+.consen_menu .nav_scroll > li > a[aria-current="page"],
+.consen_menu .nav_scroll > li.is-current > a { color: var(--sdmc-active); }
+.consen_menu .nav_scroll > li > a[aria-current="page"]::after {
+  content: "";
+  display: block;
+  height: 2px;
+  margin-top: 4px;
+  background: var(--sdmc-active);
+}
+.consen_menu .nav_scroll > li > a .bi-chevron-down { font-size: 11px; margin-left: 4px; opacity: 0.7; }
+.style-two .consen_menu > ul > li > a { margin: 0 13px; padding: 6px 0; font-weight: 500; line-height: 1.2; }
+/* keyboard: open dropdown when focus is inside (mirrors the template's :hover) */
+.consen_menu ul li:focus-within > .sub-menu { visibility: visible; top: 100%; opacity: 1; }
+.consen_menu ul .sub-menu { width: 270px; background: #fff; z-index: 30; }
+.consen_menu ul .sub-menu li a { color: var(--sdmc-text) !important; }
+.consen_menu ul .sub-menu li a:hover,
+.consen_menu ul .sub-menu li a:focus-visible { color: var(--sdmc-white) !important; background: var(--sdmc-accent); outline-offset: -3px; }
+.sdmc-header-cta.header-button { padding-left: 14px; }
+.sdmc-header-cta.header-button a { padding: 12px 26px; white-space: nowrap; }
+.sdmc-header-cta.header-button a[aria-current="page"] { box-shadow: 0 0 0 3px rgb(184 45 50 / 25%); }
+
+/* Sticky state: keep the white header box readable over the navy bar. */
+.sticky.style-two .row.header-bg { height: auto; min-height: 88px; padding-top: 8px; padding-bottom: 8px; box-shadow: var(--sdmc-shadow-md); }
+
+/* Desktop nav needs room: 6 links + CTA. Tighten between 992–1199px. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .style-two .consen_menu > ul > li > a { margin: 30px 6px; font-size: 15px; }
+  .sdmc-header-cta.header-button a { padding: 10px 16px; font-size: 15px; }
+  .sdmc-logo img { width: auto; height: 68px; }
+}
+
+/* ------------------------------------------------------------------ 9. Mobile header + nav (< 992px)
+   Replaces MeanMenu with an accessible disclosure (see sdmc.js). */
+.sdmc-mobile-header { display: none; }
+@media (max-width: 991.98px) {
+  #sticky-header.consen_nav_manu { display: none; }
+  .sdmc-mobile-header {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: var(--sdmc-white);
+    box-shadow: var(--sdmc-shadow-sm);
+  }
+  .header_top_menu { display: none; }
+  html { scroll-padding-top: 80px; }
+}
+.sdmc-mobile-bar { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 16px; }
+.sdmc-mobile-bar .sdmc-logo img { width: auto; height: 52px; }
+.sdmc-menu-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 48px; height: 48px;
+  border: 1px solid var(--sdmc-border);
+  border-radius: var(--sdmc-radius);
+  background: var(--sdmc-white);
+  color: var(--sdmc-navy);
+  font-size: 26px;
+  cursor: pointer;
+}
+.sdmc-menu-toggle[aria-expanded="true"] { background: var(--sdmc-navy); color: var(--sdmc-white); border-color: var(--sdmc-navy); }
+.sdmc-menu-toggle .bi-x-lg { display: none; }
+.sdmc-menu-toggle[aria-expanded="true"] .bi-list { display: none; }
+.sdmc-menu-toggle[aria-expanded="true"] .bi-x-lg { display: block; font-size: 22px; }
+/* Centre the glyph itself, not a text line: an exact 1em box with the icon off the text baseline. */
+.sdmc-menu-toggle > i.bi { width: 1em; height: 1em; line-height: 1; }
+.sdmc-menu-toggle > i.bi::before { display: block; vertical-align: 0; line-height: 1; }
+
+.sdmc-mobile-panel {
+  background: var(--sdmc-surface-dark);
+  border-top: 3px solid var(--sdmc-active);
+  max-height: calc(100vh - 68px);
+  overflow-y: auto;
+  padding: 8px 0 24px;
+}
+.sdmc-mobile-panel[hidden] { display: none; }
+.sdmc-mobile-nav { list-style: none; margin: 0; padding: 0; }
+.sdmc-mobile-nav > li { border-bottom: 1px solid rgb(255 255 255 / 10%); }
+.sdmc-mobile-nav a,
+.sdmc-mobile-nav .sdmc-subnav-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 4px;
+  color: var(--sdmc-white);
+  font-family: var(--sdmc-font-heading);
+  font-size: 1.0625rem;
+  background: none;
+  border: 0;
+  text-align: left;
+}
+.sdmc-mobile-nav a[aria-current="page"] { color: var(--sdmc-accent-on-dark); }
+.sdmc-mobile-nav .sdmc-has-sub { display: flex; align-items: stretch; flex-wrap: wrap; }
+.sdmc-mobile-nav .sdmc-has-sub > a { flex: 1; width: auto; }
+.sdmc-mobile-nav .sdmc-subnav-toggle { width: 52px; justify-content: center; cursor: pointer; }
+.sdmc-mobile-nav .sdmc-subnav-toggle i { transition: transform var(--sdmc-transition); }
+.sdmc-mobile-nav .sdmc-subnav-toggle[aria-expanded="true"] i { transform: rotate(180deg); }
+.sdmc-mobile-subnav { list-style: none; margin: 0 0 8px; padding: 0 0 0 16px; width: 100%; border-left: 2px solid var(--sdmc-accent-on-dark); }
+.sdmc-mobile-subnav[hidden] { display: none; }
+.sdmc-mobile-subnav a { min-height: 44px; font-size: 1rem; color: rgb(255 255 255 / 85%); }
+.sdmc-mobile-panel .sdmc-btn { width: 100%; margin-top: 20px; }
+.sdmc-mobile-contact { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 10px; }
+.sdmc-mobile-contact a, .sdmc-mobile-contact li { color: rgb(255 255 255 / 85%); display: flex; gap: 10px; align-items: center; }
+.sdmc-mobile-contact i { color: var(--sdmc-accent-on-dark); }
+
+/* ------------------------------------------------------------------ 10. Inner page banner (breadcrumb) */
+.sdmc-page-banner {
+  background: var(--sdmc-surface-dark);
+  padding: 72px 0 64px;
+  position: relative;
+  overflow: hidden;
+}
+/* Desktop: the Landing 2 header floats over the first section (margin-bottom: -110px),
+   so the first section needs room for it. */
+@media (min-width: 992px) {
+  .sdmc-page-banner { padding-top: 190px; }
+}
+.sdmc-page-banner h1 { color: var(--sdmc-white); margin: 0 0 12px; }
+.sdmc-breadcrumb ol { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.sdmc-breadcrumb li { color: rgb(255 255 255 / 85%); font-size: 0.9375rem; }
+.sdmc-breadcrumb li + li::before { content: "/"; margin-right: 6px; color: var(--sdmc-accent-on-dark); }
+.sdmc-breadcrumb a { color: var(--sdmc-white); }
+.sdmc-breadcrumb a:hover { color: var(--sdmc-accent-on-dark); }
+
+/* ------------------------------------------------------------------ 11. Footer */
+/* Corporate Navy footer: navy wash over the template's dark city texture. */
+.footer-middle.style-two {
+  background-color: var(--sdmc-navy);
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--sdmc-navy) 90%, transparent), color-mix(in srgb, var(--sdmc-navy-deep) 94%, transparent)),
+    url(../images/resource/footer-bg.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.sdmc-footer-logo { display: inline-block; margin-bottom: 16px; padding: 8px 10px 6px; background: #fff; border-radius: 8px; line-height: 0; }
+.sdmc-footer-brand strong { font-family: var(--sdmc-font-heading); font-weight: 600; }
+.style-two .footer-bottom-area { border-top: 1px solid rgb(255 255 255 / 15%); height: auto; }
+.company-info-desc p { opacity: 1; color: rgb(255 255 255 / 80%); }
+.footer-middle h2.widget-title,
+.footer-middle h4.widget-title { font-size: 1.375rem; color: var(--sdmc-white); font-weight: 500; position: relative; margin: 0 0 30px; padding-bottom: 14px; }
+.footer-middle h2.widget-title::before { content: ""; position: absolute; left: 0; bottom: 0; width: 50px; height: 2px; background: var(--sdmc-decor); }
+.footer-middle h4.widget-title::before { top: auto; bottom: 0; }
+.footer-middle ul.footer-menu { list-style: none; padding: 0; margin: 0; }
+.footer-middle ul.footer-menu li { margin-bottom: 10px; }
+.footer-middle ul.footer-menu li a { color: rgb(255 255 255 / 80%); opacity: 1; }
+.footer-middle ul.footer-menu li a:hover { color: var(--sdmc-accent-on-dark); }
+.sdmc-footer-brand img { display: block; width: auto; height: 88px; object-fit: contain; object-position: left center; margin-bottom: 0; }
+.sdmc-footer-contact { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.sdmc-footer-contact li { display: flex; gap: 12px; align-items: flex-start; color: rgb(255 255 255 / 80%); }
+.sdmc-footer-contact i { color: var(--sdmc-accent-on-dark); font-size: 1.1rem; line-height: 1.5; }
+.sdmc-footer-contact a { color: rgb(255 255 255 / 85%); }
+.sdmc-footer-contact a:hover { color: var(--sdmc-accent-on-dark); }
+.footer-bottom-area { min-height: 80px; padding: 18px 0; }
+.footer-bottom-content-copy p { color: rgb(255 255 255 / 80%); margin: 0; }
+.sdmc-footer-legal { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0; justify-content: flex-end; }
+.sdmc-footer-legal a { color: rgb(255 255 255 / 80%); font-size: 0.9375rem; }
+.sdmc-footer-legal a:hover { color: var(--sdmc-accent-on-dark); }
+@media (max-width: 767.98px) {
+  .sdmc-footer-legal { justify-content: flex-start; margin-top: 10px; }
+}
+
+/* Back to top (single implementation) */
+.sdmc-back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 900;
+  width: 48px; height: 48px;
+  display: inline-grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sdmc-band);
+  color: var(--sdmc-white);
+  font-size: 20px;
+  box-shadow: var(--sdmc-shadow-md);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity var(--sdmc-transition), transform var(--sdmc-transition), visibility var(--sdmc-transition), background-color var(--sdmc-transition);
+}
+.sdmc-back-to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
+.sdmc-back-to-top:hover { background: var(--sdmc-blue); }
+
+/* ------------------------------------------------------------------ 12. Empty state */
+.sdmc-empty-state {
+  text-align: center;
+  padding: 56px 24px;
+  border: 1px dashed #94A3B8;
+  border-radius: var(--sdmc-radius);
+  background: var(--sdmc-white);
+}
+.sdmc-empty-state i { font-size: 40px; color: var(--sdmc-accent); }
+.sdmc-empty-state h3 { margin: 14px 0 8px; color: var(--sdmc-heading); }
+.sdmc-empty-state p { color: var(--sdmc-text-muted); }
+/* light components placed inside dark sections keep light-surface text colours */
+.sdmc-on-dark .sdmc-empty-state h3, .sdmc-on-dark .sdmc-card h3 { color: var(--sdmc-heading); }
+.sdmc-on-dark .sdmc-empty-state p, .sdmc-on-dark .sdmc-card p { color: var(--sdmc-text-muted); }
+
+/* ------------------------------------------------------------------ 13. Motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .wow { visibility: visible !important; animation: none !important; }
+  .sdmc-card:hover, .sdmc-card:focus-within { transform: none; }
+}
+
+/* ------------------------------------------------------------------ 15. Finite decorative motion (WCAG 2.2.2)
+   The template loops its decorative animations forever. Moving content that starts
+   automatically and lasts more than 5 s must be pausable, so every decoration now plays
+   briefly on load (<= 5 s) and then rests in its natural position. Reduced-motion users
+   get no decorative motion at all (section 13). */
+.bounce-animate,  .bounce-animate3 { animation-iteration-count: 2; }   /* float-bob 2 s / 3 s */
+.bounce-animate2                   { animation-iteration-count: 1; }   /* float-bob2 3 s */
+.bounce-animate4                   { animation-iteration-count: 1; }   /* float-bob4 5 s */
+.dance                             { animation-iteration-count: 2; }   /* 2 s alternate: returns to start */
+.rotateme                          { animation: none; }                /* was a 20 s continuous spin */
+.slider-shape-thumb, .slider-shape-thumb2, .slider-shape-thumb4,
+.service-shape, .why-choose-us-shape-thumb4, .testi-shape-thumb,
+.process-thumb1, .footer-thumb img, .subscribe-thumb1 { animation-iteration-count: 1; }   /* moveLeftBounce 3–4 s */
+.feature-bar::before               { animation-iteration-count: 1; }   /* MOVIE-BG 4 s dot on card accent bars */
+.bounce-animate-3, .bounce-animate-slow, .bounce-animate5,
+.dance2, .dance3, .watermark-animate { animation-iteration-count: 1; } /* not used today; kept finite if reused */
+.lines .line::after, .video-icon-cda a, .widget-title h2::after,
+.loader, .loader::before, .loader::after,
+.top-wrap .go-top-button::after    { animation: none; }                /* unused template loops */
+/* Scroll reveal (sdmc.js): pending blocks are transparent but stay focusable and in the a11y tree. */
+.sdmc-reveal-pending { opacity: 0; }
+@media print { .wow, .sdmc-reveal-pending { opacity: 1 !important; visibility: visible !important; animation: none !important; } }
+
+/* Date inputs: moving between day/month/year segments drops :focus on the input in Chromium; keep the ring. */
+.sdmc-input[type="date"]:focus-within { border-color: var(--sdmc-focus); box-shadow: 0 0 0 3px rgb(23 105 194 / 20%); outline: 3px solid var(--sdmc-focus); outline-offset: 1px; }
+
+/* Bootstrap 4.6 (template) lacks Bootstrap 5 gutter/alignment utilities used in SDMC markup. */
+.row.g-4 { row-gap: 1.5rem; }
+.row.g-5, .row.gy-5 { row-gap: 3rem; }
+@media (min-width: 768px) { .text-md-end { text-align: right; } }
+

@@ -1,0 +1,13 @@
+{
+  "_comment": "Stylesheet copied into public/assets. No images are included.",
+  "templateRoot": ".",
+  "files": [
+    {
+      "from": "vendor/bootstrap.min.css",
+      "to": "assets/vendor/bootstrap/bootstrap.min.css"
+    }
+  ],
+  "images": {
+    "files": []
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "categories": [
+    {
+      "id": "tax",
+      "title": "Tax Advisory & Compliance",
+      "short": "Tax & Compliance",
+      "summary": "Professional tax advisory and guidance for individual and business requirements.",
+      "icon": "bi-receipt",
+      "order": 1,
+      "image": "assets/images/services/tax.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "accounting",
+      "title": "Accounting & Auditing",
+      "short": "Accounting & Auditing",
+      "summary": "Bookkeeping, accounting and auditing services to support financial reporting and accountability.",
+      "icon": "bi-calculator",
+      "order": 2,
+      "image": "assets/images/services/accounting.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "corporate",
+      "title": "Corporate & Payroll Services",
+      "short": "Corporate & Payroll",
+      "summary": "Company secretarial services, payroll accounting and EPF and ETF filing assistance.",
+      "icon": "bi-building",
+      "order": 3,
+      "image": "assets/images/services/corporate.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "consulting",
+      "title": "Business & Financial Consulting",
+      "short": "Business Consulting",
+      "summary": "Business consulting, investment analysis and financial and operational restructuring support.",
+      "icon": "bi-graph-up-arrow",
+      "order": 4,
+      "image": "assets/images/services/consulting.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "erp",
+      "title": "ERP & Project Consulting",
+      "short": "ERP & Projects",
+      "summary": "Consulting for ERP systems, project management and project reporting.",
+      "icon": "bi-diagram-3",
+      "order": 5,
+      "image": "assets/images/services/erp.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "training",
+      "title": "Training & Development",
+      "short": "Training",
+      "summary": "Employee training services supporting professional and operational development.",
+      "icon": "bi-mortarboard",
+      "order": 6,
+      "image": "assets/images/services/training.svg",
+      "imageIsPlaceholder": true
+    }
+  ],
+  "services": [
+    {
+      "number": "01",
+      "slug": "tax-advisory",
+      "categoryId": "tax",
+      "title": "Tax Advisory",
+      "summary": "Professional guidance for individual and business tax-related requirements.",
+      "approval": "draft"
+    },
+    {
+      "number": "02",
+      "slug": "auditing",
+      "categoryId": "accounting",
+      "title": "Auditing",
+      "summary": "Professional auditing services, subject to the firm's confirmed scope and applicable qualifications.",
+      "approval": "draft",
+      "approvalNote": "Audit scope and signing qualification must be confirmed by the client."
+    },
+    {
+      "number": "03",
+      "slug": "bookkeeping-accounting",
+      "categoryId": "accounting",
+      "title": "Bookkeeping & Accounting",
+      "summary": "Bookkeeping and accounting services that support organised financial records and reporting.",
+      "approval": "draft"
+    },
+    {
+      "number": "04",
+      "slug": "company-secretarial",
+      "categoryId": "corporate",
+      "title": "Company Secretarial Services",
+      "summary": "Support for company secretarial and corporate administrative requirements.",
+      "approval": "draft"
+    },
+    {
+      "number": "05",
+      "slug": "payroll-epf-etf",
+      "categoryId": "corporate",
+      "title": "Filing EPF, ETF & Payroll Accounting",
+      "summary": "Payroll accounting and assistance with EPF and ETF filing requirements.",
+      "approval": "draft"
+    },
+    {
+      "number": "06",
+      "slug": "business-consulting",
+      "categoryId": "consulting",
+      "title": "Business Consulting",
+      "summary": "Professional support for business planning and operational requirements.",
+      "approval": "draft"
+    },
+    {
+      "number": "07",
+      "slug": "investment-analysis",
+      "categoryId": "consulting",
+      "title": "Investment Analysis",
+      "summary": "Financial and investment analysis support within the firm's approved service scope.",
+      "approval": "draft",
+      "approvalNote": "No guaranteed returns or implied regulatory authorisation. Regulatory position to be confirmed."
+    },
+    {
+      "number": "08",
+      "slug": "financial-restructuring",
+      "categoryId": "consulting",
+      "title": "Financial & Operational Restructuring",
+      "summary": "Advisory support for financial and operational improvement.",
+      "approval": "draft"
+    },
+    {
+      "number": "09",
+      "slug": "erp-consulting",
+      "categoryId": "erp",
+      "title": "Consulting on ERP Systems",
+      "summary": "Professional guidance for enterprise resource planning systems and business process requirements.",
+      "approval": "draft"
+    },
+    {
+      "number": "10",
+      "slug": "project-management",
+      "categoryId": "erp",
+      "title": "Project Management & Project Reports",
+      "summary": "Support for project planning, management and project documentation.",
+      "approval": "draft"
+    },
+    {
+      "number": "11",
+      "slug": "employee-training",
+      "categoryId": "training",
+      "title": "Employee Training",
+      "summary": "Professional training services to support employee development and operational capabilities.",
+      "approval": "draft"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Creating Business Logo & Trademarks",
+      "reason": "Crossed out on the client's business card."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "approval": "draft — wording from the client brief unless marked 'developer draft'",
+  "hero": {
+    "eyebrow": "Tax · Accounting · Business Advisory",
+    "headingLine1": "Expert Guidance.",
+    "headingLine2Lead": "Stronger",
+    "headingLine2Highlight": "Businesses.",
+    "text": "Professional tax, accounting and management consultancy solutions designed to support individuals and businesses across Sri Lanka.",
+    "primaryCta": { "label": "Book a Consultation", "href": "consultation.html" },
+    "secondaryCta": { "label": "Explore Our Services", "href": "services.html" }
+  },
+  "expertise": [
+    { "title": "Tax & Compliance", "photoId": "expertise-tax-compliance", "icon": "bi-receipt", "text": "Professional guidance for tax-related responsibilities and business compliance needs.", "href": "services.html#tax", "backLabel": "Tax Advisory" },
+    { "title": "Accounting & Finance", "photoId": "expertise-accounting-finance", "icon": "bi-calculator", "text": "Accounting, bookkeeping and financial reporting support for informed business decisions.", "href": "services.html#accounting", "backLabel": "Accounting & Auditing" },
+    { "title": "Business & Corporate Advisory", "photoId": "expertise-business-corporate", "icon": "bi-briefcase", "text": "Professional management, corporate administration and operational consulting services.", "href": "services.html#consulting", "backLabel": "Corporate & Consulting" }
+  ],
+  "about": {
+    "eyebrow": "About SDMC",
+    "headingLead": "Your Partner in Financial Clarity and",
+    "headingHighlight": "Business Growth.",
+    "paragraphs": [
+      "S&D Management Consultants is a Sri Lankan professional advisory firm offering services across taxation, accounting, auditing, corporate administration and business management consultancy.",
+      "Our approach focuses on understanding each client's requirements and providing practical professional support."
+    ],
+    "points": [
+      "Taxation and compliance guidance",
+      "Accounting, bookkeeping and auditing",
+      "Company secretarial and payroll support",
+      "Business, ERP and project consultancy"
+    ],
+    "cta": { "label": "Learn More About Us", "href": "about.html" }
+  },
+  "services": {
+    "eyebrow": "Our Expertise",
+    "headingLead": "Comprehensive Solutions for",
+    "headingHighlight": "Your Business",
+    "text": "Explore our professional advisory services designed to support financial clarity, business operations and long-term growth.",
+    "bottomText": "Not sure which service you need?",
+    "bottomLink": { "label": "Talk to us", "href": "consultation.html" }
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose SDMC",
+    "headingLead": "Professional Advice.",
+    "headingHighlight": "Practical Solutions.",
+    "text": "These are the commitments that guide how we work with every client.",
+    "items": [
+      { "title": "Client-focused approach", "text": "We start by understanding your situation before recommending next steps." },
+      { "title": "Comprehensive professional services", "text": "Tax, accounting, corporate, consulting and training support under one roof." },
+      { "title": "Practical business guidance", "text": "Advice that is clear, relevant and usable in your day-to-day operations." },
+      { "title": "Confidential and responsible service", "text": "Your information is handled with care and discretion." }
+    ],
+    "itemsApproval": "proposed service commitments — not verified achievements",
+    "cta": { "label": "About Our Approach", "href": "about.html" }
+  },
+  "principles": {
+    "eyebrow": "Our Service Principles",
+    "headingLead": "How We",
+    "headingHighlight": "Work With You",
+    "text": "Here is what you can expect when you work with us.",
+    "approval": "developer draft",
+    "items": [
+      { "icon": "bi-shield-lock", "title": "Confidentiality", "text": "Client information is treated as confidential and used only to provide the services you request." },
+      { "icon": "bi-chat-square-text", "title": "Clear communication", "text": "We explain requirements, options and next steps in plain language." },
+      { "icon": "bi-check2-circle", "title": "Care and accuracy", "text": "Work is prepared carefully and reviewed before it is shared with you." }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Who We Support",
+    "headingLead": "Industries &",
+    "headingHighlight": "Client Segments",
+    "text": "Our services can support a range of individuals and organisations, including:"
+  },
+  "process": {
+    "eyebrow": "How It Works",
+    "headingLead": "Professional Support in",
+    "headingHighlight": "Three Simple Steps",
+    "text": "Getting started is simple. Tell us what you need and we will arrange a suitable consultation.",
+    "steps": [
+      { "icon": "bi-ui-checks", "title": "Tell Us Your Requirements", "text": "Choose a relevant service and provide your contact information." },
+      { "icon": "bi-chat-dots", "title": "Discuss Your Needs", "text": "Our team reviews your enquiry and arranges a suitable consultation." },
+      { "icon": "bi-clipboard-check", "title": "Receive Professional Guidance", "text": "Discuss appropriate next steps based on your business or personal requirements." }
+    ]
+  },
+  "team": {
+    "eyebrow": "Meet Our Consultants",
+    "headingLead": "Professional Guidance From",
+    "headingHighlight": "Our Team"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "headingLead": "Frequently Asked",
+    "headingHighlight": "Questions"
+  },
+  "form": {
+    "title": "Request a Consultation",
+    "text": "Tell us about your requirements and our team will contact you to discuss the next steps."
+  },
+  "knowledge": {
+    "eyebrow": "Insights & Resources",
+    "headingLead": "Tax and Business",
+    "headingHighlight": "Knowledge Centre",
+    "cta": { "label": "Visit the Knowledge Centre", "href": "knowledge-centre.html" }
+  }
+}

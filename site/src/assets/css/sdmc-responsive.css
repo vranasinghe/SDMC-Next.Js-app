@@ -1,0 +1,101 @@
+/*!
+ * SDMC responsive additions — loaded last, after consen-responsive.css
+ * (the refactored template responsive.css). Breakpoints follow Bootstrap 5:
+ * 576 / 768 / 992 / 1200 / 1400.
+ */
+
+/* Very small phones (320–374px): tighten gutters and type so nothing clips. */
+@media (max-width: 374.98px) {
+  .container { padding-left: 16px; padding-right: 16px; }
+  .sdmc-mobile-bar .sdmc-logo img { width: auto; height: 48px; }
+  .sdmc-btn { padding: 12px 22px; }
+}
+
+/* Footer columns: comfortable spacing when stacked. */
+@media (max-width: 991.98px) {
+  .footer-middle .footer-bg { padding: 64px 0 48px; }
+  .footer-middle .widget { margin-bottom: 16px; }
+}
+
+/* Top bar: wrap neatly on tablets (top bar is hidden below 992px by sdmc-theme.css). */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .sdmc-topbar { gap: 6px 18px; }
+  .sdmc-topbar li { font-size: 0.875rem; }
+}
+
+/* ---------------------------------------------------------------- Touch targets (Phase 7)
+   WCAG 2.5.8 requires >= 24x24 CSS px; lists of links get comfortably more on touch screens. */
+.footer-middle ul.footer-menu li { margin-bottom: 2px; }
+.footer-middle ul.footer-menu li a { display: inline-block; padding: 7px 0; line-height: 1.4; }
+.sdmc-footer-brand a { display: inline-block; }
+.sdmc-footer-contact a,
+.sdmc-topbar a,
+.sdmc-contact-box a,
+.sdmc-sidebar-contact a,
+.sdmc-legal__contact a,
+.sdmc-crumbs li a,
+.sdmc-service-eyebrow a { display: inline-block; padding-top: 4px; padding-bottom: 4px; }
+.sdmc-check input { width: 24px; height: 24px; margin-top: 1px; }
+@media (pointer: coarse) {
+  .footer-middle ul.footer-menu li a { padding: 10px 0; }
+  .sdmc-footer-contact a, .sdmc-sidebar-contact a, .sdmc-contact-box a { padding-top: 10px; padding-bottom: 10px; }
+  .footer-middle ul.footer-menu li a { padding: 10px 0; min-height: 44px; display: inline-flex; align-items: center; }
+  .sdmc-link-arrow, .sdmc-service-eyebrow a, .sdmc-crumbs li a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+
+/* ---------------------------------------------------------------- Desktop header fit (Phase 7)
+   The template's 3/9 column split left the logo column oversized, so at >= 1200px the 6 nav links
+   + CTA wrapped ("Contact Us" fell outside the white header box). Size columns to content instead. */
+@media (min-width: 992px) {
+  #sticky-header .row.header-bg {
+    flex-wrap: nowrap;
+    align-items: center;
+    column-gap: 32px;
+    height: auto;
+    min-height: 96px;
+    padding: 12px 22px;
+  }
+  #sticky-header .row.header-bg > .col-lg-3 {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: none;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  #sticky-header .row.header-bg > .col-lg-9 {
+    flex: 1 1 auto;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    gap: 28px;
+  }
+  #sticky-header .row.header-bg > .col-lg-9 > nav.consen_menu { flex: 1 1 auto; min-width: 0; }
+  .style-two .consen_menu > ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .style-two .consen_menu > ul > li > a { margin: 0; }
+  .consen_menu .nav_scroll { white-space: nowrap; }
+}
+
+/* Hero ring (fixed px offsets in the template) sat on the headline between 768 and 1599px. */
+@media (max-width: 1599.98px) { .sdmc-hero .slider-shape-thumb5 { display: none; } }
+
+/* 404: the texture's decorative marks landed on the text on narrow screens. */
+@media (max-width: 991.98px) { .sdmc-404 { background-image: none; } }
+
+/* The template hides the header CTA between 992 and 1199px; SDMC keeps "Book a Consultation"
+   visible at every width (the mobile menu carries it below 992px). Compact sizing so it fits. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .sdmc-header-cta.header-button a { display: inline-block; padding: 9px 14px; font-size: 14px; }
+  .style-two .consen_menu > ul > li > a { margin: 0; padding: 6px 0; font-size: 14px; }
+  #sticky-header .row.header-bg { column-gap: 20px; padding-left: 16px; padding-right: 16px; }
+  #sticky-header .row.header-bg > .col-lg-9 { gap: 16px; }
+  .style-two.consen_nav_manu { padding: 0 15px; }
+}

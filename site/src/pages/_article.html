@@ -1,0 +1,71 @@
+<!--@page {
+  "nav": "knowledge",
+  "bodyClass": "sdmc-article-page"
+} -->
+	<!-- Article detail (template: blog-details). Rendered for each approved article in articles.json. -->
+	<section class="sdmc-article" aria-label="{{ article.title }}">
+		<div class="container">
+			<div class="row g-5">
+				<div class="col-lg-8">
+					<article>
+						{{#if article.isFixture}}
+						<div class="sdmc-notice sdmc-notice--warning mb-4"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i><p><strong>Test fixture.</strong> This page exists only to test the article template in staging builds. It is never published.</p></div>
+						{{/if}}
+						<dl class="sdmc-article-meta">
+							<div><dt>Category</dt><dd>{{ article.category }}</dd></div>
+							<div><dt>Published</dt><dd><time datetime="{{ article.date }}">{{ article.dateDisplay }}</time></dd></div>
+							<div><dt>Last reviewed</dt><dd><time datetime="{{ article.reviewedDate }}">{{ article.reviewedDisplay }}</time></dd></div>
+							{{#if article.taxYear}}<div><dt>Applicable tax year</dt><dd>{{ article.taxYear }}</dd></div>{{/if}}
+							{{#if article.reviewer}}<div><dt>Reviewed by</dt><dd>{{ article.reviewer }}</dd></div>{{/if}}
+						</dl>
+						<p class="sdmc-article-lead">{{ article.excerpt }}</p>
+						<div class="sdmc-prose">
+							{{#each article.body}}
+							{{#if heading}}<h2>{{ heading }}</h2>{{/if}}
+							{{#if text}}<p>{{ text }}</p>{{/if}}
+							{{/each}}
+						</div>
+						{{#if article.hasReferences}}
+						<section class="sdmc-references" aria-labelledby="refs-title">
+							<h2 id="refs-title">Official references</h2>
+							<ul>
+								{{#each article.references}}
+								<li><a href="{{ url }}" rel="noopener" target="_blank">{{ label }} <span class="sdmc-visually-hidden">(opens in a new tab)</span><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+								{{/each}}
+							</ul>
+						</section>
+						{{/if}}
+						<div class="sdmc-notice mt-4">
+							<i class="bi bi-info-circle" aria-hidden="true"></i>
+							<p>This article provides general information only and is not professional advice for your specific situation. Rules can change; check the last-reviewed date and <a href="{{ root }}{{ navigation.cta.href }}">contact us</a> for advice on your circumstances.</p>
+						</div>
+					</article>
+				</div>
+				<aside class="col-lg-4" aria-label="Related articles and contact">
+					{{#if article.related}}
+					<nav class="widget-categories-box" aria-labelledby="rel-art-title">
+						<div class="categories-title"><h2 id="rel-art-title">Related articles</h2></div>
+						<ul class="sdmc-related-articles">
+							{{#each article.related}}
+							<li><a href="{{ root }}{{ href }}">{{ title }}</a><span>{{ category }} · <time datetime="{{ date }}">{{ dateDisplay }}</time></span></li>
+							{{/each}}
+						</ul>
+					</nav>
+					{{/if}}
+					<div class="widget-categories-thumb sdmc-on-dark">
+						<div class="widget-categories-content text-center">
+							<div class="widget-title2"><h2>Have a question?</h2></div>
+							<p class="sdmc-sidebar-text">Talk to us about your situation.</p>
+							<ul class="sdmc-sidebar-contact">
+								<li><a href="{{ contact.telephone.href }}"><i class="bi bi-telephone" aria-hidden="true"></i> {{ contact.telephone.display }}</a></li>
+								<li><a href="{{ contact.email.href }}"><i class="bi bi-envelope" aria-hidden="true"></i> {{ contact.email.display }}</a></li>
+							</ul>
+							<a class="sdmc-btn" href="{{ root }}{{ navigation.cta.href }}"><i class="bi bi-calendar-check" aria-hidden="true"></i> {{ navigation.cta.label }}</a>
+						</div>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</section>
+
+	{{> cta }}

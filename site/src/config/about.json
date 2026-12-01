@@ -1,0 +1,42 @@
+{
+  "approval": "draft — mission, vision and approach are PROPOSED wording for client approval",
+  "intro": {
+    "eyebrow": "Who We Are",
+    "headingLead": "A Sri Lankan Advisory Firm for",
+    "headingHighlight": "Individuals and Businesses",
+    "paragraphs": [
+      "S&D Management Consultants is a Sri Lankan professional advisory firm offering services across taxation, accounting, auditing, corporate administration and business management consultancy.",
+      "Based at Fife Road, Colombo 05, we support individuals, professionals and organisations with practical professional guidance. Our approach focuses on understanding each client's requirements before recommending next steps."
+    ]
+  },
+  "approach": {
+    "eyebrow": "Our Approach",
+    "headingLead": "How We",
+    "headingHighlight": "Work",
+    "steps": [
+      { "icon": "bi-ear", "title": "Listen first", "text": "We start by understanding your situation, goals and constraints." },
+      { "icon": "bi-lightbulb", "title": "Explain clearly", "text": "We explain the relevant matters and options in plain language." },
+      { "icon": "bi-check2-square", "title": "Agree next steps", "text": "We agree a practical scope of work before anything begins." },
+      { "icon": "bi-shield-check", "title": "Handle with care", "text": "Client information is treated as confidential throughout." }
+    ]
+  },
+  "mission": {
+    "label": "Proposed mission",
+    "text": "To provide individuals and businesses in Sri Lanka with clear, practical and responsible professional guidance on tax, accounting and business matters."
+  },
+  "vision": {
+    "label": "Proposed vision",
+    "text": "To be a trusted advisory partner that helps our clients make informed decisions and build stronger businesses."
+  },
+  "expertise": {
+    "eyebrow": "Service Expertise",
+    "headingLead": "Six Areas of",
+    "headingHighlight": "Professional Support"
+  },
+  "team": {
+    "eyebrow": "Our Consultants",
+    "headingLead": "Meet the",
+    "headingHighlight": "Team",
+    "text": "Our services are led by the consultant below."
+  }
+}

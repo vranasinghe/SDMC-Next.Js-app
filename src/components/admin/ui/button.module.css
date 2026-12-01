@@ -1,0 +1,65 @@
+/* One button vocabulary for the whole admin panel. */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--a-space-2);
+  height: 38px;
+  padding: 0 var(--a-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--a-radius);
+  font-size: var(--a-text-sm);
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--a-fast) var(--a-ease-out), border-color var(--a-fast) var(--a-ease-out), color var(--a-fast) var(--a-ease-out);
+}
+
+.button svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+.button:disabled,
+.button[aria-disabled='true'] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.primary {
+  background: var(--a-primary);
+  color: #ffffff;
+}
+
+.primary:hover {
+  background: var(--a-primary-hover);
+}
+
+.primary:active {
+  background: var(--a-primary-active);
+}
+
+.secondary {
+  background: var(--a-elevated);
+  border-color: var(--a-border-strong);
+  color: var(--a-text);
+}
+
+.secondary:hover {
+  background: var(--a-hover);
+  border-color: #575757;
+}
+
+.ghost {
+  background: transparent;
+  color: var(--a-muted);
+}
+
+.ghost:hover {
+  background: var(--a-elevated);
+  color: var(--a-text);
+}

@@ -1,0 +1,31 @@
+/* Client letterhead: exact CMYK gradient stops converted to web RGB.
+   Cyan is decorative on white; deep blue/dark red keep small text readable. */
+:root {
+  --sdmc-shadow-md: 0 10px 30px rgb(46 48 146 / 8%);
+  --sdmc-letterhead-blue-gradient: linear-gradient(90deg, var(--sdmc-navy), var(--sdmc-cyan), var(--sdmc-navy));
+  --sdmc-letterhead-red-gradient: linear-gradient(90deg, var(--sdmc-red), var(--sdmc-red-dark));
+}
+.sdmc-topbar { border-bottom: 3px solid var(--sdmc-cyan); }
+.single-feature-box { border-top-color: var(--sdmc-cyan); }
+.sdmc-hero .slider-content h1 .sdmc-hero__highlight,
+.sdmc-on-dark .consen-section-title h2 span { color: var(--sdmc-cyan); }
+.sdmc-btn:not(.sdmc-btn--outline), .sdmc-header-cta a { border-color: var(--sdmc-red); }
+.sdmc-btn:not(.sdmc-btn--outline):hover, .sdmc-header-cta a:hover { background: var(--sdmc-navy); border-color: var(--sdmc-navy); }
+.sdmc-acc-btn[aria-expanded="true"],
+.sdmc-service-faq .sdmc-acc-btn[aria-expanded="true"] { background: var(--sdmc-navy); border-color: var(--sdmc-navy); }
+.sdmc-legal__tag { color: var(--sdmc-red-dark); }
+.sdmc-required, .sdmc-field__error, .sdmc-form__summary a { color: var(--sdmc-red-dark); }
+/* Remove legacy blue/gold raster textures while retaining all real photographs. */
+.about-area.style-three, .why-choose-us-area, .case-study-area.style-three,
+.team_area, .blog-area.style-two { background-image: none; }
+.style-three.service-area, .style-two.process-area, .style-two .row.process-bg,
+.faq-area, .footer-middle, .footer-bottom-area, .sdmc-breadcrumb-area,
+.sdmc-404, .widget-categories-thumb {
+  background-image: linear-gradient(125deg, var(--sdmc-navy), var(--sdmc-black));
+}
+.sdmc-breadcrumb-area:has(.sdmc-banner-photo img) { background-image: none; }
+.feature-shape, .service-shape, .service-shape1, .portfolio-shape,
+.process-shape, .form-shape { display: none; }
+.sdmc-form-card.contract-form-bg::after { background-image: none; background: var(--sdmc-letterhead-blue-gradient); }
+.sdmc-britcam-text { color: var(--sdmc-navy); }
+.sdmc-breadcrumb-area .britcam-shape { background: var(--sdmc-white); border-bottom: 4px solid var(--sdmc-cyan); }

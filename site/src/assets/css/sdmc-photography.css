@@ -1,0 +1,64 @@
+/* Activity photography expands the existing Landing 2 composition. */
+.sdmc-expertise-card { display: block; text-decoration: none; }
+.sdmc-expertise-card::before { display: none; }
+.sdmc-expertise-card .feature-box-inner { position: relative; z-index: 2; }
+.sdmc-expertise-card .feature-text p { color: var(--sdmc-text-muted); }
+.sdmc-expertise-photo { position: absolute; inset: 0; opacity: 0; transition: opacity 280ms ease-out; }
+.sdmc-expertise-photo .sdmc-photo, .sdmc-expertise-photo img { width: 100%; height: 100%; border-radius: 0; }
+.sdmc-expertise-photo .sdmc-photo img { height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 30%; }
+.sdmc-expertise-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(11 31 71 / 8%) 0%, rgb(11 31 71 / 35%) 28%, rgb(11 31 71 / 94%) 48%, var(--sdmc-navy-deep) 100%); }
+.sdmc-expertise-card:is(:hover, :focus-visible, :focus-within) .sdmc-expertise-photo { opacity: 1; }
+.sdmc-expertise-card:is(:hover, :focus-visible, :focus-within) .feature-box-inner { opacity: 1; }
+.sdmc-expertise-card:is(:hover, :focus-visible, :focus-within) .feature-title h3,
+.sdmc-expertise-card:is(:hover, :focus-visible, :focus-within) .feature-text p { color: var(--sdmc-white); }
+.sdmc-expertise-card:is(:hover, :focus-visible, :focus-within) .feature-icon1 { opacity: 1; }
+.sdmc-expertise-card:is(:hover, :focus-visible, :focus-within) .feature-icon1::after { opacity: 1; background: var(--sdmc-white); }
+.sdmc-expertise-card:is(:hover, :focus-visible, :focus-within) .feature-bar { background: var(--sdmc-gold); }
+.sdmc-expertise-card:focus-visible { outline: 3px solid var(--sdmc-blue); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .sdmc-expertise-photo { transition: none; transform: none; }
+}
+.sdmc-photo { display: block; overflow: hidden; border-radius: var(--sdmc-radius); }
+.sdmc-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.slider2.sdmc-hero { position: relative; isolation: isolate; background-image: none; }
+.sdmc-hero-photo { position: absolute; inset: 0; z-index: -2; }
+.sdmc-hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 75% 50%; }
+.sdmc-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--sdmc-navy-deep) 0%, rgb(11 31 71 / 96%) 38%, rgb(11 31 71 / 30%) 65%, rgb(11 31 71 / 5%) 100%); }
+.sdmc-hero .slider-shape { display: none; }
+.sdmc-service-card .sdmc-photo { margin-bottom: 24px; }
+.sdmc-service-card .sdmc-photo img { aspect-ratio: 4 / 3; }
+.sdmc-service-category__head > .sdmc-photo { flex: 0 0 240px; width: 240px; }
+.sdmc-section-photo { max-width: 850px; margin: 0 auto 40px; }
+.sdmc-section-photo .sdmc-photo img { aspect-ratio: 4 / 3; }
+.sdmc-process .process-area.style-two { padding-bottom: 64px; }
+.sdmc-process .process-extra-area.style-two { margin-top: 0; padding-top: 40px; }
+.sdmc-faq-photo { margin-top: 32px; }
+.sdmc-faq-photo .sdmc-photo img { aspect-ratio: 16 / 9; }
+.sdmc-breadcrumb-area { position: relative; isolation: isolate; }
+.sdmc-breadcrumb-area .sdmc-banner-photo { position: absolute; inset: 0; z-index: -2; }
+.sdmc-banner-photo .sdmc-photo, .sdmc-banner-photo img { height: 100%; width: 100%; border-radius: 0; }
+.sdmc-banner-photo img { object-fit: cover; object-position: 75% 50%; }
+.sdmc-breadcrumb-area:has(.sdmc-banner-photo img) { background-image: none; }
+.sdmc-breadcrumb-area:has(.sdmc-banner-photo img)::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(11 31 71 / 88%); }
+.sdmc-cta .subscribe { position: relative; isolation: isolate; background-image: none; overflow: hidden; }
+.sdmc-cta-photo { position: absolute; inset: 0; z-index: -2; }
+.sdmc-cta-photo .sdmc-photo, .sdmc-cta-photo img { width: 100%; height: 100%; }
+.sdmc-cta .subscribe:has(.sdmc-cta-photo img)::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(11 31 71 / 90%); }
+.sdmc-photo-disclosure { font-size: 0.8125rem; line-height: 1.6; }
+.dreamit-about-thumb .sdmc-photo img, .why-choose-us-thumb .sdmc-photo img { aspect-ratio: 4 / 3; }
+.why-choose-us-thumb:has(.sdmc-photo) { left: 0; max-width: 100%; }
+.dreamit-about-thumb:has(.sdmc-photo) > [class*="about-shape"], .why-choose-us-thumb:has(.sdmc-photo) > .why-choose-us-image { display: none; }
+@media (max-width: 991.98px) {
+  .slider2.sdmc-hero { display: flex !important; flex-direction: column; padding-bottom: 0; }
+  .sdmc-hero > .container { order: 0; padding-bottom: 40px; }
+  .sdmc-hero-photo { position: relative; inset: auto; order: 1; z-index: 0; display: block; width: 100%; }
+  .sdmc-hero-photo img { display: block; width: 100%; height: auto; max-height: 440px; aspect-ratio: 4 / 3; object-position: 50% 50%; }
+  .sdmc-hero::before { display: none; }
+  .sdmc-home .feature-area { padding-top: 32px; }
+  .sdmc-home .feature-area .row.feature-bg { margin-top: 0; }
+}
+@media (max-width: 575.98px) {
+  .sdmc-service-category__head { flex-wrap: wrap; }
+  .sdmc-service-category__head > .sdmc-photo { flex-basis: 100%; width: 100%; }
+  .sdmc-section-photo .sdmc-photo img { aspect-ratio: 4 / 3; }
+}

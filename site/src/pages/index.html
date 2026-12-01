@@ -1,0 +1,397 @@
+<!--@page {
+  "nav": "home",
+  "bodyClass": "sdmc-home"
+} -->
+	<!-- 01 · Hero (template: slider-area slider2) -->
+	<section class="slider-area slider2 sdmc-hero d-flex align-items-center" aria-labelledby="hero-title">
+		{{#each photoSlots.hero}}
+		<picture class="sdmc-hero-photo">
+			<source media="(max-width: 991.98px)" srcset="{{ root }}{{ mobile.path }}" width="{{ mobile.width }}" height="{{ mobile.height }}">
+			<img src="{{ root }}{{ src }}" srcset="{{#each sources}}{{ root }}{{ path }} {{ width }}w{{#unless @last}}, {{/unless}}{{/each}}" sizes="100vw" alt="{{ alt }}" width="{{ width }}" height="{{ height }}" fetchpriority="high" decoding="async">
+		</picture>
+		{{/each}}
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-lg-7">
+					<div class="slider-content sdmc-on-dark">
+						<p class="sdmc-eyebrow sdmc-hero__eyebrow">{{ home.hero.eyebrow }}</p>
+						<h1 id="hero-title"><span class="d-block">{{ home.hero.headingLine1 }}</span><span class="d-block">{{ home.hero.headingLine2Lead }} <span class="sdmc-hero__highlight">{{ home.hero.headingLine2Highlight }}</span></span></h1>
+						<p>{{ home.hero.text }}</p>
+					</div>
+					<div class="sdmc-hero__actions sdmc-on-dark">
+						<a class="sdmc-btn" href="{{ root }}{{ home.hero.primaryCta.href }}"><i class="bi bi-calendar-check" aria-hidden="true"></i> {{ home.hero.primaryCta.label }}</a>
+						<a class="sdmc-btn sdmc-btn--outline" href="{{ root }}{{ home.hero.secondaryCta.href }}">{{ home.hero.secondaryCta.label }} <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="slider-shape" aria-hidden="true">
+			<div class="slider-shape-thumb2"><img src="{{ root }}assets/images/slider/shape2.png" alt="" width="481" height="460"></div>
+			<div class="slider-shape-thumb4"><img src="{{ root }}assets/images/slider/shape3.png" alt="" width="404" height="287"></div>
+			<div class="slider-shape-thumb5 dance"><img src="{{ root }}assets/images/slider/circle1.png" alt="" width="54" height="53"></div>
+			<div class="slider-shape-thumb6 bounce-animate"><img src="{{ root }}assets/images/slider/circle2.png" alt="" width="9" height="9"></div>
+			<div class="slider-shape-thumb7 bounce-animate2"><img src="{{ root }}assets/images/slider/circle3.png" alt="" width="30" height="30"></div>
+			<div class="slider-shape-thumb8 bounce-animate3"><img src="{{ root }}assets/images/slider/white-dot.png" alt="" width="117" height="117"></div>
+			<div class="slider-shape-thumb9"><img src="{{ root }}assets/images/slider/line.png" alt="" width="675" height="300"></div>
+		</div>
+	</section>
+
+	<!-- 02 · Three core expertise cards (template: feature-area) -->
+	<section class="feature-area" aria-label="Core expertise">
+		<div class="container">
+			<h2 class="sdmc-visually-hidden">Core expertise</h2>
+			<div class="row feature-bg">
+				{{#each expertiseCards}}
+				<div class="col-lg-4 col-md-6">
+					<a class="single-feature-box sdmc-expertise-card{{#unless @first}} uppp-1{{/unless}} wow fadeInUp" data-wow-delay="0.{{ @number }}s" href="{{ root }}{{ href }}" aria-label="Explore {{ title }} services">
+						<div class="sdmc-expertise-photo" aria-hidden="true">{{#each photo}}{{> photograph }}{{/each}}</div>
+						<div class="feature-box-inner">
+							<div class="feature-icon1 sdmc-icon-badge"><i class="bi {{ icon }}" aria-hidden="true"></i></div>
+							<div class="feature-title"><h3>{{ title }}</h3></div>
+							<div class="feature-text"><p>{{ text }}</p></div>
+							<div class="feature-bar"></div>
+						</div>
+					</a>
+				</div>
+				{{/each}}
+				<div class="feature-shape bounce-animate2" aria-hidden="true">
+					<img src="{{ root }}assets/images/resource/all-shape4.png" alt="" width="133" height="280" loading="lazy">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- 03 · About (template: about-area style-three) -->
+	<section class="about-area style-three" id="about" aria-labelledby="about-title">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-lg-6 col-md-12">
+					<div class="dreamit-about-thumb mr-lg-4 wow fadeInLeft" data-wow-delay="0.3s">
+						{{#if photoSlots.about}}{{#each photoSlots.about}}{{> photograph }}{{/each}}{{else}}<img src="{{ root }}assets/images/about/about-2.png" alt="" width="585" height="531" loading="lazy">{{/if}}
+						<div class="about-shape-thumb1 bounce-animate2" aria-hidden="true">
+							<img src="{{ root }}assets/images/about/about-badge.svg" alt="" width="499" height="254" loading="lazy">
+						</div>
+						<div class="about-shape-thumb3 bounce-animate4" aria-hidden="true">
+							<img src="{{ root }}assets/images/about/about-shape4.png" alt="" width="101" height="100" loading="lazy">
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-6 col-md-12 wow fadeInRight" data-wow-delay="0.3s">
+					<div class="consen-section-title">
+						<p class="sdmc-kicker">{{ home.about.eyebrow }}</p>
+						<h2 id="about-title">{{ home.about.headingLead }} <span>{{ home.about.headingHighlight }}</span></h2>
+						{{#each home.about.paragraphs}}
+						<p class="about-text1">{{ this }}</p>
+						{{/each}}
+					</div>
+					<div class="dreamit-icon-box">
+						<div class="dreamit-icon-list">
+							<ul>
+								{{#each home.about.points}}
+								<li><i class="bi bi-arrow-right-circle" aria-hidden="true"></i> <span>{{ this }}</span></li>
+								{{/each}}
+							</ul>
+						</div>
+					</div>
+					<div class="sdmc-section-actions">
+						<a class="sdmc-btn" href="{{ root }}{{ home.about.cta.href }}">{{ home.about.cta.label }} <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- 04 · Our services: six categories (template: service-area style-three) -->
+	<section class="service-area style-three sdmc-on-dark" id="services" aria-labelledby="services-title">
+		<div class="container">
+			<div class="row align-items-end pb-4">
+				<div class="col-lg-7">
+					<div class="consen-section-title white wow fadeInDown" data-wow-delay="0.3s">
+						<p class="sdmc-kicker">{{ home.services.eyebrow }}</p>
+						<h2 id="services-title">{{ home.services.headingLead }} <span>{{ home.services.headingHighlight }}</span></h2>
+					</div>
+				</div>
+				<div class="col-lg-5">
+					<p class="sdmc-section-lead">{{ home.services.text }}</p>
+				</div>
+			</div>
+			<div class="row g-4">
+				{{#each serviceCategories}}
+				<div class="col-lg-4 col-md-6">
+					<article class="dreamit-service-box sdmc-service-card wow fadeInUp" data-wow-delay="0.{{ @number }}s">
+						<div class="service-box-inner">
+							{{#each photo}}{{> photograph }}{{/each}}
+							<div class="em-service-icon1 sdmc-icon-badge"><i class="bi {{ icon }}" aria-hidden="true"></i></div>
+							<div class="em-service-title"><h3>{{ title }}</h3></div>
+							<div class="service-bar"></div>
+							<div class="em-service-text"><p>{{ summary }}</p></div>
+							<div class="service-button">
+								<a href="{{ root }}{{ href }}">Explore Services <span class="sdmc-visually-hidden">— {{ title }}</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+							</div>
+						</div>
+					</article>
+				</div>
+				{{/each}}
+				<div class="col-lg-12">
+					<div class="service-bottom-text">
+						<p>{{ home.services.bottomText }} <a href="{{ root }}{{ home.services.bottomLink.href }}">{{ home.services.bottomLink.label }}</a></p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="service-shape" aria-hidden="true"><img src="{{ root }}assets/images/resource/all-shape3.png" alt="" width="311" height="281" loading="lazy"></div>
+		<div class="service-shape1 bounce-animate2" aria-hidden="true"><img src="{{ root }}assets/images/resource/all-shape6.png" alt="" width="133" height="283" loading="lazy"></div>
+	</section>
+
+	<!-- 05 · Why choose SDMC (template: why-choose-us-area) -->
+	<section class="why-choose-us-area" aria-labelledby="why-title">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.3s">
+					<div class="consen-section-title">
+						<p class="sdmc-kicker">{{ home.whyChoose.eyebrow }}</p>
+						<h2 id="why-title">{{ home.whyChoose.headingLead }} <span>{{ home.whyChoose.headingHighlight }}</span></h2>
+						<p class="choose-text1">{{ home.whyChoose.text }}</p>
+					</div>
+					<ul class="sdmc-commitments">
+						{{#each home.whyChoose.items}}
+						<li>
+							<i class="bi bi-check2-circle" aria-hidden="true"></i>
+							<div><h3>{{ title }}</h3><p>{{ text }}</p></div>
+						</li>
+						{{/each}}
+					</ul>
+					<div class="sdmc-section-actions">
+						<a class="sdmc-btn" href="{{ root }}{{ home.whyChoose.cta.href }}">{{ home.whyChoose.cta.label }} <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+					</div>
+				</div>
+				<div class="col-lg-6 col-md-12 wow fadeInRight" data-wow-delay="0.3s">
+					<div class="why-choose-us-thumb">
+						{{#if photoSlots.why}}{{#each photoSlots.why}}{{> photograph }}{{/each}}{{else}}<img src="{{ root }}assets/images/resource/why-choose.png" alt="" width="570" height="605" loading="lazy">{{/if}}
+						<div class="why-choose-us-image" aria-hidden="true">
+							<div class="why-choose-us-shape-thumb bounce-animate"><img src="{{ root }}assets/images/resource/all-shape2.png" alt="" width="111" height="111" loading="lazy"></div>
+							<div class="why-choose-us-shape-thumb3 bounce-animate2"><img src="{{ root }}assets/images/resource/case-shape2.png" alt="" width="476" height="213" loading="lazy"></div>
+							<div class="why-choose-us-shape-thumb4"><img src="{{ root }}assets/images/about/about-shape4.png" alt="" width="101" height="100" loading="lazy"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- 06 · Service principles — replaces fabricated testimonials (template: testimonial-area) -->
+	<section class="testimonial-area sdmc-on-dark" aria-labelledby="principles-title">
+		<div class="container">
+			<div class="row align-items-end pb-5">
+				<div class="col-lg-7">
+					<div class="consen-section-title white">
+						<p class="sdmc-kicker">{{ home.principles.eyebrow }}</p>
+						<h2 id="principles-title">{{ home.principles.headingLead }} <span>{{ home.principles.headingHighlight }}</span></h2>
+					</div>
+				</div>
+				<div class="col-lg-5"><p class="sdmc-section-lead">{{ home.principles.text }}</p></div>
+			</div>
+			<div class="row g-4">
+				{{#each home.principles.items}}
+				<div class="col-lg-4 col-md-6">
+					<div class="testimonial-single-box sdmc-principle wow fadeInUp" data-wow-delay="0.{{ @number }}s">
+						<div class="testimonial-content1">
+							<span class="sdmc-principle__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+							<h3>{{ title }}</h3>
+							<p>{{ text }}</p>
+						</div>
+					</div>
+				</div>
+				{{/each}}
+			</div>
+		</div>
+	</section>
+
+	<!-- 07 · Industries we serve (template: case-study-area style-three) -->
+	<section class="case-study-area style-three" aria-labelledby="industries-title">
+		<div class="container">
+			<div class="row case-study-bg">
+				<div class="col-lg-12">
+					<div class="consen-section-title upper text-center pb-4">
+						<p class="sdmc-kicker">{{ home.industries.eyebrow }}</p>
+						<h2 id="industries-title">{{ home.industries.headingLead }} <span>{{ home.industries.headingHighlight }}</span></h2>
+						<p>{{ home.industries.text }}</p>
+					</div>
+				</div>
+				<div class="portfolio-shape" aria-hidden="true">
+					<div class="port-shape-thumb rotateme"><img src="{{ root }}assets/images/resource/dot-grid.png" alt="" width="174" height="174" loading="lazy"></div>
+					<div class="port-shape-thumb2 bounce-animate2"><img src="{{ root }}assets/images/resource/all-shape6.png" alt="" width="133" height="283" loading="lazy"></div>
+				</div>
+			</div>
+			<div class="sdmc-section-photo">{{#each photoSlots.industries}}{{> photograph }}{{/each}}</div>
+			<div class="row g-4">
+				{{#each industryList}}
+				<div class="col-lg-4 col-md-6">
+					<article class="sdmc-industry-card wow fadeInUp" data-wow-delay="0.{{ @number }}s">
+						<div class="sdmc-industry-card__media">
+							<img src="{{ root }}{{ image }}" alt="" width="371" height="330" loading="lazy">
+							<span class="sdmc-industry-card__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+						</div>
+						<div class="sdmc-industry-card__body">
+							<h3>{{ title }}</h3>
+							<p>{{ summary }}</p>
+						</div>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+			<div class="text-center pt-5">
+				<a class="sdmc-link-arrow" href="{{ root }}industries.html">See how we support each segment <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+			</div>
+		</div>
+	</section>
+
+	<!-- 08 · Consultation process (template: process-area style-two + process-extra-area) -->
+	<section class="sdmc-process" aria-labelledby="process-title">
+		<div class="process-area style-two sdmc-on-dark">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-lg-7 col-md-6">
+						<div class="consen-section-title white pb-4 pb-lg-5">
+							<p class="sdmc-kicker">{{ home.process.eyebrow }}</p>
+							<h2 id="process-title">{{ home.process.headingLead }} <span>{{ home.process.headingHighlight }}</span></h2>
+						</div>
+					</div>
+					<div class="col-lg-5 col-md-6">
+						<div class="process-text"><p>{{ home.process.text }}</p></div>
+					</div>
+				</div>
+				<div class="process-shape" aria-hidden="true">
+					<div class="service-shape"><img src="{{ root }}assets/images/resource/all-shape3.png" alt="" width="311" height="281" loading="lazy"></div>
+					<div class="process-shape-thumb bounce-animate2"><img src="{{ root }}assets/images/resource/all-shape6.png" alt="" width="133" height="283" loading="lazy"></div>
+				</div>
+			</div>
+		</div>
+		<div class="process-extra-area style-two">
+			<div class="container">
+				<div class="sdmc-section-photo">{{#each photoSlots.process}}{{> photograph }}{{/each}}</div>
+				<ol class="row justify-content-center process-bg sdmc-steps">
+					{{#each home.process.steps}}
+					<li class="col-lg-4 col-sm-6">
+						<div class="process-single-box2{{#if @last}} upper{{/if}}">
+							<div class="process-icon-thumb"><span class="sdmc-step-icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span></div>
+							<div class="process-title">
+								<span class="sdmc-step-number">Step {{ @number }}</span>
+								<h3>{{ title }}</h3>
+								<p>{{ text }}</p>
+							</div>
+						</div>
+					</li>
+					{{/each}}
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<!-- 09 · Consultants (template: team_area) -->
+	<section class="team_area" id="team" aria-labelledby="team-title">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12">
+					<div class="consen-section-title upper text-center pb-5">
+						<p class="sdmc-kicker">{{ home.team.eyebrow }}</p>
+						<h2 id="team-title">{{ home.team.headingLead }} <span>{{ home.team.headingHighlight }}</span></h2>
+					</div>
+				</div>
+			</div>
+			<div class="row justify-content-center">
+				{{#each consultantList}}
+				<div class="col-lg-4 col-sm-8">
+					<article class="single_team sdmc-consultant">
+						<div class="single_team_thumb1">
+							{{#if photo}}<img src="{{ root }}{{ photo }}" alt="{{ photoAlt }}" width="370" height="400" loading="lazy">{{else}}<img src="{{ root }}{{ placeholder }}" alt="" width="370" height="400" loading="lazy">{{/if}}
+						</div>
+						<div class="single_team_content">
+							<div class="team-title">
+								<h3>{{ name }}</h3>
+								<span>{{ designation }}</span>
+							</div>
+						</div>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+		</div>
+	</section>
+
+	<!-- 10 + 11 · FAQ and consultation request (template: faq-area, side by side) -->
+	<section class="faq-area sdmc-on-dark" id="consultation" aria-label="Frequently asked questions and consultation request">
+		<div class="container">
+			<div class="row g-5">
+				<div class="col-lg-6">
+					<div class="tab_container">
+						<div class="consen-section-title white pb-4">
+							<p class="sdmc-kicker">{{ home.faq.eyebrow }}</p>
+							<h2 id="faq-title">{{ home.faq.headingLead }} <span>{{ home.faq.headingHighlight }}</span></h2>
+						</div>
+						{{> faq-list }}
+						<div class="sdmc-faq-photo">{{#each photoSlots.faq}}{{> photograph }}{{/each}}</div>
+					</div>
+				</div>
+				<div class="col-lg-6">
+					<div class="contract-form-bg sdmc-form-card">
+						<div class="contact-form-title">
+							<h2 id="form-title">{{ home.form.title }}</h2>
+							<p>{{ home.form.text }}</p>
+						</div>
+						{{> consultation-form }}
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="form-shape" aria-hidden="true">
+			<div class="testi-shape-thumb"><img src="{{ root }}assets/images/resource/all-shape5.png" alt="" width="309" height="281" loading="lazy"></div>
+		</div>
+	</section>
+
+	<!-- 12 · Knowledge Centre (template: blog-area style-two) -->
+	<section class="blog-area style-two" aria-labelledby="knowledge-title">
+		<div class="container">
+			<div class="row align-items-end pb-5">
+				<div class="col-lg-7 col-md-7">
+					<div class="consen-section-title">
+						<p class="sdmc-kicker">{{ home.knowledge.eyebrow }}</p>
+						<h2 id="knowledge-title">{{ home.knowledge.headingLead }} <span>{{ home.knowledge.headingHighlight }}</span></h2>
+					</div>
+				</div>
+				<div class="col-lg-5 col-md-5 text-md-end">
+					<a class="sdmc-btn sdmc-btn--outline" href="{{ root }}{{ home.knowledge.cta.href }}">{{ home.knowledge.cta.label }} <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+				</div>
+			</div>
+			{{#if articleList}}
+			<div class="row g-4">
+				{{#each articleList}}
+				<div class="col-lg-4 col-md-6">
+					<article class="single-blog-box">
+						<div class="em-blog-content">
+							<p class="meta-blog-text">{{ category }} · <time datetime="{{ date }}">{{ dateDisplay }}</time></p>
+							<h3 class="em-blog-title"><a href="{{ root }}{{ href }}">{{ title }}</a></h3>
+							<p>{{ excerpt }}</p>
+						</div>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+			{{else}}
+			<div class="sdmc-empty-state sdmc-knowledge-empty">
+				<i class="bi bi-journal-text" aria-hidden="true"></i>
+				<h3>{{ articles.emptyState.title }}</h3>
+				<p>{{ articles.emptyState.text }}</p>
+				<p class="sdmc-knowledge-empty__label">Planned topics</p>
+				<ul class="sdmc-chips" aria-label="Planned article categories">
+					{{#each articles.categories}}
+					<li>{{ this }}</li>
+					{{/each}}
+				</ul>
+			</div>
+			{{/if}}
+		</div>
+	</section>
+
+	<!-- 13 · Final CTA -->
+	{{> cta }}

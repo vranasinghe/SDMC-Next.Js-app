@@ -1,0 +1,49 @@
+{
+  "colors": {
+    "navy": "#12316B",
+    "navy-deep": "#0B1F47",
+    "blue": "#1769C2",
+    "blue-hover": "#12316B",
+    "red": "#B82D32",
+    "red-hover": "#97242A",
+    "gold": "#C6A15B",
+    "grey": "#F5F7FA",
+    "white": "#FFFFFF",
+    "text": "#1E293B",
+    "text-muted": "#64748B",
+    "text-muted-on-grey": "#5A6A80",
+    "border": "#E2E8F0"
+  },
+  "roles": {
+    "heading": "var(--sdmc-navy)",
+    "body": "var(--sdmc-text-muted)",
+    "btn": "var(--sdmc-red)",
+    "btn-hover": "var(--sdmc-red-hover)",
+    "active": "var(--sdmc-red)",
+    "accent": "var(--sdmc-blue)",
+    "accent-on-dark": "var(--sdmc-gold)",
+    "decor": "var(--sdmc-gold)",
+    "band": "var(--sdmc-navy)",
+    "surface-dark": "var(--sdmc-navy-deep)",
+    "link": "var(--sdmc-blue)",
+    "link-hover": "var(--sdmc-navy)",
+    "focus": "var(--sdmc-blue)"
+  },
+  "fonts": {
+    "heading": "'Fira Sans', 'Segoe UI', Arial, sans-serif",
+    "body": "'Rubik', 'Segoe UI', Arial, sans-serif",
+    "files": "Self-hosted: src/assets/fonts (tools/selfhost-fonts.py), loaded by assets/css/fonts.css"
+  },
+  "logo": {
+    "src": "assets/images/brand/sdmc-logo.png",
+    "light": "assets/images/brand/sdmc-logo.png",
+    "icon": "assets/images/brand/sdmc-logo.png",
+    "favicon": "assets/images/brand/sdmc-logo.png",
+    "appleTouchIcon": "assets/images/brand/sdmc-logo.png",
+    "width": 188,
+    "height": 150,
+    "alt": "S&D Management Consultants",
+    "isPlaceholder": false,
+    "note": "Client logo. Served from public/brand/sdmc-logo.png so it is not wiped by the stylesheet sync."
+  }
+}

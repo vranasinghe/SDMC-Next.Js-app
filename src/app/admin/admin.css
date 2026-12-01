@@ -1,0 +1,181 @@
+/* SDMC admin panel: tokens and base layer. Loaded only by src/app/admin/layout.tsx, so none of
+   this reaches the public website (whose Bootstrap cascade is, in turn, not loaded here).
+   Components style themselves with CSS Modules on these tokens. No inline styles anywhere: the
+   strict CSP has no 'unsafe-inline' for styles. */
+
+:root {
+  color-scheme: dark;
+
+  /* Surfaces (pinned by the brief) */
+  --a-header: #15346c;
+  --a-header-line: #23477f;
+  --a-bg: #181818;
+  --a-sidebar: #141414;
+  --a-card: #1c1c1c;
+  --a-elevated: #242424;
+  --a-hover: #2b2b2b;
+  --a-border: #303030;
+  --a-border-strong: #424242;
+
+  /* Text */
+  --a-text: #f5f5f5;
+  --a-muted: #aaaaaa;
+  --a-faint: #8c8c8c;
+  --a-on-header: #f5f7fb;
+  --a-on-header-muted: #b9c6dd;
+
+  /* SDMC brand on a dark ground */
+  --a-primary: #1769c2;
+  --a-primary-hover: #2a7fd8;
+  --a-primary-active: #135aa6;
+  --a-link: #8bb8ec;
+  --a-gold: #c6a15b;
+  --a-focus: #e2c58a;
+
+  /* States */
+  --a-success: #6cc59a;
+  --a-success-bg: #17291f;
+  --a-warning: #e3b55a;
+  --a-warning-bg: #2c2414;
+  --a-danger: #f08589;
+  --a-danger-bg: #2e1718;
+  --a-danger-solid: #b82d32;
+  --a-info: #8bb8ec;
+  --a-info-bg: #15243a;
+
+  /* Type: Fira Sans, the site's own UI face, carries everything (Operate surface). */
+  --a-font: 'Fira Sans', 'Segoe UI', system-ui, sans-serif;
+  --a-text-xs: 0.75rem;
+  --a-text-sm: 0.8125rem;
+  --a-text-base: 0.9375rem;
+  --a-text-md: 1.0625rem;
+  --a-text-lg: 1.25rem;
+  --a-text-xl: 1.5rem;
+
+  /* Space and shape */
+  --a-space-1: 0.25rem;
+  --a-space-2: 0.5rem;
+  --a-space-3: 0.75rem;
+  --a-space-4: 1rem;
+  --a-space-5: 1.5rem;
+  --a-space-6: 2rem;
+  --a-space-7: 3rem;
+  --a-radius-sm: 6px;
+  --a-radius: 8px;
+  --a-radius-lg: 12px;
+  --a-shadow-pop: 0 12px 32px rgb(0 0 0 / 0.45), 0 2px 6px rgb(0 0 0 / 0.35);
+
+  /* Shell geometry (pinned by the brief) */
+  --a-header-h: 64px;
+  --a-sidebar-w: 248px;
+  --a-sidebar-w-collapsed: 72px;
+
+  --a-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --a-fast: 160ms;
+  --a-normal: 220ms;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--a-bg);
+  color: var(--a-text);
+  font-family: var(--a-font);
+  font-size: var(--a-text-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scrollbar-color: var(--a-border-strong) var(--a-bg);
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+a {
+  color: var(--a-link);
+  text-underline-offset: 0.2em;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: rgb(198 161 91 / 0.35);
+  color: #ffffff;
+}
+
+input,
+textarea {
+  caret-color: var(--a-gold);
+}
+
+:focus-visible {
+  outline: 2px solid var(--a-focus);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--a-border-strong);
+  border: 2px solid var(--a-bg);
+  border-radius: 999px;
+}
+
+/* Visually hidden, still announced. */
+.a-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+  }
+}

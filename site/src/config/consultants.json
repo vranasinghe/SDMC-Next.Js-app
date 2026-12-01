@@ -1,0 +1,17 @@
+{
+  "consultants": [
+    {
+      "id": "sachith-sandamanna",
+      "name": "Sachith Sandamanna",
+      "designation": "Tax Consultant & Company Secretary",
+      "initials": "SS",
+      "photo": null,
+      "placeholder": "assets/images/consultants/sachith-sandamanna.svg",
+      "photoAlt": "Sachith Sandamanna, Tax Consultant & Company Secretary",
+      "bio": null,
+      "qualifications": [],
+      "memberships": [],
+      "note": "Photo, biography and qualifications pending client approval. Never use a stock photo for this profile."
+    }
+  ]
+}

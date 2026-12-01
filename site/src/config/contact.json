@@ -1,0 +1,26 @@
+{
+  "person": {
+    "name": "Sachith Sandamanna",
+    "designation": "Tax Consultant & Company Secretary"
+  },
+  "address": {
+    "lines": ["109/1, Fife Road", "Colombo 05", "Sri Lanka"],
+    "singleLine": "109/1, Fife Road, Colombo 05, Sri Lanka",
+    "short": "Colombo 05, Sri Lanka",
+    "streetAddress": "109/1, Fife Road",
+    "locality": "Colombo 05",
+    "region": "Western Province",
+    "country": "LK"
+  },
+  "telephone": { "label": "Telephone", "display": "+94 11 259 1359", "href": "tel:+94112591359" },
+  "mobile": { "label": "Mobile", "display": "+94 77 226 2878", "href": "tel:+94772262878" },
+  "email": { "label": "Email", "display": "sandamanna@gmail.com", "href": "mailto:sandamanna@gmail.com" },
+  "futureEmail": {
+    "enabled": false,
+    "display": "info@sdmc.lk",
+    "note": "Do not display until the mailbox is verified."
+  },
+  "mapLink": null,
+  "mapNote": "Exact map location not yet verified — do not embed a map.",
+  "openingHours": null
+}

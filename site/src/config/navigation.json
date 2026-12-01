@@ -1,0 +1,22 @@
+{
+  "main": [
+    { "id": "home", "label": "Home", "href": "index.html" },
+    { "id": "about", "label": "About Us", "href": "about.html" },
+    { "id": "services", "label": "Our Services", "href": "services.html", "dropdown": "serviceCategories" },
+    { "id": "industries", "label": "Industries", "href": "industries.html" },
+    { "id": "knowledge", "label": "Knowledge Centre", "href": "knowledge-centre.html" },
+    { "id": "contact", "label": "Contact Us", "href": "contact.html" }
+  ],
+  "cta": { "id": "consultation", "label": "Book a Consultation", "href": "consultation.html" },
+  "footerQuickLinks": [
+    { "label": "Home", "href": "index.html" },
+    { "label": "About Us", "href": "about.html" },
+    { "label": "Our Services", "href": "services.html" },
+    { "label": "Knowledge Centre", "href": "knowledge-centre.html" },
+    { "label": "Contact Us", "href": "contact.html" }
+  ],
+  "legalLinks": [
+    { "label": "Privacy Policy", "href": "privacy-policy.html" },
+    { "label": "Terms of Use", "href": "terms.html" }
+  ]
+}

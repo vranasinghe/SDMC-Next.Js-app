@@ -1,0 +1,157 @@
+<!--@page {
+  "nav": "services",
+  "bodyClass": "sdmc-service-page"
+} -->
+	<!-- Service detail (template: service-detials-area). One template renders all 11 service pages.
+	     Content: src/config/service-details.json (draft, pending client approval). -->
+	<section class="service-detials-area" aria-label="{{ service.title }}">
+		<div class="container">
+			<div class="row g-5">
+				<div class="col-lg-8 col-md-12">
+					<article>
+						<!-- Overview -->
+						<div class="consen-service-details-box">
+							<div class="consen-service-thumb sdmc-service-thumb">
+								{{#if service.photo}}{{#each service.photo}}{{> photograph }}{{/each}}{{else}}
+								<img src="{{ root }}{{ service.category.image }}" alt="" width="770" height="450">
+								<span class="sdmc-service-thumb__icon"><i class="bi {{ service.category.icon }}" aria-hidden="true"></i></span>
+								{{/if}}
+							</div>
+							<div class="service-details-content">
+								<p class="sdmc-service-eyebrow"><a href="{{ root }}{{ service.category.href }}">{{ service.category.title }}</a></p>
+								<div class="service-page-title"><h2>Service overview</h2></div>
+								<div class="serivce-details-desc">
+									{{#each service.intro}}
+									<p>{{ this }}</p>
+									{{/each}}
+								</div>
+								{{#if service.scopeNote}}
+								<div class="sdmc-notice sdmc-service-scope-note">
+									<i class="bi bi-info-circle" aria-hidden="true"></i>
+									<p>{{ service.scopeNote }}</p>
+								</div>
+								{{/if}}
+							</div>
+						</div>
+
+						<!-- Service scope: 2 x 2 detail boxes -->
+						<h2 class="sdmc-service-h2">What the service covers</h2>
+						<div class="row g-4 sdmc-scope">
+							{{#each service.scope}}
+							<div class="col-sm-6">
+								<div class="service-details-box sdmc-scope-box">
+									<span class="sdmc-scope-box__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+									<div>
+										<div class="service-details-title"><h3>{{ title }}</h3></div>
+										<div class="services-detials-desc"><p>{{ text }}</p></div>
+									</div>
+								</div>
+							</div>
+							{{/each}}
+						</div>
+
+						<!-- Audience + benefits -->
+						<div class="row g-4 sdmc-audience-benefits">
+							<div class="col-md-6">
+								<div class="sdmc-panel">
+									<h2 class="sdmc-service-h2">Who this service is for</h2>
+									<ul class="sdmc-ticks">
+										{{#each service.audience}}
+										<li><i class="bi bi-person-check" aria-hidden="true"></i><span>{{ this }}</span></li>
+										{{/each}}
+									</ul>
+								</div>
+							</div>
+							<div class="col-md-6">
+								<div class="sdmc-panel">
+									<h2 class="sdmc-service-h2">Potential benefits</h2>
+									<div class="widget-service-details-icon">
+										{{#each service.benefits}}
+										<p><i class="bi bi-check-lg" aria-hidden="true"></i> <span>{{ this }}</span></p>
+										{{/each}}
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<!-- Consultation process (template: service-work-process-box) -->
+						<div class="service-details-content pt-4">
+							<h2 class="sdmc-service-h2">How a consultation works</h2>
+							<p>{{ home.process.text }}</p>
+						</div>
+						<ol class="row g-4 sdmc-work-steps">
+							{{#each home.process.steps}}
+							<li class="col-md-4">
+								<div class="service-work-process-box">
+									<div class="service-work-process-number"><span aria-hidden="true">0{{ @number }}</span></div>
+									<div class="service-work-process-title"><h3><span class="sdmc-visually-hidden">Step {{ @number }}: </span>{{ title }}</h3></div>
+									<div class="service-work-process-desc"><p>{{ text }}</p></div>
+								</div>
+							</li>
+							{{/each}}
+						</ol>
+
+						<!-- FAQs -->
+						<div class="sdmc-service-faq">
+							<h2 class="sdmc-service-h2">Frequently asked questions</h2>
+							{{> faq-list }}
+						</div>
+					</article>
+				</div>
+
+				<!-- Sidebar (template: widget-categories-box + widget-categories-thumb) -->
+				<aside class="col-lg-4 col-md-12" aria-label="Services and contact">
+					<nav class="widget-categories-box" aria-labelledby="svc-nav-title">
+						<div class="categories-title"><h2 id="svc-nav-title">Our Services</h2></div>
+						<div class="widget-categories-menu sdmc-service-menu">
+							{{#each serviceCategories}}
+							<p class="sdmc-service-menu__group">{{ title }}</p>
+							<ul>
+								{{#each services}}
+								<li{{#if isCurrent}} class="active"{{/if}}><a href="{{ root }}{{ href }}"{{#if isCurrent}} aria-current="page"{{/if}}>{{ title }}</a></li>
+								{{/each}}
+							</ul>
+							{{/each}}
+						</div>
+					</nav>
+					<div class="widget-categories-thumb sdmc-on-dark">
+						<div class="widget-categories-content text-center">
+							<div class="widget-title2"><h2>Need this service?</h2></div>
+							<p class="sdmc-sidebar-text">Talk to us about your requirements.</p>
+							<ul class="sdmc-sidebar-contact">
+								<li><a href="{{ contact.telephone.href }}"><i class="bi bi-telephone" aria-hidden="true"></i> {{ contact.telephone.display }}</a></li>
+								<li><a href="{{ contact.mobile.href }}"><i class="bi bi-phone" aria-hidden="true"></i> {{ contact.mobile.display }}</a></li>
+								<li><a href="{{ contact.email.href }}"><i class="bi bi-envelope" aria-hidden="true"></i> {{ contact.email.display }}</a></li>
+							</ul>
+							<a class="sdmc-btn" href="{{ root }}{{ navigation.cta.href }}"><i class="bi bi-calendar-check" aria-hidden="true"></i> {{ navigation.cta.label }}</a>
+						</div>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</section>
+
+	<!-- Related services -->
+	<section class="sdmc-related sdmc-surface-grey" aria-labelledby="related-title">
+		<div class="container">
+			<div class="consen-section-title text-center pb-4">
+				<p class="sdmc-kicker">Explore more</p>
+				<h2 id="related-title">Related <span>Services</span></h2>
+			</div>
+			<div class="row g-4">
+				{{#each service.related}}
+				<div class="col-lg-4 col-md-6">
+					<article class="sdmc-card">
+						<span class="sdmc-card__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+						<p class="sdmc-card__meta">{{ categoryTitle }}</p>
+						<h3>{{ title }}</h3>
+						<p>{{ summary }}</p>
+						<a class="sdmc-link-arrow" href="{{ root }}{{ href }}">View service <span class="sdmc-visually-hidden">— {{ title }}</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+		</div>
+	</section>
+
+	{{> cta }}

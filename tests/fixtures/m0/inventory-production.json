@@ -1,0 +1,3230 @@
+{
+ "dist": "dist-prod",
+ "page_count": 19,
+ "robots_txt": "User-agent: *\nAllow: /\n\nSitemap: https://sdmc.lk/sitemap.xml\n",
+ "sitemap": [
+  "https://sdmc.lk/",
+  "https://sdmc.lk/about.html",
+  "https://sdmc.lk/consultation.html",
+  "https://sdmc.lk/contact.html",
+  "https://sdmc.lk/industries.html",
+  "https://sdmc.lk/knowledge-centre.html",
+  "https://sdmc.lk/services.html",
+  "https://sdmc.lk/services/auditing.html",
+  "https://sdmc.lk/services/bookkeeping-accounting.html",
+  "https://sdmc.lk/services/business-consulting.html",
+  "https://sdmc.lk/services/company-secretarial.html",
+  "https://sdmc.lk/services/employee-training.html",
+  "https://sdmc.lk/services/erp-consulting.html",
+  "https://sdmc.lk/services/financial-restructuring.html",
+  "https://sdmc.lk/services/investment-analysis.html",
+  "https://sdmc.lk/services/payroll-epf-etf.html",
+  "https://sdmc.lk/services/project-management.html",
+  "https://sdmc.lk/services/tax-advisory.html"
+ ],
+ "pages": [
+  {
+   "path": "404.html",
+   "lang": "en",
+   "title": "Page Not Found | S&D Management Consultants",
+   "description": "The page you are looking for could not be found on the S&D Management Consultants website.",
+   "robots": "noindex,follow",
+   "canonical": "https://sdmc.lk/404.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Page Not Found | S&D Management Consultants",
+    "og:description": "The page you are looking for could not be found on the S&D Management Consultants website.",
+    "og:url": "https://sdmc.lk/404.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Page Not Found | S&D Management Consultants",
+    "twitter:description": "The page you are looking for could not be found on the S&D Management Consultants website.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [],
+   "h1": [
+    "Page Not Found"
+   ],
+   "stylesheets": [
+    "/assets/css/fonts.css",
+    "/assets/vendor/bootstrap/bootstrap.min.css",
+    "/assets/css/bootstrap-icons-subset.css",
+    "/assets/css/animate-subset.css",
+    "/assets/css/sdmc-tokens.css",
+    "/assets/css/consen-base.css",
+    "/assets/css/sdmc-theme.css",
+    "/assets/css/sdmc-sections.css",
+    "/assets/css/consen-responsive.css",
+    "/assets/css/sdmc-responsive.css",
+    "/assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "/assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "/assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "/assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "/assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "/assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "/assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "/assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "/assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "/assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "about.html",
+   "lang": "en",
+   "title": "About Us | S&D Management Consultants",
+   "description": "About S&D Management Consultants: a Sri Lankan advisory firm in Colombo 05 offering tax, accounting, auditing, corporate and business consultancy services.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/about.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "About Us | S&D Management Consultants",
+    "og:description": "About S&D Management Consultants: a Sri Lankan advisory firm in Colombo 05 offering tax, accounting, auditing, corporate and business consultancy services.",
+    "og:url": "https://sdmc.lk/about.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "About Us | S&D Management Consultants",
+    "twitter:description": "About S&D Management Consultants: a Sri Lankan advisory firm in Colombo 05 offering tax, accounting, auditing, corporate and business consultancy services.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList"
+    ]
+   ],
+   "h1": [
+    "About Us"
+   ],
+   "stylesheets": [
+    "assets/css/fonts.css",
+    "assets/vendor/bootstrap/bootstrap.min.css",
+    "assets/css/bootstrap-icons-subset.css",
+    "assets/css/animate-subset.css",
+    "assets/css/sdmc-tokens.css",
+    "assets/css/consen-base.css",
+    "assets/css/sdmc-theme.css",
+    "assets/css/sdmc-sections.css",
+    "assets/css/consen-responsive.css",
+    "assets/css/sdmc-responsive.css",
+    "assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/banners/banner-about-768.webp",
+     "srcset": "assets/images/sdmc/banners/banner-about-768.webp 768w, assets/images/sdmc/banners/banner-about-1200.webp 1200w, assets/images/sdmc/banners/banner-about-1600.webp 1600w, assets/images/sdmc/banners/banner-about.webp 1671w",
+     "sizes": "100vw",
+     "width": "1671",
+     "height": "557",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      26954
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/about-consulting-768.webp",
+     "srcset": "assets/images/sdmc/home/about-consulting-480.webp 480w, assets/images/sdmc/home/about-consulting-768.webp 768w, assets/images/sdmc/home/about-consulting-1200.webp 1200w, assets/images/sdmc/home/about-consulting.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Two professionals reviewing business records together.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      56442
+     ]
+    },
+    {
+     "src": "assets/images/about/about-badge.svg",
+     "width": "499",
+     "height": "254",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/about/about-shape4.png",
+     "width": "101",
+     "height": "100",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      101,
+      100,
+      297
+     ]
+    },
+    {
+     "src": "assets/images/consultants/sachith-sandamanna.svg",
+     "width": "370",
+     "height": "400",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-cta-background-768.webp 768w, assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "consultation.html",
+   "lang": "en",
+   "title": "Book a Consultation | S&D Management Consultants",
+   "description": "Request a consultation with S&D Management Consultants in Colombo for tax, accounting, corporate, consulting, ERP or training services.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/consultation.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Book a Consultation | S&D Management Consultants",
+    "og:description": "Request a consultation with S&D Management Consultants in Colombo for tax, accounting, corporate, consulting, ERP or training services.",
+    "og:url": "https://sdmc.lk/consultation.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Book a Consultation | S&D Management Consultants",
+    "twitter:description": "Request a consultation with S&D Management Consultants in Colombo for tax, accounting, corporate, consulting, ERP or training services.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList"
+    ]
+   ],
+   "h1": [
+    "Book a Consultation"
+   ],
+   "stylesheets": [
+    "assets/css/fonts.css",
+    "assets/vendor/bootstrap/bootstrap.min.css",
+    "assets/css/bootstrap-icons-subset.css",
+    "assets/css/animate-subset.css",
+    "assets/css/sdmc-tokens.css",
+    "assets/css/consen-base.css",
+    "assets/css/sdmc-theme.css",
+    "assets/css/sdmc-sections.css",
+    "assets/css/consen-responsive.css",
+    "assets/css/sdmc-responsive.css",
+    "assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-process-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-process-480.webp 480w, assets/images/sdmc/home/consultation-process-768.webp 768w, assets/images/sdmc/home/consultation-process-1200.webp 1200w, assets/images/sdmc/home/consultation-process.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Consultant explaining a financial plan to a business owner.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      43746
+     ]
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "contact.html",
+   "lang": "en",
+   "title": "Contact Us | S&D Management Consultants",
+   "description": "Contact S&D Management Consultants at 109/1, Fife Road, Colombo 05, Sri Lanka. Telephone +94 11 259 1359, mobile +94 77 226 2878.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/contact.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Contact Us | S&D Management Consultants",
+    "og:description": "Contact S&D Management Consultants at 109/1, Fife Road, Colombo 05, Sri Lanka. Telephone +94 11 259 1359, mobile +94 77 226 2878.",
+    "og:url": "https://sdmc.lk/contact.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Contact Us | S&D Management Consultants",
+    "twitter:description": "Contact S&D Management Consultants at 109/1, Fife Road, Colombo 05, Sri Lanka. Telephone +94 11 259 1359, mobile +94 77 226 2878.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList"
+    ]
+   ],
+   "h1": [
+    "Contact Us"
+   ],
+   "stylesheets": [
+    "assets/css/fonts.css",
+    "assets/vendor/bootstrap/bootstrap.min.css",
+    "assets/css/bootstrap-icons-subset.css",
+    "assets/css/animate-subset.css",
+    "assets/css/sdmc-tokens.css",
+    "assets/css/consen-base.css",
+    "assets/css/sdmc-theme.css",
+    "assets/css/sdmc-sections.css",
+    "assets/css/consen-responsive.css",
+    "assets/css/sdmc-responsive.css",
+    "assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/banners/banner-contact-768.webp",
+     "srcset": "assets/images/sdmc/banners/banner-contact-768.webp 768w, assets/images/sdmc/banners/banner-contact-1200.webp 1200w, assets/images/sdmc/banners/banner-contact-1600.webp 1600w, assets/images/sdmc/banners/banner-contact.webp 1671w",
+     "sizes": "100vw",
+     "width": "1671",
+     "height": "557",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      24052
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-cta-background-768.webp 768w, assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "index.html",
+   "lang": "en",
+   "title": "S&D Management Consultants | Tax, Accounting & Business Advisory Sri Lanka",
+   "description": "Professional tax advisory, accounting, auditing, company secretarial and business consulting services from S&D Management Consultants in Colombo, Sri Lanka.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "S&D Management Consultants | Tax, Accounting & Business Advisory Sri Lanka",
+    "og:description": "Professional tax advisory, accounting, auditing, company secretarial and business consulting services from S&D Management Consultants in Colombo, Sri Lanka.",
+    "og:url": "https://sdmc.lk/",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "S&D Management Consultants | Tax, Accounting & Business Advisory Sri Lanka",
+    "twitter:description": "Professional tax advisory, accounting, auditing, company secretarial and business consulting services from S&D Management Consultants in Colombo, Sri Lanka.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "ProfessionalService"
+    ]
+   ],
+   "h1": [
+    "Expert Guidance.Stronger Businesses."
+   ],
+   "stylesheets": [
+    "assets/css/fonts.css",
+    "assets/vendor/bootstrap/bootstrap.min.css",
+    "assets/css/bootstrap-icons-subset.css",
+    "assets/css/animate-subset.css",
+    "assets/css/sdmc-tokens.css",
+    "assets/css/consen-base.css",
+    "assets/css/sdmc-theme.css",
+    "assets/css/sdmc-sections.css",
+    "assets/css/consen-responsive.css",
+    "assets/css/sdmc-responsive.css",
+    "assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/hero/hero-business-consultation-768.webp",
+     "srcset": "assets/images/sdmc/hero/hero-business-consultation-768.webp 768w, assets/images/sdmc/hero/hero-business-consultation-1200.webp 1200w, assets/images/sdmc/hero/hero-business-consultation-1600.webp 1600w, assets/images/sdmc/hero/hero-business-consultation.webp 1664w",
+     "sizes": "100vw",
+     "width": "1664",
+     "height": "936",
+     "alt": "Sri Lankan professionals reviewing financial records at a meeting table.",
+     "decoding": "async",
+     "fetchpriority": "high",
+     "intrinsic": [
+      768,
+      432,
+      20640
+     ]
+    },
+    {
+     "src": "assets/images/slider/shape2.png",
+     "width": "481",
+     "height": "460",
+     "alt": "",
+     "intrinsic": [
+      481,
+      460,
+      14723
+     ]
+    },
+    {
+     "src": "assets/images/slider/shape3.png",
+     "width": "404",
+     "height": "287",
+     "alt": "",
+     "intrinsic": [
+      404,
+      287,
+      2495
+     ]
+    },
+    {
+     "src": "assets/images/slider/circle1.png",
+     "width": "54",
+     "height": "53",
+     "alt": "",
+     "intrinsic": [
+      54,
+      53,
+      740
+     ]
+    },
+    {
+     "src": "assets/images/slider/circle2.png",
+     "width": "9",
+     "height": "9",
+     "alt": "",
+     "intrinsic": [
+      9,
+      9,
+      162
+     ]
+    },
+    {
+     "src": "assets/images/slider/circle3.png",
+     "width": "30",
+     "height": "30",
+     "alt": "",
+     "intrinsic": [
+      30,
+      30,
+      510
+     ]
+    },
+    {
+     "src": "assets/images/slider/white-dot.png",
+     "width": "117",
+     "height": "117",
+     "alt": "",
+     "intrinsic": [
+      117,
+      117,
+      2444
+     ]
+    },
+    {
+     "src": "assets/images/slider/line.png",
+     "width": "675",
+     "height": "300",
+     "alt": "",
+     "intrinsic": [
+      675,
+      300,
+      3811
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+     "srcset": "assets/images/sdmc/expertise/expertise-tax-compliance-480.webp 480w, assets/images/sdmc/expertise/expertise-tax-compliance-768.webp 768w, assets/images/sdmc/expertise/expertise-tax-compliance.webp 1120w",
+     "sizes": "(min-width: 1200px) 350px, (min-width: 768px) 45vw, 100vw",
+     "width": "1120",
+     "height": "1400",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      960,
+      70430
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+     "srcset": "assets/images/sdmc/expertise/expertise-accounting-finance-480.webp 480w, assets/images/sdmc/expertise/expertise-accounting-finance-768.webp 768w, assets/images/sdmc/expertise/expertise-accounting-finance.webp 1120w",
+     "sizes": "(min-width: 1200px) 350px, (min-width: 768px) 45vw, 100vw",
+     "width": "1120",
+     "height": "1400",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      960,
+      70994
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+     "srcset": "assets/images/sdmc/expertise/expertise-business-corporate-480.webp 480w, assets/images/sdmc/expertise/expertise-business-corporate-768.webp 768w, assets/images/sdmc/expertise/expertise-business-corporate.webp 1120w",
+     "sizes": "(min-width: 1200px) 350px, (min-width: 768px) 45vw, 100vw",
+     "width": "1120",
+     "height": "1400",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      960,
+      53250
+     ]
+    },
+    {
+     "src": "assets/images/resource/all-shape4.png",
+     "width": "133",
+     "height": "280",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      133,
+      280,
+      2880
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/about-consulting-768.webp",
+     "srcset": "assets/images/sdmc/home/about-consulting-480.webp 480w, assets/images/sdmc/home/about-consulting-768.webp 768w, assets/images/sdmc/home/about-consulting-1200.webp 1200w, assets/images/sdmc/home/about-consulting.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Two professionals reviewing business records together.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      56442
+     ]
+    },
+    {
+     "src": "assets/images/about/about-badge.svg",
+     "width": "499",
+     "height": "254",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/about/about-shape4.png",
+     "width": "101",
+     "height": "100",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      101,
+      100,
+      297
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-tax-compliance-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-tax-compliance-480.webp 480w, assets/images/sdmc/categories/category-tax-compliance-768.webp 768w, assets/images/sdmc/categories/category-tax-compliance.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Female advisor organising tax records with a male small business owner.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      63612
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-accounting-auditing-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-accounting-auditing-480.webp 480w, assets/images/sdmc/categories/category-accounting-auditing-768.webp 768w, assets/images/sdmc/categories/category-accounting-auditing.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      47120
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-corporate-payroll-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-corporate-payroll-480.webp 480w, assets/images/sdmc/categories/category-corporate-payroll-768.webp 768w, assets/images/sdmc/categories/category-corporate-payroll.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      36296
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-business-financial-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-business-financial-480.webp 480w, assets/images/sdmc/categories/category-business-financial-768.webp 768w, assets/images/sdmc/categories/category-business-financial.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      48738
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-erp-project-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-erp-project-480.webp 480w, assets/images/sdmc/categories/category-erp-project-768.webp 768w, assets/images/sdmc/categories/category-erp-project.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      42754
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-training-development-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-training-development-480.webp 480w, assets/images/sdmc/categories/category-training-development-768.webp 768w, assets/images/sdmc/categories/category-training-development.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      58106
+     ]
+    },
+    {
+     "src": "assets/images/resource/all-shape3.png",
+     "width": "311",
+     "height": "281",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      311,
+      281,
+      3802
+     ]
+    },
+    {
+     "src": "assets/images/resource/all-shape6.png",
+     "width": "133",
+     "height": "283",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      133,
+      283,
+      3118
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/why-choose-sdmc-768.webp",
+     "srcset": "assets/images/sdmc/home/why-choose-sdmc-480.webp 480w, assets/images/sdmc/home/why-choose-sdmc-768.webp 768w, assets/images/sdmc/home/why-choose-sdmc-1200.webp 1200w, assets/images/sdmc/home/why-choose-sdmc.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Financial professional checking statements against supporting records.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      40190
+     ]
+    },
+    {
+     "src": "assets/images/resource/all-shape2.png",
+     "width": "111",
+     "height": "111",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      111,
+      111,
+      2253
+     ]
+    },
+    {
+     "src": "assets/images/resource/case-shape2.png",
+     "width": "476",
+     "height": "213",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      476,
+      213,
+      2964
+     ]
+    },
+    {
+     "src": "assets/images/about/about-shape4.png",
+     "width": "101",
+     "height": "100",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      101,
+      100,
+      297
+     ]
+    },
+    {
+     "src": "assets/images/resource/dot-grid.png",
+     "width": "174",
+     "height": "174",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      174,
+      174,
+      2383
+     ]
+    },
+    {
+     "src": "assets/images/resource/all-shape6.png",
+     "width": "133",
+     "height": "283",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      133,
+      283,
+      3118
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/industries-businesses-768.webp",
+     "srcset": "assets/images/sdmc/home/industries-businesses-480.webp 480w, assets/images/sdmc/home/industries-businesses-768.webp 768w, assets/images/sdmc/home/industries-businesses-1200.webp 1200w, assets/images/sdmc/home/industries-businesses.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Consultant and small business owner reviewing inventory records.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      50030
+     ]
+    },
+    {
+     "src": "assets/images/industries/individuals.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/sme.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/startups.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/established.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/services.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/trading.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/resource/all-shape3.png",
+     "width": "311",
+     "height": "281",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      311,
+      281,
+      3802
+     ]
+    },
+    {
+     "src": "assets/images/resource/all-shape6.png",
+     "width": "133",
+     "height": "283",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      133,
+      283,
+      3118
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-process-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-process-480.webp 480w, assets/images/sdmc/home/consultation-process-768.webp 768w, assets/images/sdmc/home/consultation-process-1200.webp 1200w, assets/images/sdmc/home/consultation-process.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Consultant explaining a financial plan to a business owner.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      43746
+     ]
+    },
+    {
+     "src": "assets/images/consultants/sachith-sandamanna.svg",
+     "width": "370",
+     "height": "400",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/home/faq-consultant-768.webp",
+     "srcset": "assets/images/sdmc/home/faq-consultant-480.webp 480w, assets/images/sdmc/home/faq-consultant-768.webp 768w, assets/images/sdmc/home/faq-consultant-1200.webp 1200w, assets/images/sdmc/home/faq-consultant.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Advisor listening to a question during a business discussion.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      34584
+     ]
+    },
+    {
+     "src": "assets/images/resource/all-shape5.png",
+     "width": "309",
+     "height": "281",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": [
+      309,
+      281,
+      3788
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-cta-background-768.webp 768w, assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 1
+  },
+  {
+   "path": "industries.html",
+   "lang": "en",
+   "title": "Industries & Client Segments | S&D Management Consultants",
+   "description": "S&D Management Consultants supports individuals, SMEs, startups, established companies, service businesses and trading businesses across Sri Lanka.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/industries.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Industries & Client Segments | S&D Management Consultants",
+    "og:description": "S&D Management Consultants supports individuals, SMEs, startups, established companies, service businesses and trading businesses across Sri Lanka.",
+    "og:url": "https://sdmc.lk/industries.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Industries & Client Segments | S&D Management Consultants",
+    "twitter:description": "S&D Management Consultants supports individuals, SMEs, startups, established companies, service businesses and trading businesses across Sri Lanka.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList"
+    ]
+   ],
+   "h1": [
+    "Industries We Serve"
+   ],
+   "stylesheets": [
+    "assets/css/fonts.css",
+    "assets/vendor/bootstrap/bootstrap.min.css",
+    "assets/css/bootstrap-icons-subset.css",
+    "assets/css/animate-subset.css",
+    "assets/css/sdmc-tokens.css",
+    "assets/css/consen-base.css",
+    "assets/css/sdmc-theme.css",
+    "assets/css/sdmc-sections.css",
+    "assets/css/consen-responsive.css",
+    "assets/css/sdmc-responsive.css",
+    "assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/home/industries-businesses-768.webp",
+     "srcset": "assets/images/sdmc/home/industries-businesses-480.webp 480w, assets/images/sdmc/home/industries-businesses-768.webp 768w, assets/images/sdmc/home/industries-businesses-1200.webp 1200w, assets/images/sdmc/home/industries-businesses.webp 1448w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Consultant and small business owner reviewing inventory records.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      50030
+     ]
+    },
+    {
+     "src": "assets/images/industries/individuals.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/sme.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/startups.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/established.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/services.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/industries/trading.svg",
+     "width": "371",
+     "height": "330",
+     "alt": "",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-cta-background-768.webp 768w, assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "knowledge-centre.html",
+   "lang": "en",
+   "title": "Knowledge Centre | S&D Management Consultants",
+   "description": "Tax and business articles from S&D Management Consultants, prepared and reviewed before publication, with references to official Sri Lankan sources.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/knowledge-centre.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Knowledge Centre | S&D Management Consultants",
+    "og:description": "Tax and business articles from S&D Management Consultants, prepared and reviewed before publication, with references to official Sri Lankan sources.",
+    "og:url": "https://sdmc.lk/knowledge-centre.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Knowledge Centre | S&D Management Consultants",
+    "twitter:description": "Tax and business articles from S&D Management Consultants, prepared and reviewed before publication, with references to official Sri Lankan sources.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList"
+    ]
+   ],
+   "h1": [
+    "Knowledge Centre"
+   ],
+   "stylesheets": [
+    "assets/css/fonts.css",
+    "assets/vendor/bootstrap/bootstrap.min.css",
+    "assets/css/bootstrap-icons-subset.css",
+    "assets/css/animate-subset.css",
+    "assets/css/sdmc-tokens.css",
+    "assets/css/consen-base.css",
+    "assets/css/sdmc-theme.css",
+    "assets/css/sdmc-sections.css",
+    "assets/css/consen-responsive.css",
+    "assets/css/sdmc-responsive.css",
+    "assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/banners/banner-knowledge-centre-768.webp",
+     "srcset": "assets/images/sdmc/banners/banner-knowledge-centre-768.webp 768w, assets/images/sdmc/banners/banner-knowledge-centre-1200.webp 1200w, assets/images/sdmc/banners/banner-knowledge-centre-1600.webp 1600w, assets/images/sdmc/banners/banner-knowledge-centre.webp 1671w",
+     "sizes": "100vw",
+     "width": "1671",
+     "height": "557",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      21152
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-cta-background-768.webp 768w, assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/auditing.html",
+   "lang": "en",
+   "title": "Auditing Services | S&D Management Consultants",
+   "description": "Auditing services from S&D Management Consultants in Colombo, Sri Lanka, provided within the firm's confirmed scope and applicable qualifications.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/auditing.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Auditing Services | S&D Management Consultants",
+    "og:description": "Auditing services from S&D Management Consultants in Colombo, Sri Lanka, provided within the firm's confirmed scope and applicable qualifications.",
+    "og:url": "https://sdmc.lk/services/auditing.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Auditing Services | S&D Management Consultants",
+    "twitter:description": "Auditing services from S&D Management Consultants in Colombo, Sri Lanka, provided within the firm's confirmed scope and applicable qualifications.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Auditing"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-auditing-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-auditing-480.webp 480w, ../assets/images/sdmc/services/service-auditing-768.webp 768w, ../assets/images/sdmc/services/service-auditing-1200.webp 1200w, ../assets/images/sdmc/services/service-auditing.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Female auditor age 40 carefully cross checking paper evidence against a ledger with a calculator, a colleague observing, side view.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      50400
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/bookkeeping-accounting.html",
+   "lang": "en",
+   "title": "Bookkeeping & Accounting Services | S&D Management Consultants",
+   "description": "Bookkeeping and accounting services in Colombo that keep business records organised and support reliable financial reporting.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/bookkeeping-accounting.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Bookkeeping & Accounting Services | S&D Management Consultants",
+    "og:description": "Bookkeeping and accounting services in Colombo that keep business records organised and support reliable financial reporting.",
+    "og:url": "https://sdmc.lk/services/bookkeeping-accounting.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Bookkeeping & Accounting Services | S&D Management Consultants",
+    "twitter:description": "Bookkeeping and accounting services in Colombo that keep business records organised and support reliable financial reporting.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Bookkeeping & Accounting"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-bookkeeping-accounting-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-bookkeeping-accounting-480.webp 480w, ../assets/images/sdmc/services/service-bookkeeping-accounting-768.webp 768w, ../assets/images/sdmc/services/service-bookkeeping-accounting-1200.webp 1200w, ../assets/images/sdmc/services/service-bookkeeping-accounting.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Woman bookkeeper age 30 recording transactions in a ledger beside a realistic laptop and neatly sorted plain invoices, overhead three quarter view.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      52880
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/business-consulting.html",
+   "lang": "en",
+   "title": "Business Consulting Services | S&D Management Consultants",
+   "description": "Business consulting from S&D Management Consultants in Colombo: practical support for business planning and operational requirements.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/business-consulting.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Business Consulting Services | S&D Management Consultants",
+    "og:description": "Business consulting from S&D Management Consultants in Colombo: practical support for business planning and operational requirements.",
+    "og:url": "https://sdmc.lk/services/business-consulting.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Business Consulting Services | S&D Management Consultants",
+    "twitter:description": "Business consulting from S&D Management Consultants in Colombo: practical support for business planning and operational requirements.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Business Consulting"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-business-consulting-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-business-consulting-480.webp 480w, ../assets/images/sdmc/services/service-business-consulting-768.webp 768w, ../assets/images/sdmc/services/service-business-consulting-1200.webp 1200w, ../assets/images/sdmc/services/service-business-consulting.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan woman management consultant age 45 facilitating a business planning conversation with two male SME founders, grounded working expressions.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      41676
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/company-secretarial.html",
+   "lang": "en",
+   "title": "Company Secretarial Services | S&D Management Consultants",
+   "description": "Company secretarial and corporate administration support for companies in Sri Lanka from S&D Management Consultants, Colombo.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/company-secretarial.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Company Secretarial Services | S&D Management Consultants",
+    "og:description": "Company secretarial and corporate administration support for companies in Sri Lanka from S&D Management Consultants, Colombo.",
+    "og:url": "https://sdmc.lk/services/company-secretarial.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Company Secretarial Services | S&D Management Consultants",
+    "twitter:description": "Company secretarial and corporate administration support for companies in Sri Lanka from S&D Management Consultants, Colombo.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Company Secretarial Services"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-company-secretarial-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-company-secretarial-480.webp 480w, ../assets/images/sdmc/services/service-company-secretarial-768.webp 768w, ../assets/images/sdmc/services/service-company-secretarial-1200.webp 1200w, ../assets/images/sdmc/services/service-company-secretarial.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Male company secretary age 50 and female director reviewing a plain company records binder and meeting notes, no seals or official documents.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      50490
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/employee-training.html",
+   "lang": "en",
+   "title": "Employee Training Services | S&D Management Consultants",
+   "description": "Professional employee training services that support staff development and operational capabilities, from S&D Management Consultants.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/employee-training.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Employee Training Services | S&D Management Consultants",
+    "og:description": "Professional employee training services that support staff development and operational capabilities, from S&D Management Consultants.",
+    "og:url": "https://sdmc.lk/services/employee-training.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Employee Training Services | S&D Management Consultants",
+    "twitter:description": "Professional employee training services that support staff development and operational capabilities, from S&D Management Consultants.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Employee Training"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-employee-training-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-employee-training-480.webp 480w, ../assets/images/sdmc/services/service-employee-training-768.webp 768w, ../assets/images/sdmc/services/service-employee-training-1200.webp 1200w, ../assets/images/sdmc/services/service-employee-training.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan male facilitator age 45 explaining spreadsheet skills on a laptop to three adult employees, practical small group training in a modest office.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      41550
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/erp-consulting.html",
+   "lang": "en",
+   "title": "ERP Systems Consulting | S&D Management Consultants",
+   "description": "Professional guidance on enterprise resource planning (ERP) systems and business process requirements from S&D Management Consultants.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/erp-consulting.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "ERP Systems Consulting | S&D Management Consultants",
+    "og:description": "Professional guidance on enterprise resource planning (ERP) systems and business process requirements from S&D Management Consultants.",
+    "og:url": "https://sdmc.lk/services/erp-consulting.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "ERP Systems Consulting | S&D Management Consultants",
+    "twitter:description": "Professional guidance on enterprise resource planning (ERP) systems and business process requirements from S&D Management Consultants.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Consulting on ERP Systems"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-erp-consulting-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-erp-consulting-480.webp 480w, ../assets/images/sdmc/services/service-erp-consulting-768.webp 768w, ../assets/images/sdmc/services/service-erp-consulting-1200.webp 1200w, ../assets/images/sdmc/services/service-erp-consulting.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan male ERP consultant and female finance manager mapping an office workflow with simple sticky notes beside a laptop, no legible words or futuristic displays.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      41988
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/financial-restructuring.html",
+   "lang": "en",
+   "title": "Financial Restructuring Support | S&D Management Consultants",
+   "description": "Advisory support for financial and operational improvement and restructuring from S&D Management Consultants, Colombo.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/financial-restructuring.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Financial Restructuring Support | S&D Management Consultants",
+    "og:description": "Advisory support for financial and operational improvement and restructuring from S&D Management Consultants, Colombo.",
+    "og:url": "https://sdmc.lk/services/financial-restructuring.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Financial Restructuring Support | S&D Management Consultants",
+    "twitter:description": "Advisory support for financial and operational improvement and restructuring from S&D Management Consultants, Colombo.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Financial & Operational Restructuring"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-financial-restructuring-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-financial-restructuring-480.webp 480w, ../assets/images/sdmc/services/service-financial-restructuring-768.webp 768w, ../assets/images/sdmc/services/service-financial-restructuring-1200.webp 1200w, ../assets/images/sdmc/services/service-financial-restructuring.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Two senior Sri Lankan financial advisors, a woman and man, reviewing operating expenses and laying out plain cost planning papers at a table, serious constructive mood.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      42920
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/investment-analysis.html",
+   "lang": "en",
+   "title": "Investment Analysis Support | S&D Management Consultants",
+   "description": "Financial and investment analysis support from S&D Management Consultants in Colombo, provided within the firm's approved service scope.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/investment-analysis.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Investment Analysis Support | S&D Management Consultants",
+    "og:description": "Financial and investment analysis support from S&D Management Consultants in Colombo, provided within the firm's approved service scope.",
+    "og:url": "https://sdmc.lk/services/investment-analysis.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Investment Analysis Support | S&D Management Consultants",
+    "twitter:description": "Financial and investment analysis support from S&D Management Consultants in Colombo, provided within the firm's approved service scope.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Investment Analysis"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-investment-analysis-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-investment-analysis-480.webp 480w, ../assets/images/sdmc/services/service-investment-analysis-768.webp 768w, ../assets/images/sdmc/services/service-investment-analysis-1200.webp 1200w, ../assets/images/sdmc/services/service-investment-analysis.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan female financial analyst studying printed comparative project budgets beside a calculator and laptop, no stock tickers, trading claims or returns.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      43956
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/payroll-epf-etf.html",
+   "lang": "en",
+   "title": "Payroll Accounting, EPF & ETF Filing | S&D Management Consultants",
+   "description": "Payroll accounting and assistance with EPF and ETF filing for employers in Sri Lanka from S&D Management Consultants.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/payroll-epf-etf.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Payroll Accounting, EPF & ETF Filing | S&D Management Consultants",
+    "og:description": "Payroll accounting and assistance with EPF and ETF filing for employers in Sri Lanka from S&D Management Consultants.",
+    "og:url": "https://sdmc.lk/services/payroll-epf-etf.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Payroll Accounting, EPF & ETF Filing | S&D Management Consultants",
+    "twitter:description": "Payroll accounting and assistance with EPF and ETF filing for employers in Sri Lanka from S&D Management Consultants.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Filing EPF, ETF & Payroll Accounting"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-payroll-epf-etf-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-payroll-epf-etf-480.webp 480w, ../assets/images/sdmc/services/service-payroll-epf-etf-768.webp 768w, ../assets/images/sdmc/services/service-payroll-epf-etf-1200.webp 1200w, ../assets/images/sdmc/services/service-payroll-epf-etf.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Female payroll administrator age 35 verifying an anonymised payroll worksheet alongside a laptop and plain employee folders, no readable data.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      41668
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/project-management.html",
+   "lang": "en",
+   "title": "Project Management & Project Reports | S&D Management Consultants",
+   "description": "Support for project planning, project management and project reports and documentation from S&D Management Consultants, Colombo.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/project-management.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Project Management & Project Reports | S&D Management Consultants",
+    "og:description": "Support for project planning, project management and project reports and documentation from S&D Management Consultants, Colombo.",
+    "og:url": "https://sdmc.lk/services/project-management.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Project Management & Project Reports | S&D Management Consultants",
+    "twitter:description": "Support for project planning, project management and project reports and documentation from S&D Management Consultants, Colombo.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Project Management & Project Reports"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-project-management-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-project-management-480.webp 480w, ../assets/images/sdmc/services/service-project-management-768.webp 768w, ../assets/images/sdmc/services/service-project-management-1200.webp 1200w, ../assets/images/sdmc/services/service-project-management.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan woman project manager coordinating tasks with two colleagues around a project planning table with a simple paper schedule, no readable text.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      47468
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services/tax-advisory.html",
+   "lang": "en",
+   "title": "Tax Advisory Services in Colombo | S&D Management Consultants",
+   "description": "Professional tax advisory and guidance for individuals and businesses in Sri Lanka from S&D Management Consultants, Colombo 05.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services/tax-advisory.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Tax Advisory Services in Colombo | S&D Management Consultants",
+    "og:description": "Professional tax advisory and guidance for individuals and businesses in Sri Lanka from S&D Management Consultants, Colombo 05.",
+    "og:url": "https://sdmc.lk/services/tax-advisory.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Tax Advisory Services in Colombo | S&D Management Consultants",
+    "twitter:description": "Professional tax advisory and guidance for individuals and businesses in Sri Lanka from S&D Management Consultants, Colombo 05.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList",
+     "Service"
+    ]
+   ],
+   "h1": [
+    "Tax Advisory"
+   ],
+   "stylesheets": [
+    "../assets/css/fonts.css",
+    "../assets/vendor/bootstrap/bootstrap.min.css",
+    "../assets/css/bootstrap-icons-subset.css",
+    "../assets/css/animate-subset.css",
+    "../assets/css/sdmc-tokens.css",
+    "../assets/css/consen-base.css",
+    "../assets/css/sdmc-theme.css",
+    "../assets/css/sdmc-sections.css",
+    "../assets/css/consen-responsive.css",
+    "../assets/css/sdmc-responsive.css",
+    "../assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "../assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "../assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "../assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "../assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "../assets/images/sdmc/services/service-tax-advisory-768.webp",
+     "srcset": "../assets/images/sdmc/services/service-tax-advisory-480.webp 480w, ../assets/images/sdmc/services/service-tax-advisory-768.webp 768w, ../assets/images/sdmc/services/service-tax-advisory-1200.webp 1200w, ../assets/images/sdmc/services/service-tax-advisory.webp 1448w",
+     "sizes": "(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Male tax advisor age 45 assisting a woman entrepreneur with orderly expense receipts at a small desk, morning window light.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      44768
+     ]
+    },
+    {
+     "src": "../assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "../assets/images/sdmc/home/consultation-cta-background-768.webp 768w, ../assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, ../assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "../assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  },
+  {
+   "path": "services.html",
+   "lang": "en",
+   "title": "Our Services | S&D Management Consultants",
+   "description": "Tax advisory, auditing, bookkeeping, company secretarial, payroll, business consulting, ERP, project and training services from S&D Management Consultants, Colombo.",
+   "robots": "index,follow",
+   "canonical": "https://sdmc.lk/services.html",
+   "og": {
+    "og:type": "website",
+    "og:site_name": "S&D Management Consultants",
+    "og:locale": "en_LK",
+    "og:title": "Our Services | S&D Management Consultants",
+    "og:description": "Tax advisory, auditing, bookkeeping, company secretarial, payroll, business consulting, ERP, project and training services from S&D Management Consultants, Colombo.",
+    "og:url": "https://sdmc.lk/services.html",
+    "og:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Our Services | S&D Management Consultants",
+    "twitter:description": "Tax advisory, auditing, bookkeeping, company secretarial, payroll, business consulting, ERP, project and training services from S&D Management Consultants, Colombo.",
+    "twitter:image": "https://sdmc.lk/assets/images/brand/og-default.png"
+   },
+   "jsonld_types": [
+    [
+     "BreadcrumbList"
+    ]
+   ],
+   "h1": [
+    "Our Services"
+   ],
+   "stylesheets": [
+    "assets/css/fonts.css",
+    "assets/vendor/bootstrap/bootstrap.min.css",
+    "assets/css/bootstrap-icons-subset.css",
+    "assets/css/animate-subset.css",
+    "assets/css/sdmc-tokens.css",
+    "assets/css/consen-base.css",
+    "assets/css/sdmc-theme.css",
+    "assets/css/sdmc-sections.css",
+    "assets/css/consen-responsive.css",
+    "assets/css/sdmc-responsive.css",
+    "assets/css/sdmc-photography.css"
+   ],
+   "preloads": [
+    {
+     "rel": "preload",
+     "href": "assets/fonts/rubik-var-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    },
+    {
+     "rel": "preload",
+     "href": "assets/fonts/fira-sans-700-latin.woff2",
+     "as": "font",
+     "type": "font/woff2"
+    }
+   ],
+   "icons": [
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/sdmc-icon.svg",
+     "type": "image/svg+xml"
+    },
+    {
+     "rel": "icon",
+     "href": "assets/images/brand/favicon.png",
+     "type": "image/png"
+    },
+    {
+     "rel": "apple-touch-icon",
+     "href": "assets/images/brand/apple-touch-icon.png"
+    }
+   ],
+   "scripts": [
+    {
+     "src": "assets/js/sdmc.js",
+     "defer": null
+    }
+   ],
+   "images": [
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "intrinsic": "svg"
+    },
+    {
+     "src": "assets/images/sdmc/banners/banner-services-768.webp",
+     "srcset": "assets/images/sdmc/banners/banner-services-768.webp 768w, assets/images/sdmc/banners/banner-services-1200.webp 1200w, assets/images/sdmc/banners/banner-services-1600.webp 1600w, assets/images/sdmc/banners/banner-services.webp 1671w",
+     "sizes": "100vw",
+     "width": "1671",
+     "height": "557",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      22826
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-tax-compliance-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-tax-compliance-480.webp 480w, assets/images/sdmc/categories/category-tax-compliance-768.webp 768w, assets/images/sdmc/categories/category-tax-compliance.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Female advisor organising tax records with a male small business owner.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      63612
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-accounting-auditing-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-accounting-auditing-480.webp 480w, assets/images/sdmc/categories/category-accounting-auditing-768.webp 768w, assets/images/sdmc/categories/category-accounting-auditing.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      47120
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-corporate-payroll-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-corporate-payroll-480.webp 480w, assets/images/sdmc/categories/category-corporate-payroll-768.webp 768w, assets/images/sdmc/categories/category-corporate-payroll.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      36296
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-business-financial-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-business-financial-480.webp 480w, assets/images/sdmc/categories/category-business-financial-768.webp 768w, assets/images/sdmc/categories/category-business-financial.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      48738
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-erp-project-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-erp-project-480.webp 480w, assets/images/sdmc/categories/category-erp-project-768.webp 768w, assets/images/sdmc/categories/category-erp-project.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      42754
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/categories/category-training-development-768.webp",
+     "srcset": "assets/images/sdmc/categories/category-training-development-480.webp 480w, assets/images/sdmc/categories/category-training-development-768.webp 768w, assets/images/sdmc/categories/category-training-development.webp 1448w",
+     "sizes": "(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw",
+     "width": "1448",
+     "height": "1086",
+     "alt": "Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard.",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      576,
+      58106
+     ]
+    },
+    {
+     "src": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+     "srcset": "assets/images/sdmc/home/consultation-cta-background-768.webp 768w, assets/images/sdmc/home/consultation-cta-background-1200.webp 1200w, assets/images/sdmc/home/consultation-cta-background.webp 1599w",
+     "sizes": "(min-width: 1200px) 560px, (min-width: 992px) 45vw, 100vw",
+     "width": "1599",
+     "height": "533",
+     "alt": "",
+     "loading": "lazy",
+     "decoding": "async",
+     "intrinsic": [
+      768,
+      256,
+      29094
+     ]
+    },
+    {
+     "src": "assets/images/brand/sdmc-logo-light.svg",
+     "width": "200",
+     "height": "50",
+     "alt": "S&D Management Consultants – home",
+     "loading": "lazy",
+     "intrinsic": "svg"
+    }
+   ],
+   "picture_sources": 0
+  }
+ ]
+}

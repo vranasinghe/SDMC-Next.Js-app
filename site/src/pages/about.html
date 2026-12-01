@@ -1,0 +1,139 @@
+<!--@page {
+  "title": "About Us",
+  "description": "About S&D Management Consultants: a Sri Lankan advisory firm in Colombo 05 offering tax, accounting, auditing, corporate and business consultancy services.",
+  "heading": "About Us",
+  "nav": "about",
+  "breadcrumb": [["Home", "index.html"], ["About Us", null]],
+  "bodyClass": "sdmc-about-page"
+} -->
+	<!-- Company introduction (template: about-area style-three) -->
+	<section class="about-area style-three" aria-labelledby="about-intro-title">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-lg-6 col-md-12">
+					<div class="dreamit-about-thumb mr-lg-4">
+						{{#if photoSlots.about}}{{#each photoSlots.about}}{{> photograph }}{{/each}}{{else}}<img src="{{ root }}assets/images/about/about-2.png" alt="" width="585" height="531" loading="lazy">{{/if}}
+						<div class="about-shape-thumb1 bounce-animate2" aria-hidden="true"><img src="{{ root }}assets/images/about/about-badge.svg" alt="" width="499" height="254" loading="lazy"></div>
+						<div class="about-shape-thumb3 bounce-animate4" aria-hidden="true"><img src="{{ root }}assets/images/about/about-shape4.png" alt="" width="101" height="100" loading="lazy"></div>
+					</div>
+				</div>
+				<div class="col-lg-6 col-md-12">
+					<div class="consen-section-title">
+						<p class="sdmc-kicker">{{ about.intro.eyebrow }}</p>
+						<h2 id="about-intro-title">{{ about.intro.headingLead }} <span>{{ about.intro.headingHighlight }}</span></h2>
+						{{#each about.intro.paragraphs}}
+						<p class="about-text1">{{ this }}</p>
+						{{/each}}
+					</div>
+					<div class="dreamit-icon-list">
+						<ul>
+							{{#each home.about.points}}
+							<li><i class="bi bi-arrow-right-circle" aria-hidden="true"></i> <span>{{ this }}</span></li>
+							{{/each}}
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Mission & vision (proposed) -->
+	<section class="sdmc-mission sdmc-on-dark" aria-label="Mission and vision">
+		<div class="container">
+			<div class="row g-4">
+				<div class="col-md-6">
+					<div class="sdmc-mission__card">
+						<i class="bi bi-compass" aria-hidden="true"></i>
+						<h2>Our Mission</h2>
+						<p>{{ about.mission.text }}</p>
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="sdmc-mission__card">
+						<i class="bi bi-binoculars" aria-hidden="true"></i>
+						<h2>Our Vision</h2>
+						<p>{{ about.vision.text }}</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Professional approach -->
+	<section class="sdmc-approach" aria-labelledby="approach-title">
+		<div class="container">
+			<div class="consen-section-title upper text-center pb-5">
+				<p class="sdmc-kicker">{{ about.approach.eyebrow }}</p>
+				<h2 id="approach-title">{{ about.approach.headingLead }} <span>{{ about.approach.headingHighlight }}</span></h2>
+			</div>
+			<ol class="row g-4 sdmc-approach__list">
+				{{#each about.approach.steps}}
+				<li class="col-lg-3 col-md-6">
+					<div class="sdmc-card">
+						<span class="sdmc-card__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+						<h3>{{ title }}</h3>
+						<p>{{ text }}</p>
+					</div>
+				</li>
+				{{/each}}
+			</ol>
+		</div>
+	</section>
+
+	<!-- Commitments (template: why-choose-us-area) -->
+	<section class="why-choose-us-area" aria-labelledby="commit-title">
+		<div class="container">
+			<div class="row align-items-center g-5">
+				<div class="col-lg-6">
+					<div class="consen-section-title">
+						<p class="sdmc-kicker">{{ home.whyChoose.eyebrow }}</p>
+						<h2 id="commit-title">{{ home.whyChoose.headingLead }} <span>{{ home.whyChoose.headingHighlight }}</span></h2>
+						<p class="choose-text1">{{ home.whyChoose.text }}</p>
+					</div>
+					<ul class="sdmc-commitments">
+						{{#each home.whyChoose.items}}
+						<li><i class="bi bi-check2-circle" aria-hidden="true"></i><div><h3>{{ title }}</h3><p>{{ text }}</p></div></li>
+						{{/each}}
+					</ul>
+				</div>
+				<div class="col-lg-6">
+					<h2 class="h4 sdmc-expertise-title">{{ about.expertise.headingLead }} {{ about.expertise.headingHighlight }}</h2>
+					<ul class="sdmc-expertise-list">
+						{{#each serviceCategories}}
+						<li><a href="{{ root }}{{ href }}"><span class="sdmc-expertise-list__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span><span><strong>{{ title }}</strong><small>{{ countLabel }}</small></span><i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+						{{/each}}
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Consultant profile (template: team_area) -->
+	<section class="team_area sdmc-about-team" id="consultants" aria-labelledby="team-title">
+		<div class="container">
+			<div class="consen-section-title upper text-center pb-5">
+				<p class="sdmc-kicker">{{ about.team.eyebrow }}</p>
+				<h2 id="team-title">{{ about.team.headingLead }} <span>{{ about.team.headingHighlight }}</span></h2>
+				<p>{{ about.team.text }}</p>
+			</div>
+			<div class="row justify-content-center">
+				{{#each consultantList}}
+				<div class="col-lg-4 col-sm-8">
+					<article class="single_team sdmc-consultant">
+						<div class="single_team_thumb1">
+							{{#if photo}}<img src="{{ root }}{{ photo }}" alt="{{ photoAlt }}" width="370" height="400" loading="lazy">{{else}}<img src="{{ root }}{{ placeholder }}" alt="" width="370" height="400" loading="lazy">{{/if}}
+						</div>
+						<div class="single_team_content">
+							<div class="team-title">
+								<h3>{{ name }}</h3>
+								<span>{{ designation }}</span>
+							</div>
+						</div>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+		</div>
+	</section>
+
+	{{> cta }}

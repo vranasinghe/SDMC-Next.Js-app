@@ -1,0 +1,32 @@
+# Local development services (docs/admin/08_DEPLOYMENT_GUIDE.md §2). Not a production setup.
+#   docker compose up -d db
+# Then in .env:
+#   DATABASE_URL="postgresql://sdmc:<POSTGRES_PASSWORD>@127.0.0.1:55433/sdmc_cms"
+#   TEST_DATABASE_URL="postgresql://sdmc:<POSTGRES_PASSWORD>@127.0.0.1:55433/sdmc_test"
+# No password is stored here: compose reads POSTGRES_PASSWORD from .env and refuses to start without it.
+# Ports are bound to 127.0.0.1 only.
+name: sdmc
+
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sdmc
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: sdmc_cms
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    command: ["postgres", "-c", "timezone=UTC"]
+    ports:
+      - "127.0.0.1:55433:5432"
+    volumes:
+      - sdmc-db:/var/lib/postgresql
+      - ./docker/postgres-init.sql:/docker-entrypoint-initdb.d/10-test-database.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sdmc -d sdmc_cms"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  sdmc-db:
