@@ -64,6 +64,7 @@ Security headers and redirects are fixed at build time, so **one build serves on
 The server refuses to start if `SDMC_ENV` differs from the build's.
 
 **Render:** `render.yaml` defines the service; follow [12_RENDER_DEPLOYMENT.md](12_RENDER_DEPLOYMENT.md).
+**Vercel:** `vercel.json` sets the Tokyo region; follow [13_VERCEL_DEPLOYMENT.md](13_VERCEL_DEPLOYMENT.md).
 
 **Option A — Node.js host**
 

@@ -22,7 +22,10 @@ const nextConfig: NextConfig = {
   // depend on the folder name), and those files are traced into the standalone output.
   outputFileTracingRoot: import.meta.dirname,
   outputFileTracingIncludes: {
-    '/**': ['./site/src/config/**/*.json', './site/src/pages/**/*.html', './site/tests/fixtures/articles.json'],
+    // certs/*.crt: the database CA referenced by DATABASE_URL's sslrootcert=certs/… (relative to the
+    // working directory). The standalone build also copies it (scripts/prepare-standalone.ts);
+    // serverless hosts such as Vercel only ship traced files, so it is traced here as well.
+    '/**': ['./site/src/config/**/*.json', './site/src/pages/**/*.html', './site/tests/fixtures/articles.json', './certs/*.crt'],
     // sharp's native libraries (libvips DLLs / .so files) sit beside the .node binary but are not
     // detected by tracing; without them every image upload fails in the standalone server.
     '/admin/**': ['./node_modules/@img/**/*'],
