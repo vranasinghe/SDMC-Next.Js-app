@@ -31,7 +31,7 @@ services:
       - key: HOSTNAME
         value: 0.0.0.0
 
-      # Supabase Session pooler (5432) with sslmode=verify-full&sslrootcert=certs/supabase-prod-ca-2021.crt
+      # Supabase Transaction pooler (6543; the 5432 Session pooler runs out of clients) with sslmode=verify-full&sslrootcert=certs/supabase-prod-ca-2021.crt
       - key: DATABASE_URL
         sync: false
       # Supabase's session pool is small on the free tier; leave room for local development and migrations.
