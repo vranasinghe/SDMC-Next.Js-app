@@ -1,5 +1,6 @@
 import crypto from 'node:crypto';
 import { z } from 'zod';
+import { Prisma } from '../../generated/prisma/client.ts';
 import { ActivityAction, ContentStatus, ContentType } from '../../generated/prisma/enums.ts';
 import { logActivity } from '../audit/activity.ts';
 import type { Actor } from '../audit/activity.ts';
@@ -71,7 +72,7 @@ export async function uploadMedia(database: Db, store: StorageDriver, actor: Act
   const processed = await processImage(file.bytes);
   if (!processed.ok) return failure(processed.message, { file: processed.message });
 
-  const existing = await database.mediaAsset.findFirst({ where: { sha256: processed.sha256 }, select: { id: true } });
+  const existing = await database.mediaAsset.findUnique({ where: { sha256: processed.sha256 }, select: { id: true } });
   if (existing) return { ok: true, id: existing.id, version: 1, duplicate: true };
 
   const key = `media/${crypto.randomBytes(16).toString('hex')}.${EXTENSIONS[processed.mimeType]}`;
@@ -87,6 +88,12 @@ export async function uploadMedia(database: Db, store: StorageDriver, actor: Act
     });
   } catch (e) {
     await store.delete(key).catch(() => undefined); // never leave an orphaned object
+    // Lost a race with an identical upload (unique sha256; the other unique column, storageKey, is
+    // random): reuse the record that won.
+    if (e instanceof Prisma.PrismaClientKnownRequestError && e.code === 'P2002') {
+      const winner = await database.mediaAsset.findUnique({ where: { sha256: processed.sha256 }, select: { id: true } });
+      if (winner) return { ok: true, id: winner.id, version: 1, duplicate: true };
+    }
     throw e;
   }
 }
