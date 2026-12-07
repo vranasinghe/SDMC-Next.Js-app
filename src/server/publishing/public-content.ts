@@ -101,6 +101,16 @@ export async function loadPublishedContent(database: Db, env: Env = getEnv(), pr
     try { return interpolate(text, base, where); } catch { return text.replace(/\{\{[^}]*\}\}/g, ''); }
   };
 
+  // FAQs grouped by service once (O(services + FAQs)) instead of filtering the whole list for every
+  // service, twice. Insertion keeps the displayOrder sort of the query.
+  const faqsByService = new Map<string | null, typeof faqs>();
+  for (const f of faqs) {
+    const list = faqsByService.get(f.snapshot.serviceId);
+    if (list) list.push(f);
+    else faqsByService.set(f.snapshot.serviceId, [f]);
+  }
+  const faqsOf = (serviceId: string | null) => faqsByService.get(serviceId) ?? [];
+
   for (const s of liveServices) {
     const p = photo(s.snapshot.image);
     if (p) extras.servicePhotos.set(s.snapshot.slug, p);
@@ -109,7 +119,7 @@ export async function loadPublishedContent(database: Db, env: Env = getEnv(), pr
     if (related.length) extras.relatedOverrides.set(s.snapshot.slug, related);
     extras.serviceFaqs.set(
       s.snapshot.slug,
-      faqs.filter((f) => f.snapshot.serviceId === s.id).map((f) => ({ id: f.snapshot.key, question: f.snapshot.question, answer: resolve(f.snapshot.answer, `faq ${f.snapshot.key}`) })),
+      faqsOf(s.id).map((f) => ({ id: f.snapshot.key, question: f.snapshot.question, answer: resolve(f.snapshot.answer, `faq ${f.snapshot.key}`) })),
     );
   }
 
@@ -138,7 +148,7 @@ export async function loadPublishedContent(database: Db, env: Env = getEnv(), pr
       ...base['service-details'],
       details: Object.fromEntries(liveServices.map(({ id, snapshot: s }) => [s.slug, {
         seoTitle: s.seoTitle, seoDescription: s.seoDescription, intro: s.introduction, audience: s.audience, scope: s.scope, benefits: s.benefits,
-        faqs: faqs.filter((f) => f.snapshot.serviceId === id).map((f) => ({ q: f.snapshot.question, a: f.snapshot.answer })),
+        faqs: faqsOf(id).map((f) => ({ q: f.snapshot.question, a: f.snapshot.answer })),
         ...(s.scopeNote ? { scopeNote: s.scopeNote } : {}),
       }])),
     },
@@ -165,7 +175,7 @@ export async function loadPublishedContent(database: Db, env: Env = getEnv(), pr
     },
     faqs: {
       ...base.faqs,
-      faqs: faqs.filter((f) => f.snapshot.serviceId === null).map((f) => ({ id: f.snapshot.key, question: f.snapshot.question, answer: f.snapshot.answer })),
+      faqs: faqsOf(null).map((f) => ({ id: f.snapshot.key, question: f.snapshot.question, answer: f.snapshot.answer })),
     },
     articles: {
       ...base.articles,
