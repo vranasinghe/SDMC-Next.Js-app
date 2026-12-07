@@ -163,5 +163,5 @@ was not applied. **Action:** update `prisma` once a release depends on `effect` 
 | S-2 | S3 storage driver is unit-tested with a fake client only | Low | Run the media tests against the real bucket during staging deployment (08 §4) |
 | S-3 | Rate-limit budgets per client address depend on the host's real-IP header | Low | Set `SDMC_CLIENT_IP_HEADER` to the header the host guarantees (e.g. `cf-connecting-ip`) |
 | S-4 | HSTS without `preload` | Low | Add `preload` once every subdomain serves HTTPS |
-| S-5 | `effect` advisory in the Prisma CLI | Low | §8 |
+| S-5 | `effect` advisory in the Prisma CLI (GHSA-7589-6fvf-x4pw, later rated high) | ~~Low~~ | **Resolved 7 Dec 2026:** `overrides.effect = 3.22.6` in `package.json`; `npm audit --omit=dev` reports 0 (see 14_ENGINEERING_AUDIT.md) |
 | S-6 | No independent penetration test | — | Commission one before handling personal data (the consultation form is still inactive) |
