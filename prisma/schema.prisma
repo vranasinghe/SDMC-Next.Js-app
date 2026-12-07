@@ -160,7 +160,8 @@ model MediaAsset {
   width            Int
   height           Int
   altText          String    @default("")
-  sha256           String
+  /// Unique: one record per image content. Concurrent identical uploads resolve to the same record.
+  sha256           String    @unique
   createdAt        DateTime  @default(now()) @db.Timestamptz(3)
   createdById      String?
   createdBy        AdminUser? @relation(fields: [createdById], references: [id], onDelete: SetNull)
@@ -201,6 +202,8 @@ model ContentRevision {
 
   @@unique([entityType, entityId, revisionNumber])
   @@index([entityType, entityId])
+  /// GIN: isPublicMedia() and mediaUsage() look revisions up by image (`mediaIds @> ARRAY[id]`).
+  @@index([mediaIds], type: Gin)
   @@map("content_revision")
 }
 

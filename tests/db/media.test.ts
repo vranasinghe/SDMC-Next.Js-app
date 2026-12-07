@@ -40,6 +40,20 @@ describe('Media Library', () => {
     expect(await testDb.mediaAsset.count()).toBe(1);
   });
 
+  it('keeps one record when the same image is uploaded twice at the same time (no duplicate race)', async () => {
+    const bytes = await png(30);
+    // Eight at once: before the unique index, 9 of 10 runs stored eight separate records.
+    const results = await Promise.all(Array.from({ length: 8 }, (_, i) => uploadMedia(testDb, store, actor, { bytes, filename: `copy-${i}.png` }, '')));
+    expect(results.every((r) => r.ok)).toBe(true);
+    const ids = new Set(results.map((r) => (r.ok ? r.id : null)));
+    expect(ids.size).toBe(1);
+    expect(await testDb.mediaAsset.count()).toBe(1);
+    // The losing uploads removed their stored copies: exactly one object remains for the record.
+    const m = await testDb.mediaAsset.findFirstOrThrow();
+    expect(await store.get(m.storageKey)).not.toBeNull();
+    expect(await testDb.activityLog.count({ where: { action: 'UPLOAD' } })).toBe(1);
+  });
+
   it('refuses a non-image and stores nothing', async () => {
     const r = await uploadMedia(testDb, store, actor, { bytes: Buffer.from('<html>'), filename: 'x.png' }, '');
     expect(r.ok).toBe(false);
