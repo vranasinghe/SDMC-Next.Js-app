@@ -41,7 +41,7 @@ function describe(node: { 'Node Type': string; 'Index Name'?: string; Plans?: un
 
 try {
   await client.query('BEGIN');
-  await client.query(`DROP INDEX IF EXISTS content_revision_mediaIds_idx, media_asset_sha256_key`);
+  await client.query(`DROP INDEX IF EXISTS "content_revision_mediaIds_idx", "media_asset_sha256_key"`);
   await client.query(`
     INSERT INTO media_asset (id, "storageKey", "originalFilename", "mimeType", "byteSize", width, height, sha256)
     SELECT 'bench' || g, 'bench/' || g, 'b.jpg', 'image/jpeg', 1, 1, 1, md5(g::text) || md5((g * 7)::text)
@@ -59,8 +59,8 @@ try {
   const q2 = `SELECT id FROM media_asset WHERE sha256 = $1 LIMIT 1`;
 
   const before = { q1: await measure(q1, [target]), q2: await measure(q2, [sha]) };
-  await client.query(`CREATE INDEX content_revision_mediaIds_idx ON content_revision USING GIN ("mediaIds")`);
-  await client.query(`CREATE UNIQUE INDEX media_asset_sha256_key ON media_asset (sha256)`);
+  await client.query(`CREATE INDEX "content_revision_mediaIds_idx" ON content_revision USING GIN ("mediaIds")`);
+  await client.query(`CREATE UNIQUE INDEX "media_asset_sha256_key" ON media_asset (sha256)`);
   await client.query('ANALYZE media_asset; ANALYZE content_revision');
   const after = { q1: await measure(q1, [target]), q2: await measure(q2, [sha]) };
 
