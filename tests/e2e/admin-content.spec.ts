@@ -87,6 +87,10 @@ test.describe('content management', () => {
     await panel.getByRole('button', { name: 'Archive…' }).click();
     await panel.getByRole('group', { name: 'Confirm archive' }).getByRole('button', { name: 'Archive' }).click();
     await expect(page.locator('#editor-notice')).toContainText('Archived');
+    // The notice appears before the editor's router.refresh() finishes; navigating during that
+    // refresh made Firefox abort the load (NS_BINDING_ABORTED, intermittent in CI). The form is
+    // aria-busy until the whole transition, refresh included, is done.
+    await expect(page.locator('form[aria-busy="true"]')).toHaveCount(0);
     await page.goto('/admin/industries');
     await expect(page.getByRole('link', { name })).toHaveCount(0);
     await page.goto('/admin/industries?status=ARCHIVED');
@@ -96,7 +100,7 @@ test.describe('content management', () => {
   test('a consultant draft keeps the verification warning and the internal note private', async ({ page }, info) => {
     await signInTo(page, '/admin/consultants/new');
     await expect(page.getByText('List only qualifications, memberships and experience that have been verified')).toBeVisible();
-    const name = `Test Person ${info.project.name}`;
+    const name = `Test Person ${info.project.name} ${Date.now()}`; // unique, so a CI retry does not collide with the first attempt
     await page.getByLabel('Name', { exact: true }).fill(name);
     await page.getByRole('button', { name: 'From title' }).click();
     await page.getByLabel('Designation').fill('Test designation');
